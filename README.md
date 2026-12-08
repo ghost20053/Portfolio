@@ -7,6 +7,7 @@ development work is on `Experiment`; review before merging or publishing.
 
 - Edit the homepage in `index.html`.
 - Edit project content in `data/projects.json`.
+- Keep outstanding project details in [project notes](docs/project-notes.md), separate from the public pages.
 - Edit the shared project-page template in `scripts/build-projects.mjs`.
 - Run `node scripts/build-projects.mjs` to regenerate `projects/*.html`.
 - Run `node scripts/check-site.mjs` before reviewing or committing.
@@ -58,11 +59,12 @@ resources remain available; this iteration does not build or upload games.
 
 ## Development placeholders
 
-The user authorised clearly marked placeholders on Experiment. Media placeholders
-and draft notices identify missing screenshots and case-study detail. Resolve them
-before publishing. Run `node scripts/check-site.mjs --release` before merging;
-it intentionally fails while placeholders remain. EyeForEye is a single draft
-entry covering the former Darkpine project.
+Outstanding case-study details are tracked in [project notes](docs/project-notes.md)
+and are not rendered on the portfolio. Media placeholders remain for projects that
+still need genuine screenshots. Resolve these before publishing. Run
+`node scripts/check-site.mjs --release` before merging; it intentionally fails while
+media placeholders remain. Eye for an Eye is a single entry covering the former
+Darkpine project.
 
 ## December review and maintenance
 
@@ -79,7 +81,7 @@ hyphenated slug, then add a homepage card or link using the existing classes.
 Add verified itch.io, GitHub or video URLs to `resources`. Omit unavailable links.
 For images in `assets/images`, supply `image`, `imageAlt`, `imageCaption`,
 `imageWidth` and `imageHeight` using the real dimensions. Keep missing evidence
-in `pending` until resolved; do not edit generated HTML directly.
+in `docs/project-notes.md` until resolved; do not edit generated HTML directly.
 
 For images within a case-study section, add a `media` array to that section. Each
 entry needs `image` (filename under `assets/images`), `width`, `height`, `alt` and
@@ -101,6 +103,6 @@ supports HTML, CSS, JavaScript, JPEG and PNG; extend its MIME map for other medi
 Recovery tag: `portfolio-before-overhaul-2026-12-09` at `6e05792`.
 Inspect old content with `git show portfolio-before-overhaul-2026-12-09:path/to/file`.
 Revert a specific change commit if needed; avoid resetting away later work.
-Before deployment, reconcile the separate `main` commit, resolve draft notices,
+Before deployment, reconcile the separate `main` commit, review project notes and resolve media placeholders,
 pass `--release`, and obtain Holden's review approval. No automatic publishing
 workflow has been added.

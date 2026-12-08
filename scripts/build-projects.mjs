@@ -74,13 +74,6 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
           <strong>${escape(project.title)} gameplay</strong>
           <small>Real project screenshot or video to be added</small>
         </div>\n`;
-  const pending = project.pending?.length ? `      <aside class="draft-notice">
-        <h2>Case-study details to add</h2>
-        <p>Development placeholder — this section is being prepared for the portfolio.</p>
-        <ul>
-${project.pending.map((text) => `          <li>${escape(text)}</li>`).join('\n')}
-        </ul>
-      </aside>\n\n` : '';
   const related = projects.filter((entry) => entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
     `          <article class="card">
             <a class="project-media" href="${entry.slug}.html">
@@ -122,7 +115,7 @@ ${image}      </section>
 
 ${sections}
 
-${resources}${pending}      <section class="case-section related-projects">
+${resources}      <section class="case-section related-projects">
         <h2>More projects</h2>
         <div class="grid">
 ${related}
