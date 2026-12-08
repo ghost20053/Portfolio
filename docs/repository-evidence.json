@@ -1,0 +1,510 @@
+{
+  "checked": "2026-12-09",
+  "scope": "Public default-branch trees, latest five commits, first five releases; not an exhaustive history or runtime audit.",
+  "repositories": [
+    {
+      "repository": "ghost20053/Group_8_Games_Level_Design_Assignment_03",
+      "branch": "main",
+      "fileCount": 977,
+      "version": "m_EditorVersion: 2023.2.19f1",
+      "latestCommits": [
+        {
+          "date": "2024-04-26T02:27:18Z",
+          "author": "ghost20053",
+          "subject": "j",
+          "sha": "a8ed2d2f1d43d0c8ab80decbcd6b28ceaf9306bc"
+        },
+        {
+          "date": "2024-04-26T02:20:01Z",
+          "author": "ghost20053",
+          "subject": "Create dotnet-desktop.yml",
+          "sha": "be942bbca8173dfa18f64bb63e6bc1f08f2fb25c"
+        },
+        {
+          "date": "2024-04-26T01:45:04Z",
+          "author": "styraselkie",
+          "subject": "Add files via upload",
+          "sha": "034b54507f59b2713e688236c24fc0513a660ddb"
+        },
+        {
+          "date": "2024-04-16T05:57:11Z",
+          "author": "ghost20053",
+          "subject": "Reapply \"Level 1\"",
+          "sha": "0bb3e59b320af358317459629074261a05ba6d17"
+        },
+        {
+          "date": "2024-04-16T05:55:47Z",
+          "author": "ghost20053",
+          "subject": "Revert \"Level 1\"",
+          "sha": "d5df507c6c33f05a03ab516209674b61f4fc7bed"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/VR_HandTracking",
+      "branch": "EXEGEISIS-PROJECT-FINALISING",
+      "fileCount": 561,
+      "version": "5.7",
+      "latestCommits": [
+        {
+          "date": "2026-10-22T03:11:32Z",
+          "author": "Holden",
+          "subject": "Update DefaultGame.ini",
+          "sha": "d053cedccd1b055f7eb9c5c2e29789f70c9ebc10"
+        },
+        {
+          "date": "2026-09-29T06:42:49Z",
+          "author": "Holden",
+          "subject": "Final Build Created",
+          "sha": "5a7c42609577cb83263d6e4b2d9b434f86608317"
+        },
+        {
+          "date": "2026-09-29T06:33:03Z",
+          "author": "Holden",
+          "subject": "FINAL REPO PUSH",
+          "sha": "04231de5f04117fceff08a78825e6edc65fe3e88"
+        },
+        {
+          "date": "2026-09-29T06:30:54Z",
+          "author": "Holden",
+          "subject": "REDUCING FILE SIZE",
+          "sha": "ede541034cc7142066f08703cf1f0b0aa753d1a2"
+        },
+        {
+          "date": "2026-09-29T00:42:55Z",
+          "author": "Holden",
+          "subject": "READY FOR FINAL BUILD",
+          "sha": "5b76353795953dd07e3118d080b69c86d6f6002e"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/EyeForEye",
+      "branch": "main",
+      "fileCount": 3,
+      "version": "Not established",
+      "latestCommits": [
+        {
+          "date": "2025-05-27T23:07:31Z",
+          "author": "Holden",
+          "subject": "Initial commit",
+          "sha": "ce59529b94c4c331a03d1b0262d6b9300209bacd"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/GameJam2025-TheZombies2.0",
+      "branch": "main",
+      "fileCount": 1092,
+      "version": "m_EditorVersion: 6000.0.38f1",
+      "latestCommits": [
+        {
+          "date": "2025-10-30T17:41:18Z",
+          "author": "Holden Phillips",
+          "subject": "Update Main Level.unity",
+          "sha": "dc9dc6937396327acc35ab57017276f671b532ed"
+        },
+        {
+          "date": "2025-10-30T17:28:53Z",
+          "author": "Benjamin Mayhew",
+          "subject": "Merge branch 'main' of https://github.com/ghost20053/GameJam2025-TheZombies2.0",
+          "sha": "557a75cea40f9eef38296674b37c18e4c9f46062"
+        },
+        {
+          "date": "2025-10-30T17:28:49Z",
+          "author": "Benjamin Mayhew",
+          "subject": "added gun",
+          "sha": "f0996cda874f6b37f1c9ee3d2d0d90bb90319831"
+        },
+        {
+          "date": "2025-10-30T17:22:58Z",
+          "author": "Holden Phillips",
+          "subject": "kill me",
+          "sha": "5b68cd4ee222dadbd4ef4a90dddd864327416811"
+        },
+        {
+          "date": "2025-10-30T14:31:37Z",
+          "author": "Holden Phillips",
+          "subject": "Things working again",
+          "sha": "afa3df162d8bc45706d9d0069f6e7badb77275fd"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/PV-Correspondence-Toolkit",
+      "branch": "main",
+      "fileCount": 553,
+      "version": "Not established",
+      "latestCommits": [
+        {
+          "date": "2026-10-23T00:29:41Z",
+          "author": "Holden",
+          "subject": "Final UPDATE FOR SUBMISSION",
+          "sha": "57c845773ca75225d93e38ebb8e2404f3a3b2217"
+        },
+        {
+          "date": "2026-10-23T00:25:05Z",
+          "author": "Holden",
+          "subject": "QA Update",
+          "sha": "652adcf4d25808687ed9443fe2c90c97bb3666da"
+        },
+        {
+          "date": "2026-10-23T00:06:11Z",
+          "author": "Holden",
+          "subject": "Minor Update",
+          "sha": "eaceb023b9ef7d0475e28db2ad1918badea88f89"
+        },
+        {
+          "date": "2026-10-22T21:34:49Z",
+          "author": "Holden",
+          "subject": "Quality Update",
+          "sha": "be9979628d96c9d131d0ef3557a38ae907fbc701"
+        },
+        {
+          "date": "2026-10-22T12:46:49Z",
+          "author": "Holden",
+          "subject": "Aesthetics Update",
+          "sha": "95d61fb8e8788331537b67257857bc8a4c179966"
+        }
+      ],
+      "releases": [
+        {
+          "name": "Original Honours Prototype — Windows",
+          "url": "https://github.com/ghost20053/PV-Correspondence-Toolkit/releases/tag/honours-prototype-v1.0.0",
+          "assets": [
+            "PV-Correspondence-Honours-Windows.zip",
+            "PV-Correspondence-Honours-Windows.zip.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "ghost20053/Darkpine",
+      "branch": "main",
+      "fileCount": 65,
+      "version": "m_EditorVersion: 6000.0.25f1",
+      "latestCommits": [
+        {
+          "date": "2025-04-04T22:05:50Z",
+          "author": "ghost20053",
+          "subject": "Update SampleScene.unity",
+          "sha": "9d9f9a1907a488bab84f2d4fe9418813a350bfc5"
+        },
+        {
+          "date": "2025-04-04T22:04:55Z",
+          "author": "ghost20053",
+          "subject": "Added sphere",
+          "sha": "55a367f4589b66ab82c14dcee8ecf0b6f241cb8a"
+        },
+        {
+          "date": "2025-03-31T03:53:37Z",
+          "author": "ghost20053",
+          "subject": "Project Created",
+          "sha": "139fbd8def204fe7be0f74552d02b23a8b79dbbc"
+        },
+        {
+          "date": "2025-03-31T00:30:24Z",
+          "author": "Holden",
+          "subject": "Initial commit",
+          "sha": "fc8b8118f1acb5709fec464aa041077d0a12246a"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/PCG_Experimental_prac",
+      "branch": "main",
+      "fileCount": 3,
+      "version": "Not established",
+      "latestCommits": [
+        {
+          "date": "2025-07-25T01:15:46Z",
+          "author": "Holden",
+          "subject": "Initial commit",
+          "sha": "18587c5b3df5bebf0f2ca4bcca9eb682df3f26ad"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/AdvancedProgrammingV2",
+      "branch": "main",
+      "fileCount": 249,
+      "version": "5.4",
+      "latestCommits": [
+        {
+          "date": "2025-05-29T03:35:22Z",
+          "author": "ghost20053",
+          "subject": "FInal Push",
+          "sha": "85658c89afade1a3a66d500ae7d62a40d642bdee"
+        },
+        {
+          "date": "2025-05-29T01:48:12Z",
+          "author": "ghost20053",
+          "subject": "UPDATE ALL",
+          "sha": "5e83a9a9f3338cea8608af321f9ce8f82bb9fd9b"
+        },
+        {
+          "date": "2025-05-28T23:24:24Z",
+          "author": "ghost20053",
+          "subject": "Fixed Exit now both characters can win",
+          "sha": "9b53d4dae5cd62e5dcf486be9b869ec4e88767c8"
+        },
+        {
+          "date": "2025-05-23T06:31:31Z",
+          "author": "Holden Phillips",
+          "subject": "Final Update",
+          "sha": "e788a20066749506c0ae421114073307e935df96"
+        },
+        {
+          "date": "2025-05-23T06:08:19Z",
+          "author": "Holden Phillips",
+          "subject": "Fixed Collected Coins and Exit",
+          "sha": "fdfb7d18e0c1a96ee81f01495c5d1c0965da1d6c"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/24HourGameJam",
+      "branch": "main",
+      "fileCount": 1695,
+      "version": "5.4",
+      "latestCommits": [
+        {
+          "date": "2024-11-04T02:34:10Z",
+          "author": "Holden",
+          "subject": "Added AI Elements",
+          "sha": "50f5657007c810e1ee78fe924576335a2391ea9e"
+        },
+        {
+          "date": "2024-11-04T02:01:32Z",
+          "author": "Holden",
+          "subject": "Added 3rd person content",
+          "sha": "4a07132c0baaa4318871dd678c733a316500c2ca"
+        },
+        {
+          "date": "2024-11-04T01:49:28Z",
+          "author": "Holden",
+          "subject": "added hammer",
+          "sha": "b6d7335a58f4d4c0077bd054dd600d054df9db64"
+        },
+        {
+          "date": "2024-11-04T01:43:40Z",
+          "author": "Holden",
+          "subject": "Created Blueprints",
+          "sha": "12ff6006d56d1059758a89491918511195015a3c"
+        },
+        {
+          "date": "2024-11-04T01:40:45Z",
+          "author": "Holden",
+          "subject": "add doors",
+          "sha": "5c3861be7be7a5f063ebd2c95d7722134c788e7e"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/Unreal-MRUtilityKitSample",
+      "branch": "main",
+      "fileCount": 289,
+      "version": "",
+      "latestCommits": [
+        {
+          "date": "2026-03-05T00:03:23Z",
+          "author": "meta-quest-samples-bot",
+          "subject": "UE 5.6.1 - Meta XR Plugin v85",
+          "sha": "29bc2d8d084fe978d3a443c648ba7e36340ad7e2"
+        },
+        {
+          "date": "2025-12-11T05:40:17Z",
+          "author": "meta-quest-samples-bot",
+          "subject": "UE 5.6.1 - Meta XR Plugin v83",
+          "sha": "9f5cdfda80bc6c1b5d22a8151cf4f0068e66f475"
+        },
+        {
+          "date": "2025-10-31T18:06:26Z",
+          "author": "meta-quest-samples-bot",
+          "subject": "UE 5.6.0 - Meta XR Plugin v81",
+          "sha": "9911f22ae9102fa109855446a42332d4bc7cf02a"
+        },
+        {
+          "date": "2025-08-29T12:45:40Z",
+          "author": "meta-quest-samples-bot",
+          "subject": "UE 5.5.4 - Meta XR Plugin v78",
+          "sha": "cebab927ec6b18c262f875852abd7a4af6d5c277"
+        },
+        {
+          "date": "2025-06-09T23:05:49Z",
+          "author": "meta-quest-samples-bot",
+          "subject": "UE 5.5.3 - Meta XR Plugin v77",
+          "sha": "093301991cc09c6a62162888d02ea073aa72592e"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/AI_-_Physics",
+      "branch": "main",
+      "fileCount": 1282,
+      "version": "m_EditorVersion: 6000.0.38f1",
+      "latestCommits": [
+        {
+          "date": "2025-10-01T01:27:53Z",
+          "author": "ghost20053",
+          "subject": "Update Instructions.unity",
+          "sha": "982b6619f8a2a0d52efb5d5d2be61aff9a5177d1"
+        },
+        {
+          "date": "2025-10-01T01:24:53Z",
+          "author": "ghost20053",
+          "subject": "Last Adjustments",
+          "sha": "c6783ce4499f4da3358094eb9250c53fd82f70a3"
+        },
+        {
+          "date": "2025-10-01T00:01:51Z",
+          "author": "ghost20053",
+          "subject": "Player has Infinite Ammo",
+          "sha": "c588f162bc95a9f681345c0297f83aa28fdc9adf"
+        },
+        {
+          "date": "2025-09-30T23:53:39Z",
+          "author": "ghost20053",
+          "subject": "ADDED DESTRUCTABLE WALLS PROPERLY",
+          "sha": "2835815471f706d390935e8b3276e6857a116545"
+        },
+        {
+          "date": "2025-09-28T08:44:43Z",
+          "author": "ghost20053",
+          "subject": "Making some adjustments",
+          "sha": "ae7de9c5b68825de3cde061c4c474e81ad32cbd7"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/24GameJameUnity",
+      "branch": "main",
+      "fileCount": 693,
+      "version": "m_EditorVersion: 2022.3.19f1",
+      "latestCommits": [
+        {
+          "date": "2024-11-04T19:14:18Z",
+          "author": "Holden",
+          "subject": "update",
+          "sha": "b8a56e2f2acfc32240db65e99546d1be7191a7ca"
+        },
+        {
+          "date": "2024-11-04T18:32:11Z",
+          "author": "Holden",
+          "subject": "update",
+          "sha": "0b88da24f25a9034fa1fb22b8bc8faf2c4e899a6"
+        },
+        {
+          "date": "2024-11-04T18:23:58Z",
+          "author": "Holden",
+          "subject": "Updated Exit",
+          "sha": "a0d9c5ce67fec675963d181a822c15bfad810444"
+        },
+        {
+          "date": "2024-11-04T18:04:25Z",
+          "author": "Holden",
+          "subject": "update",
+          "sha": "6812a4346fb22b39b98b5e3e0c9f5bfdb8582a31"
+        },
+        {
+          "date": "2024-11-04T17:59:48Z",
+          "author": "Holden",
+          "subject": "Added model for enemy",
+          "sha": "654425d94e85376b993e5257e4d67a71d425ac8f"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/GameStudioTeam1",
+      "branch": "main",
+      "fileCount": 3,
+      "version": "Not established",
+      "latestCommits": [
+        {
+          "date": "2025-04-07T01:25:56Z",
+          "author": "Holden",
+          "subject": "Initial commit",
+          "sha": "6f5494d69e414d2376136304e2465ac4665c8db2"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/AI_Enemy_Testing_Unity",
+      "branch": "main",
+      "fileCount": 383,
+      "version": "m_EditorVersion: 6000.0.25f1",
+      "latestCommits": [
+        {
+          "date": "2025-04-06T05:11:03Z",
+          "author": "ghost20053",
+          "subject": "Update SampleScene.unity",
+          "sha": "ae0402387b41023645530fbd61e0c65fcb584aad"
+        },
+        {
+          "date": "2025-04-06T05:06:08Z",
+          "author": "ghost20053",
+          "subject": "Created Project",
+          "sha": "44a679949d016b377438db1d461abe551ffea24f"
+        },
+        {
+          "date": "2025-04-06T05:05:46Z",
+          "author": "Holden",
+          "subject": "Initial commit",
+          "sha": "f2eb295f2b933827c3f0b67a64958aef693b45d5"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "repository": "ghost20053/AI_-_Physics_Programming",
+      "branch": "main",
+      "fileCount": 82,
+      "version": "m_EditorVersion: 6000.0.45f1",
+      "latestCommits": [
+        {
+          "date": "2025-07-18T10:27:14Z",
+          "author": "ghost20053",
+          "subject": "Update SampleScene.unity",
+          "sha": "bcf6785f3ab05cae814ecafdb087318e370c9486"
+        },
+        {
+          "date": "2025-07-18T10:26:25Z",
+          "author": "ghost20053",
+          "subject": "Enemy Movement Improved",
+          "sha": "2ecc367a987dad6fbaa2f29d3b2b8358681b2e10"
+        },
+        {
+          "date": "2025-07-18T06:04:15Z",
+          "author": "Holden Phillips",
+          "subject": "Testing Enemy speed",
+          "sha": "4e141b708d3c0776a1240d9df5f36271316f4efa"
+        },
+        {
+          "date": "2025-07-18T05:55:23Z",
+          "author": "Holden Phillips",
+          "subject": "Adding Collision to Enemy",
+          "sha": "9e5b327926538456b484acc99b3a79b3ecc49cf3"
+        },
+        {
+          "date": "2025-07-18T05:53:20Z",
+          "author": "Holden Phillips",
+          "subject": "Update SampleScene.unity",
+          "sha": "aa4de4f4c96ebe051bc5f861d877a9abf2c0ff3d"
+        }
+      ],
+      "releases": []
+    }
+  ]
+}
