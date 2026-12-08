@@ -19,7 +19,7 @@ The build refreshes CSS/JavaScript cache versions automatically on every page.
 
 - Professional identity: Game Designer & Developer.
 - Supporting areas: technical design, level design, gameplay programming and systems design.
-- Based in Australia; open to relocation worldwide.
+- No public location or relocation wording, following Holden’s latest preference.
 - Programming and level design recur across the user's projects. This is not
   blanket attribution of every feature or asset in a repository.
 - Office Game and Pigeon City are group projects. Holden's confirmed contributions

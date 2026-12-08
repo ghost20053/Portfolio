@@ -137,9 +137,14 @@
       }
     ],
     "pending": [
-      "Gameplay screenshots showing dialogue choices and the companion booklet.",
+      "Current gameplay footage showing dialogue choices and the companion booklet; an early desk capture is included above.",
       "A dialogue-tree implementation example and reflection on the 48-hour development process."
-    ]
+    ],
+    "image": "peddle-radio-prototype.jpg",
+    "imageWidth": 1920,
+    "imageHeight": 1020,
+    "imageAlt": "Peddle Radio development build showing the radio, microphone and monitor on the dispatcher desk.",
+    "imageCaption": "Development recording from June 2026: the dispatcher desk in Unreal Engine, with debug output visible. This is an early prototype capture."
   },
   {
     "slug": "maze-escape",
@@ -288,10 +293,15 @@
     ],
     "resources": [],
     "pending": [
-      "Gameplay screenshots and a short demonstration.",
+      "A current gameplay demonstration showing the complete office loop; an early dialogue capture is included above.",
       "Specific design decisions, iteration examples and lessons learned.",
       "Development dates, credits and playable build availability."
-    ]
+    ],
+    "image": "office-game-dialogue.jpg",
+    "imageWidth": 950,
+    "imageHeight": 470,
+    "imageAlt": "Early Office Game prototype showing a coworker dialogue asking the player to handle a printer task.",
+    "imageCaption": "Early Unity play-mode capture from October 2026: coworker dialogue in the gameplay prototype. Editor controls and temporary visuals remain visible."
   },
   {
     "slug": "enemy-ai",
