@@ -31,13 +31,13 @@
         "title": "My contribution",
         "paragraphs": [
           "I contributed level design and programming as part of the capstone team. The published game credits list me in both roles.",
-          "This was a collaborative production across art, narrative, sound, design and programming. Specific levels and systems will be documented with development evidence in this case study."
+          "This was a collaborative production across art, narrative, sound, design and programming."
         ]
       },
       {
         "title": "Development history",
         "paragraphs": [
-          "The project was previously called Darkpine. EyeForEye is the later repository name; the published game is titled Eye for an Eye. These are stages of one project, presented here as a single case study."
+          "Originally developed as Darkpine, the project became Eye for an Eye during production. The team created a new repository when the name changed."
         ]
       },
       {
@@ -218,12 +218,12 @@
     "imageWidth": 1600,
     "imageHeight": 900,
     "imageAlt": "QUBED laboratory scene with a glowing energy core and suspended objects above a platform.",
-    "imageCaption": "Laboratory presentation capture from the QUBED project’s poster screenshots; not a headset photograph.",
+    "imageCaption": "Laboratory presentation capture from the QUBED project’s poster screenshots.",
     "facts": {
       "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
       "Context": "Experimental Games Conference 2026 demonstration",
       "Focus": "Tangible interaction and physical–virtual correspondence",
-      "Availability": "Public download not yet announced"
+      "Availability": "Conference demonstration · No public download"
     },
     "sections": [
       {
@@ -264,7 +264,7 @@
         "title": "Development and testing",
         "paragraphs": [
           "The project has involved iterative technical development, including AI-assisted implementation and review. The design decisions, integration and evaluation remain part of my development responsibilities.",
-          "Headset interaction, physical setup and performance need to be evaluated together. A future public release will include verified setup instructions and hardware requirements; no downloadable build is linked here yet."
+          "The prototype brings together headset interaction, physical setup and performance as connected design and testing considerations."
         ]
       }
     ],
@@ -293,7 +293,7 @@
         "title": "My contribution",
         "paragraphs": [
           "My role combines programming and level design. Development commits record my work on character switching, camera follow, email-sorting interactions and interface changes.",
-          "I also worked on the demo’s completion and player-health flow. These contributions form part of a shared group project rather than sole authorship of the entire game."
+          "I also worked on the demo’s completion and player-health flow as part of the shared group project."
         ]
       },
       {
@@ -310,7 +310,7 @@
       {
         "title": "Development status",
         "paragraphs": [
-          "This is an ongoing vertical slice. The systems described here are part of the developing prototype; it is not presented as a finished release."
+          "The project is an ongoing vertical slice combining office interactions, minigames and combat."
         ]
       }
     ],
@@ -319,7 +319,7 @@
     "imageWidth": 950,
     "imageHeight": 470,
     "imageAlt": "Early Office Game prototype showing a coworker dialogue asking the player to handle a printer task.",
-    "imageCaption": "Early Unity play-mode capture from October 2026: coworker dialogue in the gameplay prototype. Editor controls and temporary visuals remain visible."
+    "imageCaption": "Early Unity Editor play-mode capture from October 2026 showing coworker dialogue and prototype visuals."
   },
   {
     "slug": "enemy-ai",
@@ -336,8 +336,7 @@
       {
         "title": "Behaviour in the prototype",
         "paragraphs": [
-          "The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places.",
-          "This entry describes the prototype’s implementation. A contribution breakdown and playable demonstration are still being prepared."
+          "The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places."
         ]
       }
     ],

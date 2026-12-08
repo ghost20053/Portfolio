@@ -45,7 +45,7 @@ Project page: [QUBED](../projects/qubed.html)
 
 Project page: [2D Office Game](../projects/office-game.html)
 
-- [ ] A current gameplay demonstration showing the complete office loop; an early dialogue capture is included above.
+- [ ] A current gameplay demonstration showing the complete office loop; the project page currently includes an early dialogue capture.
 - [ ] Specific design decisions, iteration examples and lessons learned.
 - [ ] Development dates, credits and playable build availability.
 
@@ -62,3 +62,9 @@ Project page: [AI & Physics Prototype](../projects/ai-physics.html)
 
 - [ ] Confirm assignment context and feature-level authorship.
 - [ ] Capture enemy behaviour, physics reactions and a tested gameplay sequence.
+
+## Public wording review — 9 December 2026
+
+Reviewed the homepage and all nine project pages. Removed remaining editorial promises from Eye for an Eye and Enemy AI, and moved QUBED release preparation out of visitor-facing copy. The outstanding contribution evidence, demonstrations and release requirements remain in the checklists above.
+
+Projects without verified images now omit the image area instead of displaying a placeholder. Genuine prototype and in-development statuses remain visible. Add real captures for Enemy AI and AI & Physics when available; do not substitute unrelated or generated gameplay.

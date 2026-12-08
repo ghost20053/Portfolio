@@ -46,7 +46,7 @@ Before expanding the next iteration:
 
 - Review the professional reference portfolio when supplied.
 - Confirm LinkedIn URL and obtain the approved CV.
-- Obtain gameplay screenshots/video for Maze Escape, Office Game and Pigeon City.
+- Obtain current gameplay demonstrations for Office Game and Pigeon City; Maze Escape now includes frames from its original demonstration.
 - Confirm team sizes, dates and feature-level contributions for group projects.
 - Obtain feature-level contribution examples for Eye for an Eye and its earlier Darkpine repository.
 - Identify the correct Maze Escape assignment repository; do not link it to `24HourGameJam`.
@@ -57,14 +57,14 @@ Do not insert fabricated screenshots, unconfirmed results, placeholder downloads
 or a private repository link into public-facing pages. Existing external project
 resources remain available; this iteration does not build or upload games.
 
-## Development placeholders
+## Editorial notes and project media
 
 Outstanding case-study details are tracked in [project notes](docs/project-notes.md)
-and are not rendered on the portfolio. Media placeholders remain for projects that
-still need genuine screenshots. Resolve these before publishing. Run
-`node scripts/check-site.mjs --release` before merging; it intentionally fails while
-media placeholders remain. Eye for an Eye is a single entry covering the former
-Darkpine project.
+and are not rendered on the portfolio. Projects without verified images omit the
+image area; outstanding captures remain on the checklist. Run
+`node scripts/check-site.mjs --release` before merging; it rejects any development
+placeholders introduced into public pages. Eye for an Eye is a single entry covering
+the former Darkpine project.
 
 ## December review and maintenance
 
@@ -103,6 +103,6 @@ supports HTML, CSS, JavaScript, JPEG and PNG; extend its MIME map for other medi
 Recovery tag: `portfolio-before-overhaul-2026-12-09` at `6e05792`.
 Inspect old content with `git show portfolio-before-overhaul-2026-12-09:path/to/file`.
 Revert a specific change commit if needed; avoid resetting away later work.
-Before deployment, reconcile the separate `main` commit, review project notes and resolve media placeholders,
+Before deployment, reconcile the separate `main` commit, review project notes,
 pass `--release`, and obtain Holden's review approval. No automatic publishing
 workflow has been added.

@@ -68,12 +68,7 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
               alt="${escape(project.imageAlt)}">
           </a>
           <figcaption>${escape(project.imageCaption)} Select the image to view it full size.</figcaption>
-        </figure>\n` : `        <div class="media-placeholder case-placeholder" role="img"
-          aria-label="Development placeholder: ${escape(project.title)} gameplay image pending">
-          <span>Development placeholder</span>
-          <strong>${escape(project.title)} gameplay</strong>
-          <small>Real project screenshot or video to be added</small>
-        </div>\n`;
+        </figure>\n` : '';
   const related = projects.filter((entry) => entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
     `          <article class="card">
             <a class="project-media" href="${entry.slug}.html">
