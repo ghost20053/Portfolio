@@ -672,6 +672,21 @@ li {
   height: auto;
 }
 
+/* Keep genuine captures intact in consistent card preview areas. */
+.card:not(.project-featured) > .project-media {
+  display: block;
+  aspect-ratio: 16 / 9;
+}
+
+.card:not(.project-featured) > .project-media img {
+  height: 100%;
+  object-fit: contain;
+}
+
+.card > p.small {
+  flex: none;
+}
+
 .experiment-note {
   max-width: 820px;
   margin: 28px auto 0;

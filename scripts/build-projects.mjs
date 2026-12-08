@@ -16,6 +16,12 @@ for (const project of projects) {
     assert(project.imageAlt && project.imageCaption && project.imageWidth > 0 && project.imageHeight > 0,
       `${project.slug}: image needs alternative text, caption and dimensions`);
   }
+  for (const section of project.sections) {
+    for (const media of section.media || []) {
+      assert(media.image && media.alt && media.caption && media.width > 0 && media.height > 0,
+        `${project.slug}: section images need dimensions, alternative text and captions`);
+    }
+  }
 }
 let homepage = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 for (const asset of ['css/style.css', 'js/navigation.js']) {
@@ -42,6 +48,13 @@ for (const project of projects) {
   const sections = project.sections.map((section) => `      <section class="case-section">
         <h2>${escape(section.title)}</h2>
 ${section.paragraphs.map((text) => `        <p>${escape(text)}</p>`).join('\n')}
+${(section.media || []).map((media) => `        <figure class="case-image">
+          <a href="../assets/images/${escape(media.image)}" target="_blank" rel="noopener">
+            <img src="../assets/images/${escape(media.image)}" width="${media.width}" height="${media.height}"
+              loading="lazy" alt="${escape(media.alt)}">
+          </a>
+          <figcaption>${escape(media.caption)}</figcaption>
+        </figure>`).join('\n')}
 ${section.points ? `        <ul>\n${section.points.map((text) => `          <li>${escape(text)}</li>`).join('\n')}\n        </ul>\n` : ''}      </section>`).join('\n\n');
   const resources = project.resources.length ? `      <section class="case-section">
         <h2>Explore the project</h2>
@@ -68,8 +81,16 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
 ${project.pending.map((text) => `          <li>${escape(text)}</li>`).join('\n')}
         </ul>
       </aside>\n\n` : '';
-  const related = projects.filter((entry) => entry.slug !== project.slug).slice(0, 3).map((entry) =>
-    `          <a class="btn secondary" href="${entry.slug}.html">${escape(entry.title)} →</a>`).join('\n');
+  const related = projects.filter((entry) => entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
+    `          <article class="card">
+            <a class="project-media" href="${entry.slug}.html">
+              <img src="../assets/images/${escape(entry.image)}" width="${entry.imageWidth}" height="${entry.imageHeight}"
+                loading="lazy" alt="${escape(entry.imageAlt)}">
+            </a>
+            <span class="tag">${escape(entry.status)}</span>
+            <h3>${escape(entry.title)}</h3>
+            <a href="${entry.slug}.html">Explore the project →</a>
+          </article>`).join('\n');
   fs.writeFileSync(path.join(root, 'projects', `${project.slug}.html`), `<!DOCTYPE html>
 <html lang="en-AU">
   <head>
@@ -103,7 +124,7 @@ ${sections}
 
 ${resources}${pending}      <section class="case-section related-projects">
         <h2>More projects</h2>
-        <div class="actions">
+        <div class="grid">
 ${related}
         </div>
       </section>

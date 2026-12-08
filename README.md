@@ -81,6 +81,12 @@ For images in `assets/images`, supply `image`, `imageAlt`, `imageCaption`,
 `imageWidth` and `imageHeight` using the real dimensions. Keep missing evidence
 in `pending` until resolved; do not edit generated HTML directly.
 
+For images within a case-study section, add a `media` array to that section. Each
+entry needs `image` (filename under `assets/images`), `width`, `height`, `alt` and
+`caption`. They render as lazy-loaded, clickable figures using existing styling.
+Homepage project cards lead with their images; related-project cards reuse the
+verified cover metadata. Preview frames contain the entire image without cropping.
+
 No resume file exists here. The contact section offers an email request. After
 approval, place the current PDF at `assets/holden-phillips-resume.pdf` and replace
 that link. Add LinkedIn only after the profile URL is verified. Update skills in

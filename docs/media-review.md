@@ -2,6 +2,29 @@
 
 Reviewed 9 December 2026 on `Experiment`. No source game files were modified.
 
+## More visual project presentation
+
+Homepage project cards now lead with their existing verified images. Standard
+cards use a consistent 16:9 preview area with `object-fit: contain` to avoid
+cropping gameplay or title-screen content. Existing palette, typography, card
+backgrounds and responsive breakpoints remain. Related-project links are now
+image cards using the same project metadata. Removed the stale duplicate
+EyeForEye draft aside because the capstone already has a current featured card.
+
+Added two genuine in-page images:
+
+- `eye-for-eye-forest.png`: additional forest scene from the existing published
+  screenshot gallery, copied unchanged. Source:
+  `https://img.itch.zone/aW1hZ2UvMzkwOTYwMi8yMzUzOTE0OC5wbmc=/original/M1WXl4.png`.
+- `qubed-cubes.jpg`: virtual cube presentation image from local
+  `ExperimentalConference2026/PosterScreenshots/Previews/05_Cube_Controls.jpg`,
+  copied unchanged. It is not presented as a physical-prop photograph.
+
+Section media is stored in `data/projects.json`; no fabricated screenshots are
+used for projects still missing verified media. Static checks cover 10 pages and
+234 local links/assets. Visual review artifacts: `artifacts/visual-project-cards`.
+These branch changes are not automatically reflected on the published site.
+
 ## Eye for an Eye and Pigeon City — published images
 
 At Holden's request, checked both existing team publications and replaced their
