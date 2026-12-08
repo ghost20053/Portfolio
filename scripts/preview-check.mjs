@@ -11,7 +11,7 @@ const label = process.argv[2] || 'review';
 if (!/^[a-z-]+$/.test(label)) throw new Error('Use a simple review label');
 const output = path.join(root, 'artifacts', label);
 fs.mkdirSync(output, { recursive: true });
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png' };
 const server = http.createServer((request, response) => {
   const relative = decodeURIComponent(new URL(request.url, 'http://localhost').pathname).replace(/^\//, '') || 'index.html';
   const file = path.resolve(root, relative);

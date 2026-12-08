@@ -2,6 +2,20 @@
 
 Reviewed 9 December 2026 on `Experiment`. No source game files were modified.
 
+## Published Peddle Radio screenshot — final selection
+
+After Holden pointed out the existing itch.io screenshots, replaced the initial
+local debug-frame selection with `assets/images/peddle-radio-gameplay.png`.
+It is the unmodified 1920 × 1080 screenshot (1,469,279 bytes) from the team's
+[Peddle Radio publication](https://ghostrider20053.itch.io/pedel-radio), showing
+the radio desk and incoming-caller dialogue without the debug overlay.
+
+Source: `https://img.itch.zone/aW1hZ2UvNTMyNzQ4MC8zMjAxNzExNS5wbmc=/original/C22RyA.png`.
+Both published screenshots were inspected; the other showed an ending/menu overlay.
+The superseded local debug image is removed from website assets. The history below
+records the initial search, not the final Peddle Radio image choice. Office Game
+continues to use its verified local recording frame.
+
 ## Added media
 
 | Portfolio asset | Local source | Selection and treatment |

@@ -90,7 +90,7 @@ Run `node scripts/preview-check.mjs review` for an installed-Chrome review at fo
 viewport sizes. Screenshots and results are saved under ignored `artifacts/review`.
 Set `CHROME_PATH` if needed. No npm installation is required. The temporary local
 server and isolated headless browser close at completion. The preview server
-supports HTML, CSS, JavaScript and JPEG; extend its MIME map for other media types.
+supports HTML, CSS, JavaScript, JPEG and PNG; extend its MIME map for other media types.
 
 Recovery tag: `portfolio-before-overhaul-2026-12-09` at `6e05792`.
 Inspect old content with `git show portfolio-before-overhaul-2026-12-09:path/to/file`.

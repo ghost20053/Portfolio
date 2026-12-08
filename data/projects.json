@@ -137,14 +137,14 @@
       }
     ],
     "pending": [
-      "Current gameplay footage showing dialogue choices and the companion booklet; an early desk capture is included above.",
+      "A short gameplay demonstration showing dialogue choices and the companion booklet.",
       "A dialogue-tree implementation example and reflection on the 48-hour development process."
     ],
-    "image": "peddle-radio-prototype.jpg",
+    "image": "peddle-radio-gameplay.png",
     "imageWidth": 1920,
-    "imageHeight": 1020,
-    "imageAlt": "Peddle Radio development build showing the radio, microphone and monitor on the dispatcher desk.",
-    "imageCaption": "Development recording from June 2026: the dispatcher desk in Unreal Engine, with debug output visible. This is an early prototype capture."
+    "imageHeight": 1080,
+    "imageAlt": "Peddle Radio gameplay showing the radio desk, microphone and an incoming caller dialogue.",
+    "imageCaption": "Gameplay screenshot from the team’s published Peddle Radio itch.io page, showing the radio interface and dialogue."
   },
   {
     "slug": "maze-escape",

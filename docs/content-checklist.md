@@ -6,7 +6,7 @@ Updated 9 December 2026. Missing items are editorial tasks, not completed work.
 | --- | --- | --- |
 | Eye for an Eye | Level Designer and Programmer; user and published credits | Authored level walkthrough, layout/Blueprint example, iterations and dates |
 | Pigeon City | Level Designer and Programmer; user | Traversal clip, level screenshots, credits, repository mapping |
-| Peddle Radio | Lead Programmer; Unreal dialogue-tree system; user | Early desk still added from local recording. Still need actual dialogue tree, booklet, current branching conversation and jam reflection. |
+| Peddle Radio | Lead Programmer; Unreal dialogue-tree system; user | Published itch.io gameplay image added. Still need actual dialogue tree, booklet, current branching conversation and jam reflection. |
 | Office Game | Programming/level design; commits support switching, camera, email and completion flow | Early dialogue still added from local recording. Still need current gameplay loop, group credits, authored/assisted breakdown. |
 | QUBED | Research extension and conference booth; user | Physical cubes + headset video, approved booth photo, feedback and feature-level authorship |
 | Honours | First Class Honours; user | Formal conferral date only if needed; existing genuine image and demonstration retained |
