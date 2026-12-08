@@ -2,6 +2,27 @@
 
 Reviewed 9 December 2026 on `Experiment`. No source game files were modified.
 
+## Eye for an Eye and Pigeon City — published images
+
+At Holden's request, checked both existing team publications and replaced their
+homepage and case-study image placeholders using visually inspected originals:
+
+- `assets/images/eye-for-eye-gameplay.png`: 1920 × 1080, 2,632,613 bytes.
+  Creature and lantern-lit cabin gameplay image from
+  [Eye for an Eye](https://library-fae.itch.io/eye-for-an-eye).
+  Source: `https://img.itch.zone/aW1hZ2UvMzkwOTYwMi8yMzUzOTE1OC5wbmc=/original/5uBRvO.png`.
+- `assets/images/pigeon-city-title-screen.png`: 2758 × 1546, 1,825,007 bytes.
+  Title-screen image from [Pigeon City](https://krystallos-aurora.itch.io/pigeon-city),
+  labelled as a title screen rather than a platforming gameplay capture.
+  Source: `https://img.itch.zone/aW1nLzE2MzU4MjY2LnBuZw==/original/wnDc28.png`.
+
+Images are copied unchanged, with actual dimensions and descriptive alternative
+text. Homepage images use lazy loading and the existing project-media styling.
+These team images do not imply Holden authored every visible asset or level.
+Contribution-detail notices remain; Pigeon City still needs platforming footage.
+The earlier local-search findings below are historical and superseded for these
+two image slots. CSS and navigation behaviour remain unchanged.
+
 ## Published Peddle Radio screenshot — final selection
 
 After Holden pointed out the existing itch.io screenshots, replaced the initial

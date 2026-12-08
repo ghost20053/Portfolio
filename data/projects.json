@@ -45,9 +45,14 @@
       }
     ],
     "pending": [
-      "Gameplay images and a short walkthrough of a level I worked on.",
+      "A short walkthrough of a level I worked on.",
       "Feature-level contribution evidence, development dates and iteration reflections."
-    ]
+    ],
+    "image": "eye-for-eye-gameplay.png",
+    "imageWidth": 1920,
+    "imageHeight": 1080,
+    "imageAlt": "Eye for an Eye gameplay showing a creature outside a lantern-lit cabin in the forest.",
+    "imageCaption": "Gameplay screenshot from the team’s published Eye for an Eye itch.io page."
   },
   {
     "slug": "pigeon-city",
@@ -83,10 +88,15 @@
       }
     ],
     "pending": [
-      "Gameplay screenshots and a short demonstration.",
+      "Gameplay screenshots showing platforming and a short demonstration.",
       "Specific programming responsibilities and examples of levels I worked on.",
       "Team credits, development dates and a reflection on iteration."
-    ]
+    ],
+    "image": "pigeon-city-title-screen.png",
+    "imageWidth": 2758,
+    "imageHeight": 1546,
+    "imageAlt": "Pigeon City title screen featuring a pigeon, a city skyline and Play, Credits and Quit options.",
+    "imageCaption": "Title-screen image from the published Pigeon City itch.io page."
   },
   {
     "slug": "peddle-radio",
