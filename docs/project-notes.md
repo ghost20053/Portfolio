@@ -37,6 +37,8 @@ Project page: [Maze Escape](../projects/maze-escape.html)
 
 Project page: [QUBED](../projects/qubed.html)
 
+Current status confirmed by Holden on 9 December 2026: demo/prototype experiment, with no active development for now. Listed under Selected projects. The items below are optional future documentation or release tasks, not an active development roadmap.
+
 - [ ] A short headset demonstration showing the physical cubes and virtual response together.
 - [ ] Conference photograph and a short account of demonstration feedback.
 - [ ] Verified release build, setup guide and hardware requirements before adding a download.

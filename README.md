@@ -33,6 +33,7 @@ The build refreshes CSS/JavaScript cache versions automatically on every page.
 - First Class Honours confirmed by Holden on 9 December 2026; conferral date is not claimed.
 - Peddle Radio: Lead Programmer, responsible for the Unreal dialogue-tree system.
 - EGC 2026: research presentation, QUBED booth, creative exhibition and organisational help.
+- QUBED: demo/prototype experiment, with active development paused for now; listed under Selected projects.
 - Dark Matter stays excluded.
 
 ## Evidence and remaining editorial work
