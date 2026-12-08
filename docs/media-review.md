@@ -2,6 +2,26 @@
 
 Reviewed 9 December 2026 on `Experiment`. No source game files were modified.
 
+## Maze Escape — original portfolio demonstration
+
+The [original portfolio](https://sites.google.com/view/practice-resume1/home)
+contains an embedded video titled `s5340515_H_Phillips_Interactive_Character_Video.mp4`.
+The video itself shows the Maze Escape title screen and matching gameplay.
+Source: `https://drive.google.com/file/d/19a4Yp5fV73-f10UpED7n7C5bUW_pwTrC/view`.
+
+Visually inspected frames at 5, 10, 15, 20, 25 and 35 seconds. Added the 10-second
+running/maze frame as `maze-escape-gameplay.jpg` and the 15-second encounter as
+`maze-escape-guards.jpg`, both 1280 × 720. These are uncomposited JPEG frame exports;
+no generated or unrelated game imagery was substituted. The homepage and case
+study now show genuine media, and the case study links to the original video.
+The standalone image on that original homepage is Pigeon City's title screen,
+so it was not used for Maze Escape. The full video remains outside website assets.
+
+Confirmed exactly one Eye for an Eye project heading/card on the current homepage.
+Its skills link and related-project links point to the same case study. The old
+duplicate draft aside was removed in the preceding visual-card update. Keeping
+the detailed case study does not create a second project entry.
+
 ## More visual project presentation
 
 Homepage project cards now lead with their existing verified images. Standard

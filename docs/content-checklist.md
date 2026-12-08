@@ -11,7 +11,7 @@ Updated 9 December 2026. Missing items are editorial tasks, not completed work.
 | QUBED | Research extension and conference booth; user | Physical cubes + headset video, approved booth photo, feedback and feature-level authorship |
 | Honours | First Class Honours; user | Formal conferral date only if needed; existing genuine image and demonstration retained |
 | EGC 2026 | Research presentation, QUBED booth, creative-exhibition and organisational help | Talk title/date, programme link, approved event photograph; no formal committee title or publication inferred |
-| Maze Escape | Individual assignment; user | Maze/pursuit capture, behaviour-tree example, repository and tested build |
+| Maze Escape | Individual assignment; user | Original demonstration linked; maze and guard frames added. Still need behaviour-tree example, source repository and tested build availability. |
 | Technical experiments | Implementation inspected | Gameplay captures, development context, original vs tutorial/third-party/AI-assisted contributions |
 | Other candidates | Not yet attributed | Establish identity, scope and original work before media/publication |
 

@@ -193,20 +193,37 @@
           "Enemy behaviour: detecting and pursuing the player.",
           "Player movement: stamina as a constraint on evasion.",
           "Level design: a maze as the setting for navigation and escape."
+        ],
+        "media": [
+          {
+            "image": "maze-escape-guards.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt": "Maze Escape characters close together among stone maze walls, with the stamina bar visible.",
+            "caption": "Guard encounter captured from the original Maze Escape demonstration."
+          }
         ]
       }
     ],
     "resources": [
+      {
+        "label": "Watch the original Maze Escape demonstration",
+        "url": "https://drive.google.com/file/d/19a4Yp5fV73-f10UpED7n7C5bUW_pwTrC/view"
+      },
       {
         "label": "Original project portfolio",
         "url": "https://sites.google.com/view/practice-resume1/home"
       }
     ],
     "pending": [
-      "Gameplay screenshots and a short demonstration.",
       "Specific design decisions, iteration examples and lessons learned.",
       "Development dates, credits and playable build availability."
-    ]
+    ],
+    "image": "maze-escape-gameplay.jpg",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "imageAlt": "Maze Escape player character running between stone maze walls, with the stamina bar visible.",
+    "imageCaption": "Gameplay frame from the Maze Escape demonstration embedded in my original portfolio."
   },
   {
     "slug": "qubed",
