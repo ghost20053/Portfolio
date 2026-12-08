@@ -2,9 +2,21 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const projects = JSON.parse(fs.readFileSync(path.join(root, 'data/projects.json'), 'utf8'));
+assert.equal(new Set(projects.map((project) => project.slug)).size, projects.length, 'Project slugs must be unique');
+for (const project of projects) {
+  assert(/^[a-z0-9-]+$/.test(project.slug), 'Use lowercase, hyphenated project slugs');
+  for (const link of project.resources) {
+    assert(new URL(link.url).protocol === 'https:', `${project.slug}: resource links must use HTTPS`);
+  }
+  if (project.image) {
+    assert(project.imageAlt && project.imageCaption && project.imageWidth > 0 && project.imageHeight > 0,
+      `${project.slug}: image needs alternative text, caption and dimensions`);
+  }
+}
 let homepage = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 for (const asset of ['css/style.css', 'js/navigation.js']) {
   const version = createHash('sha256').update(fs.readFileSync(path.join(root, asset)))
@@ -39,10 +51,10 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
       </section>\n` : '';
   const image = project.image ? `        <figure class="case-image">
           <a href="../assets/images/${escape(project.image)}" target="_blank" rel="noopener">
-            <img src="../assets/images/${escape(project.image)}" width="1260" height="540"
+            <img src="../assets/images/${escape(project.image)}" width="${project.imageWidth}" height="${project.imageHeight}"
               alt="${escape(project.imageAlt)}">
           </a>
-          <figcaption>Original Honours prototype demonstration. Select the image to view it full size.</figcaption>
+          <figcaption>${escape(project.imageCaption)} Select the image to view it full size.</figcaption>
         </figure>\n` : `        <div class="media-placeholder case-placeholder" role="img"
           aria-label="Development placeholder: ${escape(project.title)} gameplay image pending">
           <span>Development placeholder</span>
@@ -56,7 +68,7 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
 ${project.pending.map((text) => `          <li>${escape(text)}</li>`).join('\n')}
         </ul>
       </aside>\n\n` : '';
-  const related = projects.filter((entry) => entry.slug !== project.slug).map((entry) =>
+  const related = projects.filter((entry) => entry.slug !== project.slug).slice(0, 3).map((entry) =>
     `          <a class="btn secondary" href="${entry.slug}.html">${escape(entry.title)} →</a>`).join('\n');
   fs.writeFileSync(path.join(root, 'projects', `${project.slug}.html`), `<!DOCTYPE html>
 <html lang="en-AU">
@@ -96,7 +108,7 @@ ${related}
         </div>
       </section>
       <footer class="footer">
-        <span>© 2026 Holden Phillips · Technical Game Designer</span>
+        <span>© 2026 Holden Phillips · Game Designer &amp; Developer</span>
         <a href="mailto:holdenjp1@outlook.com">Contact Holden ↗</a>
       </footer>
     </main>

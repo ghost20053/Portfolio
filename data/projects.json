@@ -1,5 +1,94 @@
 [
   {
+    "slug": "eye-for-eye",
+    "title": "Eye for an Eye",
+    "category": "Third-year capstone · Collaborative game",
+    "summary": "A survival horror prototype set in a forest inspired by Celtic mythology, combining stealth, exploration and resource management.",
+    "status": "Public demo available",
+    "facts": {
+      "Engine": "Unreal Engine",
+      "My role": "Level Designer and Programmer",
+      "Context": "Third-year Bachelor of Games Design capstone",
+      "Platform": "Windows"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Players explore a hostile forest, gather runes and uncover memories while avoiding a pursuing threat. The project brings together environmental storytelling and survival-focused play."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I contributed level design and programming as part of the capstone team. The published game credits list me in both roles.",
+          "This was a collaborative production across art, narrative, sound, design and programming. Specific levels and systems will be documented with development evidence in this case study."
+        ]
+      },
+      {
+        "title": "Development history",
+        "paragraphs": [
+          "The project was previously called Darkpine. EyeForEye is the later repository name; the published game is titled Eye for an Eye. These are stages of one project, presented here as a single case study."
+        ]
+      },
+      {
+        "title": "Availability and credits",
+        "paragraphs": [
+          "A Windows demo is available through the existing team publication. Visit the game page for the complete credits and download. The publication declares that no generative AI was used."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Play the demo and read the team credits",
+        "url": "https://library-fae.itch.io/eye-for-an-eye"
+      }
+    ],
+    "pending": [
+      "Gameplay images and a short walkthrough of a level I worked on.",
+      "Feature-level contribution evidence, development dates and iteration reflections."
+    ]
+  },
+  {
+    "slug": "pigeon-city",
+    "title": "Pigeon City",
+    "category": "Group project · Unity",
+    "summary": "A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.",
+    "status": "Released game",
+    "facts": {
+      "Engine": "Unity",
+      "Project type": "Group project",
+      "My contributions": "Programming and level design",
+      "Context": "Second-year Bachelor of Games Design project",
+      "My role": "Level Designer and Programmer"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I worked as a Level Designer and Programmer on this second-year Bachelor of Games Design group project."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "View the game and download on itch.io",
+        "url": "https://krystallos-aurora.itch.io/pigeon-city"
+      }
+    ],
+    "pending": [
+      "Gameplay screenshots and a short demonstration.",
+      "Specific programming responsibilities and examples of levels I worked on.",
+      "Team credits, development dates and a reflection on iteration."
+    ]
+  },
+  {
     "slug": "peddle-radio",
     "title": "Peddle Radio",
     "category": "Team Misfits · 48-hour game jam",
@@ -9,7 +98,10 @@
       "Team": "Team Misfits",
       "Project type": "48-hour game jam",
       "Platform": "Windows",
-      "Players": "Solo or two-player cooperative play"
+      "Players": "Solo or two-player cooperative play",
+      "Engine": "Unreal Engine 5.4",
+      "Team size": "Seven credited contributors",
+      "My role": "Lead Programmer"
     },
     "sections": [
       {
@@ -17,6 +109,24 @@
         "paragraphs": [
           "Players use the radio interface and guide booklet together to navigate conversations and make triage decisions. In cooperative play, one player operates the app while the other consults the booklet.",
           "The itch.io download includes the playable build and manual."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I was the lead programmer and created the dialogue-tree system in Unreal Engine. The system supports the branching conversations at the centre of the dispatcher experience.",
+          "Working within a 48-hour jam meant developing this system alongside the team’s interface, written scenarios and companion booklet."
+        ],
+        "points": [
+          "Lead programming for the team prototype.",
+          "Implementation of the Unreal Engine dialogue-tree system."
+        ]
+      },
+      {
+        "title": "Jam context and credits",
+        "paragraphs": [
+          "Created by Team Misfits for the RFDS 48-hour game jam. This student prototype is shared for playtesting and portfolio use, rather than as an official RFDS product or clinical guide.",
+          "The existing game page includes the full team credits and declares that no generative AI was used."
         ]
       }
     ],
@@ -27,8 +137,8 @@
       }
     ],
     "pending": [
-      "My specific responsibilities and contributions.",
-      "Gameplay screenshots and development reflections."
+      "Gameplay screenshots showing dialogue choices and the companion booklet.",
+      "A dialogue-tree implementation example and reflection on the 48-hour development process."
     ]
   },
   {
@@ -75,40 +185,61 @@
     ]
   },
   {
-    "slug": "pigeon-city",
-    "title": "Pigeon City",
-    "category": "Group project · Unity",
-    "summary": "A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.",
-    "status": "Released game",
+    "slug": "qubed",
+    "title": "QUBED",
+    "category": "Experimental Games Conference 2026 · Tangible VR",
+    "summary": "A tangible VR laboratory experience connecting physical cubes with virtual experiments in gravity, energy and magnetic interaction.",
+    "status": "Showcased at Experimental Games Conference 2026",
+    "image": "qubed-laboratory.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "QUBED laboratory scene with a glowing energy core and suspended objects above a platform.",
+    "imageCaption": "Laboratory presentation capture from the QUBED project’s poster screenshots; not a headset photograph.",
     "facts": {
-      "Engine": "Unity",
-      "Project type": "Group project",
-      "My contributions": "Programming and level design"
+      "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
+      "Context": "Experimental Games Conference 2026 demonstration",
+      "Focus": "Tangible interaction and physical–virtual correspondence",
+      "Availability": "Public download not yet announced"
     },
     "sections": [
       {
-        "title": "Project overview",
+        "title": "From research to a playable experience",
         "paragraphs": [
-          "Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home."
+          "QUBED develops the physical–virtual correspondence ideas explored in my Honours research into a laboratory demonstration. QR-labelled physical cubes provide tangible inputs for virtual experiments.",
+          "This is a separate project from the submitted Honours artefact, with its own interaction sequence and presentation."
         ]
       },
       {
-        "title": "My contribution",
+        "title": "Interaction and feedback",
         "paragraphs": [
-          "I contributed programming and level design as part of the group project."
+          "The implementation brings together hand-based calibration, object materialisation, gravity activation, an energy core and magnetic orbiting. Sequence validation leads to different endings, supported by world-space messages, lighting and audio feedback.",
+          "The development records document changes to onboarding, presentation and the return to passthrough before restarting the experience."
+        ],
+        "points": [
+          "Calibration connects the physical starting arrangement with the virtual scene.",
+          "Gravity and energy experiments provide distinct stages of interaction.",
+          "Visual and audio feedback communicate activation and outcomes."
+        ]
+      },
+      {
+        "title": "Conference demonstration",
+        "paragraphs": [
+          "I showcased QUBED at a demonstration booth at Experimental Games Conference 2026, alongside presenting my Honours research. The prototype builds on and expands that research through a separate interactive experience."
+        ]
+      },
+      {
+        "title": "Development and testing",
+        "paragraphs": [
+          "The project has involved iterative technical development, including AI-assisted implementation and review. The design decisions, integration and evaluation remain part of my development responsibilities.",
+          "Headset interaction, physical setup and performance need to be evaluated together. A future public release will include verified setup instructions and hardware requirements; no downloadable build is linked here yet."
         ]
       }
     ],
-    "resources": [
-      {
-        "label": "View the game and download on itch.io",
-        "url": "https://krystallos-aurora.itch.io/pigeon-city"
-      }
-    ],
+    "resources": [],
     "pending": [
-      "Gameplay screenshots and a short demonstration.",
-      "Specific programming responsibilities and examples of levels I worked on.",
-      "Team credits, development dates and a reflection on iteration."
+      "A short headset demonstration showing the physical cubes and virtual response together.",
+      "Conference photograph and a short account of demonstration feedback.",
+      "Verified release build, setup guide and hardware requirements before adding a download."
     ]
   },
   {
@@ -128,6 +259,13 @@
         "title": "Project overview",
         "paragraphs": [
           "A group project bringing together office interactions and gameplay systems in a top-down setting. My contributions focus on programming and level design."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "My role combines programming and level design. Development commits record my work on character switching, camera follow, email-sorting interactions and interface changes.",
+          "I also worked on the demo’s completion and player-health flow. These contributions form part of a shared group project rather than sole authorship of the entire game."
         ]
       },
       {
@@ -156,17 +294,81 @@
     ]
   },
   {
+    "slug": "enemy-ai",
+    "title": "Enemy AI Experiment",
+    "category": "Technical experiment · Unity",
+    "summary": "A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.",
+    "status": "Technical prototype",
+    "facts": {
+      "Engine": "Unity · C#",
+      "Focus": "Navigation and enemy behaviour",
+      "Availability": "Source repository"
+    },
+    "sections": [
+      {
+        "title": "Behaviour in the prototype",
+        "paragraphs": [
+          "The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places.",
+          "This entry describes the prototype’s implementation. A contribution breakdown and playable demonstration are still being prepared."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Explore the source repository",
+        "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity"
+      }
+    ],
+    "pending": [
+      "Confirm original work versus tutorial or starter code.",
+      "Gameplay capture, development context and a short reflection."
+    ]
+  },
+  {
+    "slug": "ai-physics",
+    "title": "AI & Physics Prototype",
+    "category": "Technical experiment · Unity",
+    "summary": "A Unity gameplay prototype combining enemy navigation, projectile attacks, ragdoll reactions and power-ups.",
+    "status": "Technical prototype",
+    "facts": {
+      "Engine": "Unity · C#",
+      "Focus": "AI behaviour and physics interactions",
+      "Availability": "Source repository"
+    },
+    "sections": [
+      {
+        "title": "Systems explored",
+        "paragraphs": [
+          "The source combines NavMesh patrol with distance-triggered reactions and projectile attacks. Damage handling can transition an enemy into a ragdoll state, while separate scripts manage power-ups and projectiles.",
+          "The reaction radius is distance-based; it is not a simulation of sound propagation. This prototype is presented as an experiment rather than a finished game."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Explore the source repository",
+        "url": "https://github.com/ghost20053/AI_-_Physics"
+      }
+    ],
+    "pending": [
+      "Confirm assignment context and feature-level authorship.",
+      "Capture enemy behaviour, physics reactions and a tested gameplay sequence."
+    ]
+  },
+  {
     "slug": "honours-research",
-    "title": "Physical–Virtual Interaction",
+    "title": "Designing Physical–Virtual Correspondence",
     "category": "Interaction design · Honours research",
     "summary": "Practice-led research into aligning physical objects with virtual representations for interaction in VR.",
-    "status": "Research submitted · Awaiting assessment",
+    "status": "First Class Honours",
     "image": "honours-demonstration.jpg",
     "imageAlt": "Physical tabletop setup and the corresponding headset view from the Honours demonstration.",
     "facts": {
       "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
       "Focus": "Interaction design, calibration and reflective development",
-      "Outcome": "Research artefact, development journal and developer toolkit"
+      "Outcome": "Research artefact, development journal and developer toolkit",
+      "Research title": "Designing Physical–Virtual Correspondence: Tangible Objects in Virtual Reality",
+      "Qualification": "Bachelor of Cinematic Arts (Honours) · First Class Honours"
     },
     "sections": [
       {
@@ -189,6 +391,13 @@
           "Three Action Research cycles documented experiments, technical constraints and design revisions. The supporting toolkit translates those observations into reflective questions about intended action, physical counterparts, correspondence, system knowledge, starting arrangements and onboarding.",
           "These are practice-derived findings from documented development, not independently validated claims about usability or tracking accuracy. Later QR-tracking experiments are a separate extension of this research."
         ]
+      },
+      {
+        "title": "A resource for practitioners",
+        "paragraphs": [
+          "The Physical–Virtual Correspondence Design Toolkit translates the research into questions for designers and developers working with tangible objects in VR. It covers intended actions, physical counterparts, correspondence, system knowledge, starting arrangements and onboarding.",
+          "The dedicated website brings together the design considerations, prototype setup, downloadable research artefact and development evidence. QUBED is a later application of this work, separate from the original research artefact."
+        ]
       }
     ],
     "resources": [
@@ -208,32 +417,9 @@
         "label": "Browse the research evidence",
         "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/evidence.html#archive"
       }
-    ]
-  },
-  {
-    "slug": "eye-for-eye",
-    "title": "EyeForEye",
-    "category": "Group project",
-    "summary": "A group project originally developed under the name Darkpine. The repository was recreated when the project was renamed EyeForEye.",
-    "status": "Case study in preparation",
-    "facts": {
-      "Project type": "Group project",
-      "Final title": "EyeForEye",
-      "Earlier title": "Darkpine"
-    },
-    "sections": [
-      {
-        "title": "Project history",
-        "paragraphs": [
-          "Darkpine and EyeForEye refer to the same project. EyeForEye is the final name; the earlier repository records its development before the rename."
-        ]
-      }
     ],
-    "resources": [],
-    "pending": [
-      "Project overview, genre and development status.",
-      "My specific responsibilities, team credits and technologies used.",
-      "Gameplay screenshots, demonstration and any public release link."
-    ]
+    "imageWidth": 1260,
+    "imageHeight": 540,
+    "imageCaption": "Original Honours prototype demonstration: physical setup beside the headset view."
   }
 ]

@@ -63,8 +63,9 @@ const navigationIds = [...navigation.matchAll(/href="#([^"]+)"/g)].map((m) => m[
 assert.deepEqual(navigationIds, sections.slice(1), 'Navigation must follow section order');
 assert(home.includes('Project Butterfly'), 'Keep the approved experiment entry');
 assert(!home.includes('Dark Matter'), 'Dark Matter remains excluded');
-assert(home.includes('Technical Game Designer'), 'Missing professional identity');
-assert(home.includes('Awaiting assessment'), 'Preserve Honours status');
+assert(home.includes('Game Designer &amp; Developer'), 'Missing professional identity');
+assert(home.includes('First Class Honours'), 'Preserve confirmed Honours outcome');
+assert(!home.includes('Awaiting assessment'), 'Remove superseded Honours status');
 console.log(`Passed: ${pages.length} pages, ${checkedLinks} local links/assets, HTML structure, image attributes and content checks.`);
 if (placeholderPages.length) {
   console.log(`Development placeholders remain in: ${placeholderPages.join(', ')}`);
