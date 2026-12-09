@@ -1,0 +1,444 @@
+[
+  {
+    "slug": "eye-for-eye",
+    "title": "Eye for an Eye",
+    "category": "Third-year capstone · Collaborative game",
+    "summary": "A survival horror prototype set in a forest inspired by Celtic mythology, combining stealth, exploration and resource management.",
+    "status": "Public demo available",
+    "facts": {
+      "Engine": "Unreal Engine",
+      "My role": "Level Designer and Programmer",
+      "Context": "Third-year Bachelor of Games Design capstone",
+      "Platform": "Windows"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Players explore a hostile forest, gather runes and uncover memories while avoiding a pursuing threat. The project brings together environmental storytelling and survival-focused play."
+        ],
+        "media": [
+          {
+            "image": "eye-for-eye-forest.png",
+            "width": 2394,
+            "height": 1316,
+            "alt": "A lantern illuminates dense forest foliage with a creature silhouetted in the distance.",
+            "caption": "Forest gameplay screenshot from the team’s Eye for an Eye itch.io publication."
+          }
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I contributed level design and programming as part of the capstone team. The published game credits list me in both roles.",
+          "This was a collaborative production across art, narrative, sound, design and programming."
+        ]
+      },
+      {
+        "title": "Development history",
+        "paragraphs": [
+          "Originally developed as Darkpine, the project became Eye for an Eye during production. The team created a new repository when the name changed."
+        ]
+      },
+      {
+        "title": "Availability and credits",
+        "paragraphs": [
+          "A Windows demo is available through the existing team publication. Visit the game page for the complete credits and download. The publication declares that no generative AI was used."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Play the demo and read the team credits",
+        "url": "https://library-fae.itch.io/eye-for-an-eye"
+      }
+    ],
+    "image": "eye-for-eye-gameplay.png",
+    "imageWidth": 1920,
+    "imageHeight": 1080,
+    "imageAlt": "Eye for an Eye gameplay showing a creature outside a lantern-lit cabin in the forest.",
+    "imageCaption": "Gameplay screenshot from the team’s published Eye for an Eye itch.io page."
+  },
+  {
+    "slug": "pigeon-city",
+    "title": "Pigeon City",
+    "category": "Group project · Unity",
+    "summary": "A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.",
+    "status": "Released game",
+    "facts": {
+      "Engine": "Unity",
+      "Project type": "Group project",
+      "My contributions": "Programming and level design",
+      "Context": "Second-year Bachelor of Games Design project",
+      "My role": "Level Designer and Programmer"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I worked as a Level Designer and Programmer on this second-year Bachelor of Games Design group project."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "View the game and download on itch.io",
+        "url": "https://krystallos-aurora.itch.io/pigeon-city"
+      }
+    ],
+    "image": "pigeon-city-title-screen.png",
+    "imageWidth": 2758,
+    "imageHeight": 1546,
+    "imageAlt": "Pigeon City title screen featuring a pigeon, a city skyline and Play, Credits and Quit options.",
+    "imageCaption": "Title-screen image from the published Pigeon City itch.io page."
+  },
+  {
+    "slug": "peddle-radio",
+    "title": "Peddle Radio",
+    "category": "Team Misfits · 48-hour game jam",
+    "summary": "A team-developed prototype about a 1940s radio dispatcher helping rural callers through a digital radio interface and a companion guide booklet.",
+    "status": "Game jam prototype",
+    "facts": {
+      "Team": "Team Misfits",
+      "Project type": "48-hour game jam",
+      "Platform": "Windows",
+      "Players": "Solo or two-player cooperative play",
+      "Engine": "Unreal Engine 5.4",
+      "Team size": "Seven credited contributors",
+      "My role": "Lead Programmer"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Players use the radio interface and guide booklet together to navigate conversations and make triage decisions. In cooperative play, one player operates the app while the other consults the booklet.",
+          "The itch.io download includes the playable build and manual."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I was the lead programmer and created the dialogue-tree system in Unreal Engine. The system supports the branching conversations at the centre of the dispatcher experience.",
+          "Working within a 48-hour jam meant developing this system alongside the team’s interface, written scenarios and companion booklet."
+        ],
+        "points": [
+          "Lead programming for the team prototype.",
+          "Implementation of the Unreal Engine dialogue-tree system."
+        ]
+      },
+      {
+        "title": "Jam context and credits",
+        "paragraphs": [
+          "Created by Team Misfits for the RFDS 48-hour game jam. This student prototype is shared for playtesting and portfolio use, rather than as an official RFDS product or clinical guide.",
+          "The existing game page includes the full team credits and declares that no generative AI was used."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "View the game and download on itch.io",
+        "url": "https://ghostrider20053.itch.io/pedel-radio"
+      }
+    ],
+    "image": "peddle-radio-gameplay.png",
+    "imageWidth": 1920,
+    "imageHeight": 1080,
+    "imageAlt": "Peddle Radio gameplay showing the radio desk, microphone and an incoming caller dialogue.",
+    "imageCaption": "Gameplay screenshot from the team’s published Peddle Radio itch.io page, showing the radio interface and dialogue."
+  },
+  {
+    "slug": "maze-escape",
+    "title": "Maze Escape",
+    "category": "Individual assignment · Unreal Engine",
+    "summary": "A third-person maze escape prototype exploring enemy pursuit, line-of-sight and the player's ability to evade AI guards.",
+    "status": "Completed prototype",
+    "facts": {
+      "Engine": "Unreal Engine 5",
+      "Focus": "AI behaviour trees, gameplay logic and level design",
+      "Format": "Third-person prototype",
+      "Project type": "Individual assignment"
+    },
+    "sections": [
+      {
+        "title": "Design objective",
+        "paragraphs": [
+          "Build an escape experience around navigating a maze while avoiding AI guards. The core interaction connects spatial navigation with the pressure of being detected and pursued."
+        ]
+      },
+      {
+        "title": "Gameplay systems",
+        "paragraphs": [
+          "The prototype experiments with Unreal Engine behaviour trees, enemy line-of-sight and pursuit. A stamina constraint limits the player's ability to evade enemies, bringing movement decisions into the escape loop."
+        ],
+        "points": [
+          "Enemy behaviour: detecting and pursuing the player.",
+          "Player movement: stamina as a constraint on evasion.",
+          "Level design: a maze as the setting for navigation and escape."
+        ],
+        "media": [
+          {
+            "image": "maze-escape-guards.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt": "Maze Escape characters close together among stone maze walls, with the stamina bar visible.",
+            "caption": "Guard encounter captured from the original Maze Escape demonstration."
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Watch the original Maze Escape demonstration",
+        "url": "https://drive.google.com/file/d/19a4Yp5fV73-f10UpED7n7C5bUW_pwTrC/view"
+      },
+      {
+        "label": "Original project portfolio",
+        "url": "https://sites.google.com/view/practice-resume1/home"
+      }
+    ],
+    "image": "maze-escape-gameplay.jpg",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "imageAlt": "Maze Escape player character running between stone maze walls, with the stamina bar visible.",
+    "imageCaption": "Gameplay frame from the Maze Escape demonstration embedded in my original portfolio."
+  },
+  {
+    "slug": "qubed",
+    "title": "QUBED",
+    "category": "Experimental Games Conference 2026 · Tangible VR",
+    "summary": "A tangible VR laboratory experience connecting physical cubes with virtual experiments in gravity, energy and magnetic interaction.",
+    "status": "Demo · Prototype experiment",
+    "image": "qubed-laboratory.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "QUBED laboratory scene with a glowing energy core and suspended objects above a platform.",
+    "imageCaption": "Laboratory presentation capture from the QUBED project’s poster screenshots.",
+    "facts": {
+      "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
+      "Context": "Experimental Games Conference 2026 demonstration",
+      "Focus": "Tangible interaction and physical–virtual correspondence",
+      "Availability": "Conference demonstration · No public download"
+    },
+    "sections": [
+      {
+        "title": "From research to a playable experience",
+        "paragraphs": [
+          "QUBED develops the physical–virtual correspondence ideas explored in my Honours research into a laboratory demonstration. QR-labelled physical cubes provide tangible inputs for virtual experiments.",
+          "This is a separate project from the submitted Honours artefact, with its own interaction sequence and presentation."
+        ]
+      },
+      {
+        "title": "Interaction and feedback",
+        "paragraphs": [
+          "The implementation brings together hand-based calibration, object materialisation, gravity activation, an energy core and magnetic orbiting. Sequence validation leads to different endings, supported by world-space messages, lighting and audio feedback.",
+          "The development records document changes to onboarding, presentation and the return to passthrough before restarting the experience."
+        ],
+        "points": [
+          "Calibration connects the physical starting arrangement with the virtual scene.",
+          "Gravity and energy experiments provide distinct stages of interaction.",
+          "Visual and audio feedback communicate activation and outcomes."
+        ],
+        "media": [
+          {
+            "image": "qubed-cubes.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "Red and cyan virtual cubes on the QUBED laboratory floor.",
+            "caption": "Virtual cube presentation capture from QUBED’s project screenshots."
+          }
+        ]
+      },
+      {
+        "title": "Conference demonstration",
+        "paragraphs": [
+          "I showcased QUBED at a demonstration booth at Experimental Games Conference 2026, alongside presenting my Honours research. The prototype builds on and expands that research through a separate interactive experience."
+        ]
+      },
+      {
+        "title": "Development and testing",
+        "paragraphs": [
+          "The project has involved iterative technical development, including AI-assisted implementation and review. The design decisions, integration and evaluation remain part of my development responsibilities.",
+          "The prototype brings together headset interaction, physical setup and performance as connected design and testing considerations."
+        ]
+      }
+    ],
+    "resources": []
+  },
+  {
+    "slug": "office-game",
+    "title": "2D Office Game",
+    "category": "Gameplay systems · Unity",
+    "summary": "A top-down office prototype connecting dialogue, work-themed minigames, character interactions and combat.",
+    "status": "Vertical slice in development",
+    "facts": {
+      "Engine": "Unity 2022 · C#",
+      "My contributions": "Programming and level design",
+      "Format": "2D gameplay prototype",
+      "Project type": "Group project"
+    },
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "A group project bringing together office interactions and gameplay systems in a top-down setting. My contributions focus on programming and level design."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "My role combines programming and level design. Development commits record my work on character switching, camera follow, email-sorting interactions and interface changes.",
+          "I also worked on the demo’s completion and player-health flow as part of the shared group project."
+        ]
+      },
+      {
+        "title": "Systems in the prototype",
+        "paragraphs": [
+          "The project includes printer and email-sorting minigames, dialogue, character switching, interactions, combat and a day/night transition. These systems connect individual activities within a shared game environment."
+        ],
+        "points": [
+          "Work-themed minigames provide distinct interaction tasks.",
+          "Dialogue and job progression connect tasks with character interactions.",
+          "Combat, player health and interface systems support encounter feedback."
+        ]
+      },
+      {
+        "title": "Development status",
+        "paragraphs": [
+          "The project is an ongoing vertical slice combining office interactions, minigames and combat."
+        ]
+      }
+    ],
+    "resources": [],
+    "image": "office-game-dialogue.jpg",
+    "imageWidth": 950,
+    "imageHeight": 470,
+    "imageAlt": "Early Office Game prototype showing a coworker dialogue asking the player to handle a printer task.",
+    "imageCaption": "Early Unity Editor play-mode capture from October 2026 showing coworker dialogue and prototype visuals."
+  },
+  {
+    "slug": "enemy-ai",
+    "title": "Enemy AI Experiment",
+    "category": "Technical experiment · Unity",
+    "summary": "A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.",
+    "status": "Technical prototype",
+    "facts": {
+      "Engine": "Unity · C#",
+      "Focus": "Navigation and enemy behaviour",
+      "Availability": "Source repository"
+    },
+    "sections": [
+      {
+        "title": "Behaviour in the prototype",
+        "paragraphs": [
+          "The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Explore the source repository",
+        "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity"
+      }
+    ]
+  },
+  {
+    "slug": "ai-physics",
+    "title": "AI & Physics Prototype",
+    "category": "Technical experiment · Unity",
+    "summary": "A Unity gameplay prototype combining enemy navigation, projectile attacks, ragdoll reactions and power-ups.",
+    "status": "Technical prototype",
+    "facts": {
+      "Engine": "Unity · C#",
+      "Focus": "AI behaviour and physics interactions",
+      "Availability": "Source repository"
+    },
+    "sections": [
+      {
+        "title": "Systems explored",
+        "paragraphs": [
+          "The source combines NavMesh patrol with distance-triggered reactions and projectile attacks. Damage handling can transition an enemy into a ragdoll state, while separate scripts manage power-ups and projectiles.",
+          "The reaction radius is distance-based; it is not a simulation of sound propagation. This prototype is presented as an experiment rather than a finished game."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Explore the source repository",
+        "url": "https://github.com/ghost20053/AI_-_Physics"
+      }
+    ]
+  },
+  {
+    "slug": "honours-research",
+    "title": "Designing Physical–Virtual Correspondence",
+    "category": "Interaction design · Honours research",
+    "summary": "Practice-led research into aligning physical objects with virtual representations for interaction in VR.",
+    "status": "First Class Honours",
+    "image": "honours-demonstration.jpg",
+    "imageAlt": "Physical tabletop setup and the corresponding headset view from the Honours demonstration.",
+    "facts": {
+      "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
+      "Focus": "Interaction design, calibration and reflective development",
+      "Outcome": "Research artefact, development journal and developer toolkit",
+      "Research title": "Designing Physical–Virtual Correspondence: Tangible Objects in Virtual Reality",
+      "Qualification": "Bachelor of Cinematic Arts (Honours) · First Class Honours"
+    },
+    "sections": [
+      {
+        "title": "Design question",
+        "paragraphs": [
+          "What design considerations emerge when aligning physical objects with virtual representations for interaction in VR?",
+          "The prototype pairs a virtual tabletop scene with physical objects, including a table, cubes and a chest. The original research uses untracked physical props and a controlled starting arrangement."
+        ]
+      },
+      {
+        "title": "Calibration and onboarding",
+        "paragraphs": [
+          "Early virtual hand targets could trigger calibration while asking the user to reach away from the real tabletop. The later approach used a two-hand tabletop interaction to connect the starting position with physical contact.",
+          "This iteration treated calibration and onboarding as one design problem: the instructions, the physical setup and the system's success condition needed to describe the same action."
+        ]
+      },
+      {
+        "title": "Evidence and reflection",
+        "paragraphs": [
+          "Three Action Research cycles documented experiments, technical constraints and design revisions. The supporting toolkit translates those observations into reflective questions about intended action, physical counterparts, correspondence, system knowledge, starting arrangements and onboarding.",
+          "These are practice-derived findings from documented development, not independently validated claims about usability or tracking accuracy. Later QR-tracking experiments are a separate extension of this research."
+        ]
+      },
+      {
+        "title": "A resource for practitioners",
+        "paragraphs": [
+          "The Physical–Virtual Correspondence Design Toolkit translates the research into questions for designers and developers working with tangible objects in VR. It covers intended actions, physical counterparts, correspondence, system knowledge, starting arrangements and onboarding.",
+          "The dedicated website brings together the design considerations, prototype setup, downloadable research artefact and development evidence. QUBED is a later application of this work, separate from the original research artefact."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "label": "Watch the narrated demonstration",
+        "url": "https://youtu.be/ANQCv5A1SBs"
+      },
+      {
+        "label": "Explore the Honours toolkit",
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/"
+      },
+      {
+        "label": "Windows prototype and setup requirements",
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/prototype.html#download"
+      },
+      {
+        "label": "Browse the research evidence",
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/evidence.html#archive"
+      }
+    ],
+    "imageWidth": 1260,
+    "imageHeight": 540,
+    "imageCaption": "Original Honours prototype demonstration: physical setup beside the headset view."
+  }
+]
