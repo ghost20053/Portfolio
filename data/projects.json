@@ -8,8 +8,9 @@
     "facts": {
       "Engine": "Unreal Engine",
       "My role": "Level Designer and Programmer",
-      "Context": "Third-year Bachelor of Games Design capstone",
-      "Platform": "Windows"
+      "Context": "Game Studio 3 and 4 · Bachelor of Games Design capstone",
+      "Platform": "Windows",
+      "Year": "2025"
     },
     "sections": [
       {
@@ -30,14 +31,16 @@
       {
         "title": "My contribution",
         "paragraphs": [
-          "I contributed level design and programming as part of the capstone team. The published game credits list me in both roles.",
-          "This was a collaborative production across art, narrative, sound, design and programming."
+          "I contributed level design and programming across two stages of this team capstone. My work connected enemy behaviour, progression, interface feedback and the forest environment.",
+          "During the first stage, I worked on patrol and chase behaviour, hiding interactions, collectables and a collection-gated exit. I also integrated menus and HUD feedback, toggleable VHS post-processing and the opening cinematic.",
+          "In the later stage, I worked on procedural forest generation and refinement, in-engine level design and a sequenced tutorial introducing the controls. I replaced greybox assets with team-created art and supported repository setup, maintenance and bug fixing."
         ]
       },
       {
         "title": "Development history",
         "paragraphs": [
-          "Originally developed as Darkpine, the project became Eye for an Eye during production. The team created a new repository when the name changed."
+          "Originally developed as Darkpine, the project became Eye for an Eye during production. Development moved from Unity to Unreal Engine, and the team created a new repository when the name changed.",
+          "The environment was a collaborative effort: my early terrain and layout work used a teammate’s map, while later level work integrated the team’s art. My programming work drew on technical documentation and tutorials alongside project-specific implementation."
         ]
       },
       {
@@ -69,8 +72,10 @@
       "Engine": "Unity",
       "Project type": "Group project",
       "My contributions": "Programming and level design",
-      "Context": "Second-year Bachelor of Games Design project",
-      "My role": "Level Designer and Programmer"
+      "Context": "Games Level Design · Bachelor of Games Design",
+      "My role": "Level Designer and Programmer",
+      "Year": "2024",
+      "Team size": "Three"
     },
     "sections": [
       {
@@ -82,7 +87,14 @@
       {
         "title": "My contribution",
         "paragraphs": [
-          "I worked as a Level Designer and Programmer on this second-year Bachelor of Games Design group project."
+          "I designed and refined the middle rooftop and balcony section, configured bounce pads and adjusted jump distances. I also set up the Unity project and GitHub version control.",
+          "My programming work included fixes to spike damage, scene exits and respawns, alongside the main menu, credits and pause interface. The project built on a supplied Unity example; teammates contributed art, animation, cutscenes and sound."
+        ]
+      },
+      {
+        "title": "Playtesting and iteration",
+        "paragraphs": [
+          "I observed playtests and used them to refine the platforming route. Changes included shortening the level and adjusting jump distances and bounce-pad behaviour, connecting the layout work with the movement systems players used to navigate it."
         ]
       }
     ],
@@ -162,7 +174,9 @@
       "Engine": "Unreal Engine 5",
       "Focus": "AI behaviour trees, gameplay logic and level design",
       "Format": "Third-person prototype",
-      "Project type": "Individual assignment"
+      "Project type": "Individual assignment",
+      "Context": "Interactive Characters · Individual assignment",
+      "Year": "2024"
     },
     "sections": [
       {
@@ -174,12 +188,12 @@
       {
         "title": "Gameplay systems",
         "paragraphs": [
-          "The prototype experiments with Unreal Engine behaviour trees, enemy line-of-sight and pursuit. A stamina constraint limits the player's ability to evade enemies, bringing movement decisions into the escape loop."
+          "I built behaviour-tree patrol and line-of-sight pursuit around a greyboxed maze layout, with sprinting controls for evasion. I integrated jumpscare camera and audio behaviour with peer and tutor assistance."
         ],
         "points": [
-          "Enemy behaviour: detecting and pursuing the player.",
-          "Player movement: stamina as a constraint on evasion.",
-          "Level design: a maze as the setting for navigation and escape."
+          "Enemy behaviour: patrolling, detecting and pursuing the player.",
+          "Player movement: sprinting through the maze to evade guards.",
+          "Level design: maze layout and greyboxing for navigation and escape."
         ],
         "media": [
           {
@@ -189,6 +203,18 @@
             "alt": "Maze Escape characters close together among stone maze walls, with the stamina bar visible.",
             "caption": "Guard encounter captured from the original Maze Escape demonstration."
           }
+        ]
+      },
+      {
+        "title": "Interface and build fixes",
+        "paragraphs": [
+          "I created the main, pause, win and lose screens, using Unreal documentation and menu tutorials as learning resources. I also fixed floor collision in the packaged build and cursor visibility in menus."
+        ]
+      },
+      {
+        "title": "Playtesting and iteration",
+        "paragraphs": [
+          "I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable."
         ]
       }
     ],
@@ -350,20 +376,36 @@
   {
     "slug": "ai-physics",
     "title": "AI & Physics Prototype",
-    "category": "Technical experiment · Unity",
-    "summary": "A Unity gameplay prototype combining enemy navigation, projectile attacks, ragdoll reactions and power-ups.",
+    "category": "Individual coursework · Unity",
+    "summary": "A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.",
     "status": "Technical prototype",
     "facts": {
       "Engine": "Unity · C#",
       "Focus": "AI behaviour and physics interactions",
-      "Availability": "Source repository"
+      "Availability": "Source repository",
+      "Project type": "Individual coursework",
+      "Context": "Games Programming: A.I. and Physics",
+      "Year": "2025"
     },
     "sections": [
       {
-        "title": "Systems explored",
+        "title": "Project overview",
         "paragraphs": [
-          "The source combines NavMesh patrol with distance-triggered reactions and projectile attacks. Damage handling can transition an enemy into a ragdoll state, while separate scripts manage power-ups and projectiles.",
-          "The reaction radius is distance-based; it is not a simulation of sound propagation. This prototype is presented as an experiment rather than a finished game."
+          "Developed across two individual coursework assignments, this prototype connects enemy behaviour with physics-driven responses and gameplay feedback in Unity."
+        ]
+      },
+      {
+        "title": "Enemy behaviour and game flow",
+        "paragraphs": [
+          "I implemented NavMesh patrol and a radius-based approximation of sound detection, with projectile attacks and a firing cooldown. Detection uses distance rather than simulated sound propagation.",
+          "My work also included a player ragdoll response, a lose-and-reset condition and a survival timer."
+        ]
+      },
+      {
+        "title": "Physics and feedback",
+        "paragraphs": [
+          "I experimented with projectile physics variations and enemy knockback, added weapon and ammunition UI, and implemented health-based destructible walls with ProBuilder-generated debris.",
+          "The coursework combined tutorial-supported projectile implementation with my own integration and experimentation across the prototype’s systems."
         ]
       }
     ],

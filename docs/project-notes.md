@@ -9,15 +9,17 @@ Moved from the project-page draft boxes on 9 December 2026. Add verified content
 Project page: [Eye for an Eye](../projects/eye-for-eye.html)
 
 - [ ] A short walkthrough of a level I worked on.
-- [ ] Feature-level contribution evidence, development dates and iteration reflections.
+- [x] Add verified 2025 capstone context and stage-specific programming and level-design contributions.
+- [ ] Add a concise, approved reflection on a specific design iteration.
 
 ## Pigeon City
 
 Project page: [Pigeon City](../projects/pigeon-city.html)
 
 - [ ] Gameplay screenshots showing platforming and a short demonstration.
-- [ ] Specific programming responsibilities and examples of levels I worked on.
-- [ ] Team credits, development dates and a reflection on iteration.
+- [x] Add specific programming responsibilities and the middle rooftop/balcony section.
+- [x] Add 2024 context, team size and playtest-driven layout changes.
+- [ ] Add approved full team credits.
 
 ## Peddle Radio
 
@@ -30,8 +32,9 @@ Project page: [Peddle Radio](../projects/peddle-radio.html)
 
 Project page: [Maze Escape](../projects/maze-escape.html)
 
-- [ ] Specific design decisions, iteration examples and lessons learned.
-- [ ] Development dates, credits and playable build availability.
+- [x] Add verified maze, enemy-behaviour, interface and packaged-build work, with assistance attributed.
+- [x] Add 2024 assignment context and the three-person playtest.
+- [ ] Confirm playable build availability and add an approved design reflection.
 
 ## QUBED
 
@@ -62,7 +65,7 @@ Project page: [Enemy AI Experiment](../projects/enemy-ai.html)
 
 Project page: [AI & Physics Prototype](../projects/ai-physics.html)
 
-- [ ] Confirm assignment context and feature-level authorship.
+- [x] Confirm 2025 individual coursework context and feature-level contributions.
 - [ ] Capture enemy behaviour, physics reactions and a tested gameplay sequence.
 
 ## Public wording review — 9 December 2026
@@ -70,3 +73,9 @@ Project page: [AI & Physics Prototype](../projects/ai-physics.html)
 Reviewed the homepage and all nine project pages. Removed remaining editorial promises from Eye for an Eye and Enemy AI, and moved QUBED release preparation out of visitor-facing copy. The outstanding contribution evidence, demonstrations and release requirements remain in the checklists above.
 
 Projects without verified images now omit the image area instead of displaying a placeholder. Genuine prototype and in-development statuses remain visible. Add real captures for Enemy AI and AI & Physics when available; do not substitute unrelated or generated gameplay.
+
+## Verified content update — 10 December 2026
+
+Expanded Eye for an Eye, Pigeon City, Maze Escape and AI & Physics using approved public project summaries. Preserved team and tutorial attribution, distinguished development stages, and kept current project availability and Honours/QUBED statuses. Other coursework has not been added as featured projects.
+
+Keep raw academic records, feedback, private source links, student identifiers and local archive paths outside this repository. Only approved portfolio prose belongs in public project data.
