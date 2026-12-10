@@ -26,6 +26,7 @@ The build refreshes CSS/JavaScript cache versions automatically on every page.
   blanket attribution of every feature or asset in a repository.
 - Office Game and Pigeon City are group projects. Holden's confirmed contributions
   to both are programming and level design.
+- Office Game is a personal project, not coursework; retain its collaborative attribution.
 - Eye for an Eye is the published title of the group project previously called Darkpine.
   The repository was recreated when the name changed; treat Darkpine as historical
   development evidence, not a separate project. Holden is credited as Level Designer and Programmer.

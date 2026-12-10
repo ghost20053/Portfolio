@@ -347,20 +347,20 @@
   {
     "slug": "office-game",
     "title": "2D Office Game",
-    "category": "Gameplay systems · Unity",
+    "category": "Personal project · Unity",
     "summary": "A top-down office prototype connecting dialogue, work-themed minigames, character interactions and combat.",
     "status": "Vertical slice in development",
     "facts": {
       "Engine": "Unity 2022 · C#",
       "My contributions": "Programming and level design",
       "Format": "2D gameplay prototype",
-      "Project type": "Group project"
+      "Project type": "Personal group project"
     },
     "sections": [
       {
         "title": "Project overview",
         "paragraphs": [
-          "A group project bringing together office interactions and gameplay systems in a top-down setting. My contributions focus on programming and level design."
+          "A personal group project bringing together office interactions and gameplay systems in a top-down setting. My contributions focus on programming and level design."
         ]
       },
       {
