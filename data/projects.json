@@ -531,6 +531,14 @@
   {
     "slug": "ai-physics",
     "title": "AI & Physics Prototype",
+    "image": "ai-physics-maze.png",
+    "imageWidth": 1024,
+    "imageHeight": 576,
+    "imageAlt": "First-person view of a greybox maze with a red capsule enemy, survival timer and three weapon ammunition counters.",
+    "imageCaption": "Gameplay from the rebuilt Unity coursework prototype, showing the greybox maze, enemy and survival interface.",
+    "previewImage": "ai-physics-maze-preview.webp",
+    "previewWidth": 1024,
+    "previewHeight": 576,
     "category": "Individual coursework · Unity",
     "summary": "A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.",
     "status": "Technical prototype",
@@ -563,6 +571,18 @@
         "paragraphs": [
           "I experimented with projectile physics variations and enemy knockback, added weapon and ammunition UI, and implemented health-based destructible walls with ProBuilder-generated debris.",
           "The coursework combined tutorial-supported projectile implementation with my own integration and experimentation across the prototype’s systems."
+        ],
+        "media": [
+          {
+            "image": "ai-physics-projectile.png",
+            "width": 1024,
+            "height": 576,
+            "alt": "A red projectile with an orange trail travels towards the maze walls, with weapon ammunition counters visible below.",
+            "caption": "Projectile in flight and ammunition feedback captured from the rebuilt coursework prototype.",
+            "previewImage": "ai-physics-projectile-preview.webp",
+            "previewWidth": 1024,
+            "previewHeight": 576
+          }
         ]
       }
     ],

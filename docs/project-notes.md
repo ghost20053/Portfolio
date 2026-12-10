@@ -70,13 +70,14 @@ Project page: [Enemy AI Experiment](../projects/enemy-ai.html)
 Project page: [AI & Physics Prototype](../projects/ai-physics.html)
 
 - [x] Confirm 2025 individual coursework context and feature-level contributions.
-- [ ] Capture enemy behaviour, physics reactions and a tested gameplay sequence.
+- [x] Add authentic gameplay stills showing the maze, enemy, survival interface and a projectile in flight from the rebuilt coursework prototype.
+- [ ] Capture a longer sequence demonstrating enemy behaviour and physics reactions; still images do not establish full gameplay validation.
 
 ## Public wording review — 9 December 2026
 
 Reviewed the homepage and all nine project pages. Removed remaining editorial promises from Eye for an Eye and Enemy AI, and moved QUBED release preparation out of visitor-facing copy. The outstanding contribution evidence, demonstrations and release requirements remain in the checklists above.
 
-Projects without verified images now omit the image area instead of displaying a placeholder. Genuine prototype and in-development statuses remain visible. Add real captures for Enemy AI and AI & Physics when available; do not substitute unrelated or generated gameplay.
+Projects without verified images omit the image area instead of displaying a placeholder. Genuine prototype and in-development statuses remain visible. AI & Physics gameplay captures were added on 10 December 2026; Enemy AI imagery remains outstanding. Do not substitute unrelated or generated gameplay.
 
 ## Verified content update — 10 December 2026
 

@@ -13,7 +13,7 @@ Updated 10 December 2026. Missing items are editorial tasks, not completed work.
 | Honours | First Class Honours; user | Formal conferral date only if needed; existing genuine image and demonstration retained |
 | EGC 2026 | Research presentation, QUBED booth, creative-exhibition and organisational help | Talk title/date, programme link, approved event photograph; no formal committee title or publication inferred |
 | Maze Escape | 2024 Interactive Characters individual assessment; maze, patrol/pursuit, menus and build fixes; assistance attributed | Original demonstration linked. Capture a readable behaviour tree beside pursuit footage; confirm any future public build through the build workflow. |
-| AI & Physics | 2025 individual coursework; navigation, projectile physics, player ragdoll, UI and destructible walls | Capture a short tested sequence plus a physics/logic diagram; distinguish experiment behaviour from release readiness. |
+| AI & Physics | 2025 individual coursework; navigation, projectile physics, player ragdoll, UI and destructible walls | Maze/interface and projectile gameplay stills added from the rebuilt coursework prototype. A longer sequence and physics/logic diagram remain optional; the captures do not establish release readiness. |
 | Enemy AI | Source implementation inspected; individual attribution still unresolved | Gameplay capture and original vs tutorial/third-party contribution breakdown |
 | Other candidates | Not yet attributed | Establish identity, scope and original work before media/publication |
 
