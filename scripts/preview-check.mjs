@@ -11,7 +11,7 @@ const label = process.argv[2] || 'review';
 if (!/^[a-z-]+$/.test(label)) throw new Error('Use a simple review label');
 const output = path.join(root, 'artifacts', label);
 fs.mkdirSync(output, { recursive: true });
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
 const server = http.createServer((request, response) => {
   const relative = decodeURIComponent(new URL(request.url, 'http://localhost').pathname).replace(/^\//, '') || 'index.html';
   const file = path.resolve(root, relative);
@@ -63,6 +63,12 @@ try {
       }
       await call('Runtime.evaluate', { expression: `Promise.all([...document.images].map(image => { image.loading = 'eager'; return image.decode().catch(() => {}); }))`, awaitPromise: true });
       const state = await evaluate(`({title: document.title, width: innerWidth, scrollWidth: document.documentElement.scrollWidth, background: getComputedStyle(document.body).backgroundImage, font: getComputedStyle(document.body).fontFamily, accent: getComputedStyle(document.documentElement).getPropertyValue('--accent'), imagesLoaded: [...document.images].every(image => image.complete && image.naturalWidth > 0)})`);
+      await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+      await call('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+      state.skipLinkFirst = await evaluate(`document.activeElement.classList.contains('skip-link')`);
+      await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13 });
+      await call('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13 });
+      state.skipLinkWorks = await evaluate(`document.activeElement.id === 'main-content'`);
       if (width <= 1000) {
         state.menuOpens = await evaluate(`document.querySelector('.menu-toggle').click(); document.querySelector('.menu-toggle').getAttribute('aria-expanded') === 'true' && getComputedStyle(document.querySelector('.links')).display !== 'none'`);
         await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
@@ -76,7 +82,7 @@ try {
     }
   }
   fs.writeFileSync(path.join(output, 'results.json'), JSON.stringify({ results, errors }, null, 2) + '\n');
-  const failures = results.filter((item) => item.scrollWidth > item.width || !item.imagesLoaded || item.menuOpens === false || item.escapeCloses === false);
+  const failures = results.filter((item) => item.scrollWidth > item.width || !item.imagesLoaded || !item.skipLinkFirst || !item.skipLinkWorks || item.menuOpens === false || item.escapeCloses === false);
   console.log(JSON.stringify({ pages: pages.length, viewports: 4, failures, errors, output }, null, 2));
   if (failures.length || errors.length) process.exitCode = 1;
 } finally {

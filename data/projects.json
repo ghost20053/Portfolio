@@ -24,7 +24,10 @@
             "width": 2394,
             "height": 1316,
             "alt": "A lantern illuminates dense forest foliage with a creature silhouetted in the distance.",
-            "caption": "Forest gameplay screenshot from the team’s Eye for an Eye itch.io publication."
+            "caption": "Forest gameplay screenshot from the team’s Eye for an Eye itch.io publication.",
+            "previewImage": "eye-for-eye-forest-preview.webp",
+            "previewWidth": 1280,
+            "previewHeight": 704
           }
         ]
       },
@@ -33,7 +36,7 @@
         "paragraphs": [
           "I contributed level design and programming across two stages of this team capstone. My work connected enemy behaviour, progression, interface feedback and the forest environment.",
           "During the first stage, I worked on patrol and chase behaviour, hiding interactions, collectables and a collection-gated exit. I also integrated menus and HUD feedback, toggleable VHS post-processing and the opening cinematic.",
-          "In the later stage, I worked on procedural forest generation and refinement, in-engine level design and a sequenced tutorial introducing the controls. I replaced greybox assets with team-created art and supported repository setup, maintenance and bug fixing."
+          "In the later stage, I worked on procedural forest generation and refinement, in-engine level design and a sequenced tutorial introducing the controls. Ordinary trees were generated procedurally, while distinctive eye trees were placed manually. I replaced greybox assets with team-created art and supported repository setup, maintenance and bug fixing."
         ]
       },
       {
@@ -53,14 +56,21 @@
     "resources": [
       {
         "label": "Play the demo and read the team credits",
-        "url": "https://library-fae.itch.io/eye-for-an-eye"
+        "url": "https://library-fae.itch.io/eye-for-an-eye",
+        "prominent": true,
+        "actionLabel": "View Windows demo",
+        "note": "Windows demo on the team’s itch.io page, with full credits and download options."
       }
     ],
     "image": "eye-for-eye-gameplay.png",
     "imageWidth": 1920,
     "imageHeight": 1080,
     "imageAlt": "Eye for an Eye gameplay showing a creature outside a lantern-lit cabin in the forest.",
-    "imageCaption": "Gameplay screenshot from the team’s published Eye for an Eye itch.io page."
+    "imageCaption": "Gameplay screenshot from the team’s published Eye for an Eye itch.io page.",
+    "contributionSummary": "Level design and programming across the capstone’s development, including forest generation, enemy behaviour, progression, interface integration and player onboarding.",
+    "previewImage": "eye-for-eye-gameplay-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 720
   },
   {
     "slug": "pigeon-city",
@@ -101,14 +111,21 @@
     "resources": [
       {
         "label": "View the game and download on itch.io",
-        "url": "https://krystallos-aurora.itch.io/pigeon-city"
+        "url": "https://krystallos-aurora.itch.io/pigeon-city",
+        "prominent": true,
+        "actionLabel": "View game on itch.io",
+        "note": "Download and installation instructions are provided on the publisher’s existing game page."
       }
     ],
     "image": "pigeon-city-title-screen.png",
     "imageWidth": 2758,
     "imageHeight": 1546,
     "imageAlt": "Pigeon City title screen featuring a pigeon, a city skyline and Play, Credits and Quit options.",
-    "imageCaption": "Title-screen image from the published Pigeon City itch.io page."
+    "imageCaption": "Title-screen image from the published Pigeon City itch.io page.",
+    "contributionSummary": "Middle rooftop and balcony section, jump and bounce-pad refinement, menus, gameplay fixes and Unity/GitHub setup in a three-person team.",
+    "previewImage": "pigeon-city-title-screen-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 718
   },
   {
     "slug": "peddle-radio",
@@ -155,14 +172,28 @@
     "resources": [
       {
         "label": "View the game and download on itch.io",
-        "url": "https://ghostrider20053.itch.io/pedel-radio"
+        "url": "https://ghostrider20053.itch.io/pedel-radio",
+        "prominent": true,
+        "actionLabel": "View Windows prototype",
+        "note": "The existing itch.io ZIP includes the Windows build and companion guide booklet."
+      },
+      {
+        "label": "Watch the published demo playthrough",
+        "url": "https://www.youtube.com/watch?v=tmJ2aBZnWo8",
+        "prominent": true,
+        "actionLabel": "Watch demo playthrough",
+        "note": "Video linked from the original Peddle Radio itch.io publication."
       }
     ],
     "image": "peddle-radio-gameplay.png",
     "imageWidth": 1920,
     "imageHeight": 1080,
     "imageAlt": "Peddle Radio gameplay showing the radio desk, microphone and an incoming caller dialogue.",
-    "imageCaption": "Gameplay screenshot from the team’s published Peddle Radio itch.io page, showing the radio interface and dialogue."
+    "imageCaption": "Gameplay screenshot from the team’s published Peddle Radio itch.io page, showing the radio interface and dialogue.",
+    "contributionSummary": "Lead programming and implementation of the Unreal Engine dialogue-tree system for branching caller conversations.",
+    "previewImage": "peddle-radio-gameplay-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 720
   },
   {
     "slug": "maze-escape",
@@ -201,7 +232,10 @@
             "width": 1280,
             "height": 720,
             "alt": "Maze Escape characters close together among stone maze walls, with the stamina bar visible.",
-            "caption": "Guard encounter captured from the original Maze Escape demonstration."
+            "caption": "Guard encounter captured from the original Maze Escape demonstration.",
+            "previewImage": "maze-escape-guards-preview.webp",
+            "previewWidth": 1280,
+            "previewHeight": 720
           }
         ]
       },
@@ -214,14 +248,17 @@
       {
         "title": "Playtesting and iteration",
         "paragraphs": [
-          "I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable."
+          "I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable.",
+          "I reduced scope by cutting a second sound-sensitive enemy and custom animations, keeping the assignment focused on the patrol-and-pursuit maze experience."
         ]
       }
     ],
     "resources": [
       {
         "label": "Watch the original Maze Escape demonstration",
-        "url": "https://drive.google.com/file/d/19a4Yp5fV73-f10UpED7n7C5bUW_pwTrC/view"
+        "url": "https://drive.google.com/file/d/19a4Yp5fV73-f10UpED7n7C5bUW_pwTrC/view",
+        "prominent": true,
+        "actionLabel": "Watch gameplay demonstration"
       },
       {
         "label": "Original project portfolio",
@@ -232,7 +269,11 @@
     "imageWidth": 1280,
     "imageHeight": 720,
     "imageAlt": "Maze Escape player character running between stone maze walls, with the stamina bar visible.",
-    "imageCaption": "Gameplay frame from the Maze Escape demonstration embedded in my original portfolio."
+    "imageCaption": "Gameplay frame from the Maze Escape demonstration embedded in my original portfolio.",
+    "contributionSummary": "Maze layout, behaviour-tree patrol and pursuit, sprinting controls, menus and packaged-build fixes; jumpscare integration with peer and tutor assistance.",
+    "previewImage": "maze-escape-gameplay-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 720
   },
   {
     "slug": "qubed",
@@ -276,7 +317,10 @@
             "width": 1600,
             "height": 1067,
             "alt": "Red and cyan virtual cubes on the QUBED laboratory floor.",
-            "caption": "Virtual cube presentation capture from QUBED’s project screenshots."
+            "caption": "Virtual cube presentation capture from QUBED’s project screenshots.",
+            "previewImage": "qubed-cubes-preview.webp",
+            "previewWidth": 1280,
+            "previewHeight": 854
           }
         ]
       },
@@ -294,7 +338,11 @@
         ]
       }
     ],
-    "resources": []
+    "resources": [],
+    "contributionSummary": "Development and demonstration of the tangible VR experiment, including design decisions, integration and evaluation, with AI-assisted implementation and review.",
+    "previewImage": "qubed-laboratory-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 720
   },
   {
     "slug": "office-game",
@@ -345,7 +393,12 @@
     "imageWidth": 950,
     "imageHeight": 470,
     "imageAlt": "Early Office Game prototype showing a coworker dialogue asking the player to handle a printer task.",
-    "imageCaption": "Early Unity Editor play-mode capture from October 2026 showing coworker dialogue and prototype visuals."
+    "imageCaption": "Early Unity Editor play-mode capture from October 2026 showing coworker dialogue and prototype visuals.",
+    "contributionSummary": "Programming and level design, including character switching, camera follow, email-sorting interactions, interface changes and player-health flow.",
+    "homeSection": "development",
+    "previewImage": "office-game-dialogue-preview.webp",
+    "previewWidth": 950,
+    "previewHeight": 470
   },
   {
     "slug": "enemy-ai",
@@ -369,9 +422,11 @@
     "resources": [
       {
         "label": "Explore the source repository",
-        "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity"
+        "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity",
+        "prominent": true
       }
-    ]
+    ],
+    "homeSection": "skills"
   },
   {
     "slug": "ai-physics",
@@ -412,9 +467,12 @@
     "resources": [
       {
         "label": "Explore the source repository",
-        "url": "https://github.com/ghost20053/AI_-_Physics"
+        "url": "https://github.com/ghost20053/AI_-_Physics",
+        "prominent": true
       }
-    ]
+    ],
+    "contributionSummary": "Individual coursework in enemy navigation, projectile physics, player ragdoll responses, gameplay UI and destructible environments.",
+    "homeSection": "skills"
   },
   {
     "slug": "honours-research",
@@ -464,15 +522,20 @@
     "resources": [
       {
         "label": "Watch the narrated demonstration",
-        "url": "https://youtu.be/ANQCv5A1SBs"
+        "url": "https://youtu.be/ANQCv5A1SBs",
+        "prominent": true,
+        "actionLabel": "Watch research demonstration"
       },
       {
         "label": "Explore the Honours toolkit",
-        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/"
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/",
+        "prominent": true,
+        "actionLabel": "Explore research toolkit"
       },
       {
         "label": "Windows prototype and setup requirements",
-        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/prototype.html#download"
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/prototype.html#download",
+        "note": "Read the toolkit’s hardware and setup requirements before downloading the Windows VR prototype."
       },
       {
         "label": "Browse the research evidence",
@@ -481,6 +544,10 @@
     ],
     "imageWidth": 1260,
     "imageHeight": 540,
-    "imageCaption": "Original Honours prototype demonstration: physical setup beside the headset view."
+    "imageCaption": "Original Honours prototype demonstration: physical setup beside the headset view.",
+    "contributionSummary": "Independent practice-led research, interaction design and prototype development, supported by reflective documentation and a practitioner toolkit.",
+    "previewImage": "honours-demonstration-preview.webp",
+    "previewWidth": 1260,
+    "previewHeight": 540
   }
 ]

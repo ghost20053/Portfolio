@@ -8,6 +8,7 @@ development work is on `Experiment`; review before merging or publishing.
 - Edit the homepage in `index.html`.
 - Edit project content in `data/projects.json`.
 - Keep outstanding project details in [project notes](docs/project-notes.md), separate from the public pages.
+- See [content and media checklist](docs/content-checklist.md) for capture priorities, resume approval and progressive build integration.
 - Edit the shared project-page template in `scripts/build-projects.mjs`.
 - Run `node scripts/build-projects.mjs` to regenerate `projects/*.html`.
 - Run `node scripts/check-site.mjs` before reviewing or committing.
@@ -80,9 +81,22 @@ The current overhaul preserves `css/style.css` and `js/navigation.js`. QUBED's r
 Add projects by copying a `data/projects.json` object with a unique lowercase,
 hyphenated slug, then add a homepage card or link using the existing classes.
 Add verified itch.io, GitHub or video URLs to `resources`. Omit unavailable links.
+Set `prominent: true` on up to two verified resources to show buttons near the
+project introduction. Use `actionLabel` for concise button text and `note` for
+platform or setup context. Keep the publication page as the download destination
+so credits, instructions and updated files remain available. `contributionSummary`
+is a concise, verified statement of Holden's work; omit it when attribution is
+unresolved. `homeSection` controls the return link (`completed`, `development`
+or `skills`).
 For images in `assets/images`, supply `image`, `imageAlt`, `imageCaption`,
 `imageWidth` and `imageHeight` using the real dimensions. Keep missing evidence
 in `docs/project-notes.md` until resolved; do not edit generated HTML directly.
+
+Keep authentic full-size originals in `image`. For smaller rendered previews, add
+`previewImage`, `previewWidth` and `previewHeight` to the project or section-media
+entry. Current WebP previews use quality 0.85 and are capped at 1280 pixels wide; figure links still open
+the original. Match homepage card sources and dimensions when changing a preview.
+Check image clarity after compression, especially interface text and technical graphs.
 
 For images within a case-study section, add a `media` array to that section. Each
 entry needs `image` (filename under `assets/images`), `width`, `height`, `alt` and
@@ -99,11 +113,12 @@ Run `node scripts/preview-check.mjs review` for an installed-Chrome review at fo
 viewport sizes. Screenshots and results are saved under ignored `artifacts/review`.
 Set `CHROME_PATH` if needed. No npm installation is required. The temporary local
 server and isolated headless browser close at completion. The preview server
-supports HTML, CSS, JavaScript, JPEG and PNG; extend its MIME map for other media types.
+supports HTML, CSS, JavaScript, JPEG, PNG and WebP; extend its MIME map for other media types.
 
-Recovery tag: `portfolio-before-overhaul-2026-12-09` at `6e05792`.
+Recovery tags: `portfolio-before-overhaul-2026-12-09` at `6e05792` and
+`portfolio-before-refinement-2026-12-10` at `27bd8e5`.
 Inspect old content with `git show portfolio-before-overhaul-2026-12-09:path/to/file`.
 Revert a specific change commit if needed; avoid resetting away later work.
-Before deployment, reconcile the separate `main` commit, review project notes,
+Before deployment, review the changes against `main` and the project notes,
 pass `--release`, and obtain Holden's review approval. No automatic publishing
 workflow has been added.

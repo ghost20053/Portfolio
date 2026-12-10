@@ -12,9 +12,20 @@ for (const project of projects) {
   for (const link of project.resources) {
     assert(new URL(link.url).protocol === 'https:', `${project.slug}: resource links must use HTTPS`);
   }
+  assert(project.resources.filter((link) => link.prominent).length <= 2,
+    `${project.slug}: keep the introduction to two resource actions`);
+  assert(['completed', 'development', 'skills'].includes(project.homeSection || 'completed'),
+    `${project.slug}: homepage section must exist`);
   if (project.image) {
     assert(project.imageAlt && project.imageCaption && project.imageWidth > 0 && project.imageHeight > 0,
       `${project.slug}: image needs alternative text, caption and dimensions`);
+  }
+  const mediaEntries = [project, ...project.sections.flatMap((section) => section.media || [])];
+  for (const media of mediaEntries) {
+    if (media.previewImage) {
+      assert(media.image && media.previewWidth > 0 && media.previewHeight > 0,
+        `${project.slug}: preview images need an original and their own dimensions`);
+    }
   }
   for (const section of project.sections) {
     for (const media of section.media || []) {
@@ -41,6 +52,11 @@ const navigation = homepage.match(/src="(js\/navigation.js[^"]*)"/)[1];
 
 fs.mkdirSync(path.join(root, 'projects'), { recursive: true });
 for (const project of projects) {
+  const actions = project.resources.filter((link) => link.prominent);
+  const quickLinks = actions.length ? `        <div class="actions project-actions">
+${actions.map((link, index) => `          <a class="btn${index ? ' secondary' : ''}" href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(link.actionLabel || link.label)} ↗</a>`).join('\n')}
+        </div>\n` : '';
+  const contribution = project.contributionSummary ? `        <p class="project-contribution"><strong>My contribution:</strong> ${escape(project.contributionSummary)}</p>\n` : '';
   const facts = Object.entries(project.facts).map(([label, value]) => `          <div>
             <dt>${escape(label)}</dt>
             <dd>${escape(value)}</dd>
@@ -50,7 +66,7 @@ for (const project of projects) {
 ${section.paragraphs.map((text) => `        <p>${escape(text)}</p>`).join('\n')}
 ${(section.media || []).map((media) => `        <figure class="case-image">
           <a href="../assets/images/${escape(media.image)}" target="_blank" rel="noopener">
-            <img src="../assets/images/${escape(media.image)}" width="${media.width}" height="${media.height}"
+            <img src="../assets/images/${escape(media.previewImage || media.image)}" width="${media.previewWidth || media.width}" height="${media.previewHeight || media.height}"
               loading="lazy" alt="${escape(media.alt)}">
           </a>
           <figcaption>${escape(media.caption)}</figcaption>
@@ -59,12 +75,14 @@ ${section.points ? `        <ul>\n${section.points.map((text) => `          <li>
   const resources = project.resources.length ? `      <section class="case-section">
         <h2>Explore the project</h2>
         <ul class="resource-links">
-${project.resources.map((link) => `          <li><a href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(link.label)} ↗</a></li>`).join('\n')}
+${project.resources.map((link) => `          <li>
+            <a href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(link.label)} ↗</a>${link.note ? `\n            <p class="small">${escape(link.note)}</p>` : ''}
+          </li>`).join('\n')}
         </ul>
       </section>\n` : '';
   const image = project.image ? `        <figure class="case-image">
           <a href="../assets/images/${escape(project.image)}" target="_blank" rel="noopener">
-            <img src="../assets/images/${escape(project.image)}" width="${project.imageWidth}" height="${project.imageHeight}"
+            <img src="../assets/images/${escape(project.previewImage || project.image)}" width="${project.previewWidth || project.imageWidth}" height="${project.previewHeight || project.imageHeight}"
               alt="${escape(project.imageAlt)}">
           </a>
           <figcaption>${escape(project.imageCaption)} Select the image to view it full size.</figcaption>
@@ -72,7 +90,7 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
   const related = projects.filter((entry) => entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
     `          <article class="card">
             <a class="project-media" href="${entry.slug}.html">
-              <img src="../assets/images/${escape(entry.image)}" width="${entry.imageWidth}" height="${entry.imageHeight}"
+              <img src="../assets/images/${escape(entry.previewImage || entry.image)}" width="${entry.previewWidth || entry.imageWidth}" height="${entry.previewHeight || entry.imageHeight}"
                 loading="lazy" alt="${escape(entry.imageAlt)}">
             </a>
             <span class="tag">${escape(entry.status)}</span>
@@ -98,12 +116,12 @@ ${project.resources.map((link) => `          <li><a href="${escape(link.url)}" t
 ${header}
     <main id="main-content" class="case-study" tabindex="-1">
       <section class="hero">
-        <a class="back-link" href="../index.html#completed">← Back to portfolio</a>
+        <a class="back-link" href="../index.html#${escape(project.homeSection || 'completed')}">← Back to portfolio</a>
         <div class="eyebrow">${escape(project.category)}</div>
         <h1>${escape(project.title)}</h1>
         <p class="lead">${escape(project.summary)}</p>
         <span class="tag">${escape(project.status)}</span>
-        <dl class="project-facts">
+${contribution}${quickLinks}        <dl class="project-facts">
 ${facts}
         </dl>
 ${image}      </section>

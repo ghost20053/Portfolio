@@ -136,3 +136,18 @@ homepage header. CSS, colours, typography and navigation behaviour are unchanged
 Static check: 10 pages, 169 local links/assets. All source images have real
 dimensions and alternative text. Browser results/screenshots are under ignored
 `artifacts/media-review`. Existing release blocking draft notices remain intentional.
+## Preview delivery refinement — 10 December 2026
+
+Created WebP previews from the ten existing authentic project images using browser
+canvas encoding at quality 0.85, capped at 1280 pixels wide. No image content was
+generated or replaced. The original files remain unchanged and are still linked
+from project figures for full-size inspection.
+
+Original image bytes across the ten files: 8,681,646. Preview bytes: 514,858
+(94.1% smaller). The homepage’s seven image sources total 389,148 bytes instead of
+6,330,272 bytes. These are file-size comparisons, not measured load-time or Core
+Web Vitals improvements. Preview dimensions are recorded in project metadata.
+
+The published Peddle Radio playthrough was verified through its existing itch.io
+page and linked as an external video resource. No videos or game builds were
+downloaded for this refinement. Reference-portfolio media was not reused.

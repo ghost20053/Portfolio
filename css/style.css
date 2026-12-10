@@ -733,6 +733,16 @@ li {
   font-size: 13px;
 }
 
+.project-contribution {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.project-actions {
+  margin-bottom: 28px;
+}
+
 .project-facts dd {
   margin: 0;
   color: var(--text);
