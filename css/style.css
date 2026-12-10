@@ -700,11 +700,15 @@ li {
   margin-bottom: 0;
 }
 
-.experiment-gallery {
-  margin-top: 24px;
+.development-projects .grid {
+  align-items: start;
 }
 
-.experiment-gallery .case-image:last-child {
+.development-projects .card > p {
+  flex: none;
+}
+
+.development-projects .case-image:last-child {
   margin-bottom: 0;
 }
 
