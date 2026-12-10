@@ -9,7 +9,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Pigeon City | Holden Phillips">
     <meta property="og:description" content="A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.">
-    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
+    <link rel="stylesheet" href="../css/style.css?v=0a19e88feb">
     <script src="../js/navigation.js?v=81cebf506c" defer></script>
   </head>
   <body>
@@ -49,11 +49,19 @@
         <h1>Pigeon City</h1>
         <p class="lead">A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.</p>
         <span class="tag">Released game</span>
+        <span class="engine-badge"><img src="../assets/icons/unity.svg" width="22" height="22" alt="">Unity</span>
         <p class="project-contribution"><strong>My contribution:</strong> Middle rooftop and balcony section, jump and bounce-pad refinement, menus, gameplay fixes and Unity/GitHub setup in a three-person team.</p>
         <div class="actions project-actions">
           <a class="btn" href="https://krystallos-aurora.itch.io/pigeon-city" target="_blank" rel="noopener noreferrer">View game on itch.io ↗</a>
           <a class="btn secondary" href="https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
         </div>
+        <figure class="case-image">
+          <a href="../assets/images/pigeon-city-rooftops.png" target="_blank" rel="noopener">
+            <img src="../assets/images/pigeon-city-rooftops-preview.webp" width="1024" height="576"
+              alt="Pigeon City gameplay showing the pigeon on a rooftop between buildings, with platforms and a city skyline.">
+          </a>
+          <figcaption>Rooftop gameplay captured from the team’s recovered original Windows submission build. Select the image to view it full size.</figcaption>
+        </figure>
         <dl class="project-facts">
           <div>
             <dt>Engine</dt>
@@ -80,18 +88,30 @@
             <dd>Three</dd>
           </div>
         </dl>
-        <figure class="case-image">
-          <a href="../assets/images/pigeon-city-rooftops.png" target="_blank" rel="noopener">
-            <img src="../assets/images/pigeon-city-rooftops-preview.webp" width="1024" height="576"
-              alt="Pigeon City gameplay showing the pigeon on a rooftop between buildings, with platforms and a city skyline.">
-          </a>
-          <figcaption>Rooftop gameplay captured from the team’s recovered original Windows submission build. Select the image to view it full size.</figcaption>
-        </figure>
       </section>
 
       <section class="case-section">
         <h2>Project overview</h2>
-        <p>Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home.</p>
+        <p>A three-person Games Level Design assessment built on a supplied Unity example. Players guide a flightless pigeon across the city to its nest; teammates contributed art, animation, cutscenes and sound.</p>
+
+
+      </section>
+
+      <section class="case-section">
+        <h2>My responsibilities</h2>
+
+
+
+        <ul>
+          <li>Level design: the middle rooftop and balcony route, including jump distances and bounce-pad configuration.</li>
+          <li>Programming: fixes for spike damage, scene exits and respawns; main menu, credits and pause UI.</li>
+          <li>Collaboration: Unity project setup, GitHub version control and playtest observation.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Testing the rooftop route</h2>
+        <p>Playtesting led me to shorten the level and revise jump distances and bounce-pad behaviour. I adjusted the route alongside movement fixes so the layout reflected how the player actually traversed it.</p>
 
         <figure class="case-image">
           <a href="../assets/images/pigeon-city-platforming.png" target="_blank" rel="noopener">
@@ -103,29 +123,8 @@
       </section>
 
       <section class="case-section">
-        <h2>My contribution</h2>
-        <p>I was the Level Designer and Programmer responsible for the middle rooftop and balcony section, alongside project setup, interface work and gameplay fixes.</p>
-        <p>The project built on a supplied Unity example. Teammates contributed art, animation, cutscenes and sound.</p>
-
-
-        <ul>
-          <li>Level design: the middle rooftop/balcony route, bounce-pad configuration and jump-distance refinement.</li>
-          <li>Programming: spike-damage, scene-exit and respawn fixes, plus the main menu, credits and pause interface.</li>
-          <li>Team setup: Unity project configuration and GitHub version control.</li>
-        </ul>
-      </section>
-
-      <section class="case-section">
-        <h2>Playtesting and iteration</h2>
-        <p>I observed playtests and used them to refine the platforming route. Changes included shortening the level and adjusting jump distances and bounce-pad behaviour, connecting the layout work with the movement systems players used to navigate it.</p>
-
-
-      </section>
-
-      <section class="case-section">
-        <h2>Connecting movement fixes with level design</h2>
-        <p>The rooftop route had to work with the supplied movement system and the team’s surrounding level sections. My responsibility combined the middle route with bounce-pad, spike, exit and respawn fixes, rather than ownership of every system in the project.</p>
-        <p>Playtesting led me to shorten the level and adjust jump distances. That process connected the visible route with the underlying movement rules: the layout needed to be revised when the behaviour of a jump or bounce changed. The published game and recovered gameplay captures show the resulting team prototype; they do not establish measured improvements in completion time.</p>
+        <h2>Outcome and learning</h2>
+        <p>The team published the game on itch.io. This project connected my level-design responsibility with practical gameplay and interface fixes: changes to movement needed to be tested in the route, not considered in isolation.</p>
 
 
       </section>
@@ -143,6 +142,19 @@
           </li>
         </ul>
       </section>
+      <details class="source-guide">
+        <summary>Source setup and dependencies</summary>
+      <section class="case-section">
+        <h2>Open the source project</h2>
+        <p>Use Unity 2023.2.19f1. The recorded packages include 2D SpriteShape 10.0.3 and Cinemachine 2.9.5. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.</p>
+        <p>Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/PlatformerMenu.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test.</p>
+        <figure class="code-evidence">
+          <pre tabindex="0" aria-label="Source repository and project files"><code>git clone https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03.git</code></pre>
+          <figcaption><a href="https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03" target="_blank" rel="noopener noreferrer">Source repository and project files ↗</a></figcaption>
+        </figure>
+
+      </section>
+      </details>
       <section class="case-section related-projects">
         <h2>More projects</h2>
         <div class="grid">
@@ -153,6 +165,7 @@
             </a>
             <span class="tag">Public demo available</span>
             <h3>Eye for an Eye</h3>
+            <span class="engine-badge"><img src="../assets/icons/unrealengine.svg" width="22" height="22" alt="">Unreal Engine</span>
             <a href="eye-for-eye.html">Explore the project →</a>
           </article>
           <article class="card">
@@ -162,6 +175,7 @@
             </a>
             <span class="tag">Game jam prototype</span>
             <h3>Peddle Radio</h3>
+            <span class="engine-badge"><img src="../assets/icons/unrealengine.svg" width="22" height="22" alt="">Unreal Engine</span>
             <a href="peddle-radio.html">Explore the project →</a>
           </article>
           <article class="card">
@@ -171,6 +185,7 @@
             </a>
             <span class="tag">Completed prototype</span>
             <h3>Maze Escape</h3>
+            <span class="engine-badge"><img src="../assets/icons/unrealengine.svg" width="22" height="22" alt="">Unreal Engine</span>
             <a href="maze-escape.html">Explore the project →</a>
           </article>
         </div>

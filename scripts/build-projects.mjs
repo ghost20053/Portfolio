@@ -27,7 +27,8 @@ for (const project of projects) {
         `${project.slug}: preview images need an original and their own dimensions`);
     }
   }
-  for (const section of project.sections) {
+  assert(['unity', 'unrealengine'].includes(project.engine), `${project.slug}: identify the engine`);
+  for (const section of [...project.sections, ...(project.sourceGuide ? [project.sourceGuide] : [])]) {
     if (section.code) {
       assert(section.code.text && section.code.label && new URL(section.code.url).protocol === 'https:',
         `${project.slug}: code evidence needs text, a label and an HTTPS source`);
@@ -39,6 +40,14 @@ for (const project of projects) {
   }
 }
 let homepage = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const engineName = (engine) => engine === 'unrealengine' ? 'Unreal Engine' : 'Unity';
+const engineBadge = (project, prefix = '') => `<span class="engine-badge"><img src="${prefix}assets/icons/${project.engine}.svg" width="22" height="22" alt="">${engineName(project.engine)}</span>`;
+homepage = homepage.replace(/<article\b[\s\S]*?<\/article>/g, (article) => {
+  const project = projects.find((entry) => article.includes(`projects/${entry.slug}.html`));
+  if (!project) return article;
+  const clean = article.replace(/\s*<span class="engine-badge">[\s\S]*?<\/span>/g, '');
+  return clean.replace(/(<h3\b[^>]*>[\s\S]*?<\/h3>)/, `$1\n            ${engineBadge(project)}`);
+});
 for (const asset of ['css/style.css', 'js/navigation.js']) {
   const version = createHash('sha256').update(fs.readFileSync(path.join(root, asset)))
     .digest('hex').slice(0, 10);
@@ -65,7 +74,7 @@ ${actions.map((link, index) => `          <a class="btn${index ? ' secondary' : 
             <dt>${escape(label)}</dt>
             <dd>${escape(value)}</dd>
           </div>`).join('\n');
-  const sections = project.sections.map((section) => `      <section class="case-section">
+  const renderSection = (section) => `      <section class="case-section">
         <h2>${escape(section.title)}</h2>
 ${section.paragraphs.map((text) => `        <p>${escape(text)}</p>`).join('\n')}
 ${section.code ? `        <figure class="code-evidence">
@@ -79,7 +88,12 @@ ${(section.media || []).map((media) => `        <figure class="case-image">
           </a>
           <figcaption>${escape(media.caption)}</figcaption>
         </figure>`).join('\n')}
-${section.points ? `        <ul>\n${section.points.map((text) => `          <li>${escape(text)}</li>`).join('\n')}\n        </ul>\n` : ''}      </section>`).join('\n\n');
+${section.points ? `        <ul>\n${section.points.map((text) => `          <li>${escape(text)}</li>`).join('\n')}\n        </ul>\n` : ''}      </section>`;
+  const sections = project.sections.map(renderSection).join('\n\n');
+  const sourceGuide = project.sourceGuide ? `      <details class="source-guide">
+        <summary>Source setup and dependencies</summary>
+${renderSection(project.sourceGuide)}
+      </details>\n` : '';
   const resources = project.resources.length ? `      <section class="case-section">
         <h2>Explore the project</h2>
         <ul class="resource-links">
@@ -103,6 +117,7 @@ ${project.resources.map((link) => `          <li>
             </a>
             <span class="tag">${escape(entry.status)}</span>
             <h3>${escape(entry.title)}</h3>
+            ${engineBadge(entry, '../')}
             <a href="${entry.slug}.html">Explore the project →</a>
           </article>`).join('\n');
   fs.writeFileSync(path.join(root, 'projects', `${project.slug}.html`), `<!DOCTYPE html>
@@ -129,14 +144,15 @@ ${header}
         <h1>${escape(project.title)}</h1>
         <p class="lead">${escape(project.summary)}</p>
         <span class="tag">${escape(project.status)}</span>
-${contribution}${quickLinks}        <dl class="project-facts">
+        ${engineBadge(project, '../')}
+${contribution}${quickLinks}${image}        <dl class="project-facts">
 ${facts}
         </dl>
-${image}      </section>
+      </section>
 
 ${sections}
 
-${resources}      <section class="case-section related-projects">
+${resources}${sourceGuide}      <section class="case-section related-projects">
         <h2>More projects</h2>
         <div class="grid">
 ${related}

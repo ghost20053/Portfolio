@@ -11,7 +11,7 @@ const label = process.argv[2] || 'review';
 if (!/^[a-z-]+$/.test(label)) throw new Error('Use a simple review label');
 const output = path.join(root, 'artifacts', label);
 fs.mkdirSync(output, { recursive: true });
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
+const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
 const server = http.createServer((request, response) => {
   const relative = decodeURIComponent(new URL(request.url, 'http://localhost').pathname).replace(/^\//, '') || 'index.html';
   const file = path.resolve(root, relative);
@@ -63,6 +63,14 @@ try {
       }
       await call('Runtime.evaluate', { expression: `Promise.all([...document.images].map(image => { image.loading = 'eager'; return image.decode().catch(() => {}); }))`, awaitPromise: true });
       const state = await evaluate(`({title: document.title, width: innerWidth, scrollWidth: document.documentElement.scrollWidth, background: getComputedStyle(document.body).backgroundImage, font: getComputedStyle(document.body).fontFamily, accent: getComputedStyle(document.documentElement).getPropertyValue('--accent'), imagesLoaded: [...document.images].every(image => image.complete && image.naturalWidth > 0)})`);
+      state.sourceGuideFits = await evaluate(`(() => {
+        const guide = document.querySelector('.source-guide');
+        if (!guide) return true;
+        guide.open = true;
+        const fits = document.documentElement.scrollWidth <= innerWidth;
+        guide.open = false;
+        return fits;
+      })()`);
       await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
       await call('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
       state.skipLinkFirst = await evaluate(`document.activeElement.classList.contains('skip-link')`);
@@ -82,7 +90,7 @@ try {
     }
   }
   fs.writeFileSync(path.join(output, 'results.json'), JSON.stringify({ results, errors }, null, 2) + '\n');
-  const failures = results.filter((item) => item.scrollWidth > item.width || !item.imagesLoaded || !item.skipLinkFirst || !item.skipLinkWorks || item.menuOpens === false || item.escapeCloses === false);
+  const failures = results.filter((item) => item.scrollWidth > item.width || !item.sourceGuideFits || !item.imagesLoaded || !item.skipLinkFirst || !item.skipLinkWorks || item.menuOpens === false || item.escapeCloses === false);
   console.log(JSON.stringify({ pages: pages.length, viewports: 4, failures, errors, output }, null, 2));
   if (failures.length || errors.length) process.exitCode = 1;
 } finally {

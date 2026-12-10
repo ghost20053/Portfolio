@@ -10,34 +10,31 @@
       "My role": "Level Designer and Programmer",
       "Context": "Game Studio 3 and 4 · Bachelor of Games Design capstone",
       "Platform": "Windows",
-      "Year": "2025"
+      "Development period": "Game Studio 3 and 4 · 2025"
     },
     "sections": [
       {
         "title": "Project overview",
         "paragraphs": [
-          "Players explore a hostile forest, gather runes and uncover memories while avoiding a pursuing threat. The project brings together environmental storytelling and survival-focused play."
+          "A collaborative university capstone that evolved from the Unity prototype Darkpine into an Unreal Engine survival horror demo. Players explore a forest, collect runes and uncover memories while avoiding a pursuing threat."
         ]
       },
       {
-        "title": "My contribution",
+        "title": "My responsibilities",
         "paragraphs": [
-          "I worked as a Level Designer and Programmer across both stages of this team capstone. My early work focused on enemy behaviour, progression and interface integration; later work focused on forest generation, level design and the tutorial.",
-          "I also supported repository setup and maintenance with GitHub and Azure Repos, integrated team-created art and contributed bug fixes."
+          "I contributed level design and programming across both stages, supported GitHub and Azure Repos maintenance, and integrated team-created assets."
+        ],
+        "points": [
+          "Early prototype: patrol and chase behaviour, hiding, collectables and collection-gated progression.",
+          "Interface: menus, HUD, animated and audio button feedback, toggleable VHS effect and opening cinematic.",
+          "Later Unreal stage: procedural forest generation, level refinement and a sequenced tutorial."
         ]
       },
       {
-        "title": "Gameplay progression and feedback",
+        "title": "Level design and in-engine implementation",
         "paragraphs": [
-          "I worked on patrol and chase behaviour, hiding interactions and collectables with a count display. Collection progress controlled the exit, and an enemy encounter was triggered after the second rune.",
-          "My interface work covered menus, credits, controls and HUD integration, including animated and audio button feedback. I also integrated toggleable VHS post-processing and the opening cinematic."
-        ]
-      },
-      {
-        "title": "Forest layout and player onboarding",
-        "paragraphs": [
-          "My early terrain and layout work used a teammate’s map. In the later Unreal stage, I generated ordinary trees procedurally and placed the distinctive eye trees manually, combining PCG forest generation with individual scene placement.",
-          "I refined the forest in-engine, replaced greybox assets with team-created art and built a sequenced tutorial to introduce the controls."
+          "I used procedural generation for ordinary trees and placed the distinctive eye trees manually. This let me work on the overall forest density separately from specific landmarks.",
+          "My early layout used a teammate’s map. Later, I refined the forest in-engine, replaced greybox assets with team-created art and sequenced the tutorial to introduce the controls."
         ],
         "media": [
           {
@@ -53,24 +50,10 @@
         ]
       },
       {
-        "title": "Combining procedural and deliberate placement",
+        "title": "Team delivery and outcome",
         "paragraphs": [
-          "The forest needed repeated vegetation alongside distinctive landmarks. My later-stage work used procedural placement for ordinary trees and manual placement for the eye trees, allowing the general forest and specific visual moments to be worked on separately.",
-          "I refined the result in-engine and replaced greybox assets with team-created art. Tutorial sequencing introduced the controls before the wider forest experience. These contributions sit alongside the team’s other systems; the final stamina and moon-cycle implementation were another programmer’s work.",
-          "The linked Darkpine repository documents an earlier Unity stage, not the final Unreal forest implementation. The team’s published screenshots show the later game."
-        ]
-      },
-      {
-        "title": "Development history",
-        "paragraphs": [
-          "Originally developed as Darkpine, the project became Eye for an Eye during production. Development moved from Unity to Unreal Engine, and the team created a new repository when the name changed.",
-          "The project combined contributions across design, programming, art, narrative and sound. My programming work drew on technical documentation and tutorials alongside project-specific implementation."
-        ]
-      },
-      {
-        "title": "Availability and credits",
-        "paragraphs": [
-          "A Windows demo is available through the existing team publication. Visit the game page for the complete credits and download. The publication declares that no generative AI was used."
+          "The team published a Windows demo. My work connected level construction, progression and onboarding with contributions from art, narrative, sound and other programmers.",
+          "The final stamina and moon-cycle systems were another programmer’s work. The linked Darkpine source covers the early Unity stage; it does not contain the final Unreal implementation."
         ]
       }
     ],
@@ -96,7 +79,21 @@
     "contributionSummary": "Level design and programming across the capstone’s development, including forest generation, enemy behaviour, progression, interface integration and player onboarding.",
     "previewImage": "eye-for-eye-gameplay-preview.webp",
     "previewWidth": 1280,
-    "previewHeight": 720
+    "previewHeight": 720,
+    "sourceGuide": {
+      "title": "Open the historical Unity source",
+      "paragraphs": [
+        "Use Unity 6000.0.25f1. The recorded packages include AI Navigation 2.0.4, Input System 1.11.2 and URP 17.0.3. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.",
+        "Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/SampleScene.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test.",
+        "This source is the earlier Darkpine stage, separate from the published Unreal demo."
+      ],
+      "code": {
+        "text": "git clone https://github.com/ghost20053/Darkpine.git",
+        "label": "Source repository and project files",
+        "url": "https://github.com/ghost20053/Darkpine"
+      }
+    },
+    "engine": "unrealengine"
   },
   {
     "slug": "pigeon-city",
@@ -116,7 +113,22 @@
       {
         "title": "Project overview",
         "paragraphs": [
-          "Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home."
+          "A three-person Games Level Design assessment built on a supplied Unity example. Players guide a flightless pigeon across the city to its nest; teammates contributed art, animation, cutscenes and sound."
+        ]
+      },
+      {
+        "title": "My responsibilities",
+        "paragraphs": [],
+        "points": [
+          "Level design: the middle rooftop and balcony route, including jump distances and bounce-pad configuration.",
+          "Programming: fixes for spike damage, scene exits and respawns; main menu, credits and pause UI.",
+          "Collaboration: Unity project setup, GitHub version control and playtest observation."
+        ]
+      },
+      {
+        "title": "Testing the rooftop route",
+        "paragraphs": [
+          "Playtesting led me to shorten the level and revise jump distances and bounce-pad behaviour. I adjusted the route alongside movement fixes so the layout reflected how the player actually traversed it."
         ],
         "media": [
           {
@@ -132,28 +144,9 @@
         ]
       },
       {
-        "title": "My contribution",
+        "title": "Outcome and learning",
         "paragraphs": [
-          "I was the Level Designer and Programmer responsible for the middle rooftop and balcony section, alongside project setup, interface work and gameplay fixes.",
-          "The project built on a supplied Unity example. Teammates contributed art, animation, cutscenes and sound."
-        ],
-        "points": [
-          "Level design: the middle rooftop/balcony route, bounce-pad configuration and jump-distance refinement.",
-          "Programming: spike-damage, scene-exit and respawn fixes, plus the main menu, credits and pause interface.",
-          "Team setup: Unity project configuration and GitHub version control."
-        ]
-      },
-      {
-        "title": "Playtesting and iteration",
-        "paragraphs": [
-          "I observed playtests and used them to refine the platforming route. Changes included shortening the level and adjusting jump distances and bounce-pad behaviour, connecting the layout work with the movement systems players used to navigate it."
-        ]
-      },
-      {
-        "title": "Connecting movement fixes with level design",
-        "paragraphs": [
-          "The rooftop route had to work with the supplied movement system and the team’s surrounding level sections. My responsibility combined the middle route with bounce-pad, spike, exit and respawn fixes, rather than ownership of every system in the project.",
-          "Playtesting led me to shorten the level and adjust jump distances. That process connected the visible route with the underlying movement rules: the layout needed to be revised when the behaviour of a jump or bounce changed. The published game and recovered gameplay captures show the resulting team prototype; they do not establish measured improvements in completion time."
+          "The team published the game on itch.io. This project connected my level-design responsibility with practical gameplay and interface fixes: changes to movement needed to be tested in the route, not considered in isolation."
         ]
       }
     ],
@@ -181,7 +174,20 @@
     "contributionSummary": "Middle rooftop and balcony section, jump and bounce-pad refinement, menus, gameplay fixes and Unity/GitHub setup in a three-person team.",
     "previewImage": "pigeon-city-rooftops-preview.webp",
     "previewWidth": 1024,
-    "previewHeight": 576
+    "previewHeight": 576,
+    "sourceGuide": {
+      "title": "Open the source project",
+      "paragraphs": [
+        "Use Unity 2023.2.19f1. The recorded packages include 2D SpriteShape 10.0.3 and Cinemachine 2.9.5. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.",
+        "Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/PlatformerMenu.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test."
+      ],
+      "code": {
+        "text": "git clone https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03.git",
+        "label": "Source repository and project files",
+        "url": "https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03"
+      }
+    },
+    "engine": "unity"
   },
   {
     "slug": "peddle-radio",
@@ -196,40 +202,32 @@
       "Players": "Solo or two-player cooperative play",
       "Engine": "Unreal Engine 5.4",
       "Team size": "Seven credited contributors",
-      "My role": "Lead Programmer"
+      "My role": "Lead Programmer",
+      "Duration": "48 hours"
     },
     "sections": [
       {
         "title": "Project overview",
         "paragraphs": [
-          "Players use the radio interface and guide booklet together to navigate conversations and make triage decisions. In cooperative play, one player operates the app while the other consults the booklet.",
-          "The itch.io download includes the playable build and manual."
+          "Created by Team Misfits for the RFDS 48-hour game jam. Players operate a radio interface and consult a companion booklet to help callers, either alone or cooperatively."
         ]
       },
       {
-        "title": "My contribution",
+        "title": "My role: Lead Programmer",
         "paragraphs": [
-          "I was the lead programmer and created the dialogue-tree system in Unreal Engine. The system supports the branching conversations at the centre of the dispatcher experience.",
-          "Working within a 48-hour jam meant developing this system alongside the team’s interface, written scenarios and companion booklet."
-        ],
-        "points": [
-          "Lead programming for the team prototype.",
-          "Implementation of the Unreal Engine dialogue-tree system."
+          "I created the dialogue-tree system in Unreal Engine, supporting the branching caller conversations at the centre of the experience."
         ]
       },
       {
-        "title": "Branching dialogue within a 48-hour jam",
+        "title": "Implementation and collaboration",
         "paragraphs": [
-          "The dispatcher experience depended on callers presenting situations that players could navigate using dialogue and the companion booklet. As lead programmer, I created the Unreal dialogue-tree system supporting those branching conversations.",
-          "The system was developed alongside the team’s scenarios and interface within the jam’s 48-hour limit. The public playthrough shows the integrated result. The booklet, narrative, artwork and other team contributions remain credited to their creators.",
-          "The published playthrough provides an example of the conversations in context, while the game page includes the build, guide booklet and full team credits."
+          "I developed the conversation system alongside the team’s scenarios, interface and companion booklet within the jam’s 48-hour limit. The booklet, narrative and artwork were team contributions, not my individual work."
         ]
       },
       {
-        "title": "Jam context and credits",
+        "title": "Outcome",
         "paragraphs": [
-          "Created by Team Misfits for the RFDS 48-hour game jam. This student prototype is shared for playtesting and portfolio use, rather than as an official RFDS product or clinical guide.",
-          "The existing game page includes the full team credits and declares that no generative AI was used."
+          "The published prototype includes the Windows build, booklet and full team credits. The linked playthrough shows the conversation system in context. This is a student jam prototype, not an official RFDS product or clinical guide."
         ]
       }
     ],
@@ -257,7 +255,8 @@
     "contributionSummary": "Lead programming and implementation of the Unreal Engine dialogue-tree system for branching caller conversations.",
     "previewImage": "peddle-radio-gameplay-preview.webp",
     "previewWidth": 1280,
-    "previewHeight": 720
+    "previewHeight": 720,
+    "engine": "unrealengine"
   },
   {
     "slug": "maze-escape",
@@ -271,24 +270,21 @@
       "Format": "Third-person prototype",
       "Project type": "Individual assignment",
       "Context": "Interactive Characters · Individual assignment",
-      "Year": "2024"
+      "Year": "2024",
+      "My role": "Individual Developer"
     },
     "sections": [
       {
-        "title": "Design objective",
+        "title": "Project overview",
         "paragraphs": [
-          "Build an escape experience around navigating a maze while avoiding AI guards. The core interaction connects spatial navigation with the pressure of being detected and pursued."
+          "An individual Interactive Characters assignment connecting maze navigation with the pressure of detection and pursuit."
         ]
       },
       {
-        "title": "Gameplay systems",
+        "title": "Design and programming",
         "paragraphs": [
-          "I built behaviour-tree patrol and line-of-sight pursuit around a greyboxed maze layout, with sprinting controls for evasion. I integrated jumpscare camera and audio behaviour with peer and tutor assistance."
-        ],
-        "points": [
-          "Enemy behaviour: patrolling, detecting and pursuing the player.",
-          "Player movement: sprinting through the maze to evade guards.",
-          "Level design: maze layout and greyboxing for navigation and escape."
+          "I greyboxed the maze, built behaviour-tree patrol and line-of-sight pursuit, and added sprinting for evasion. I integrated jumpscare camera and audio behaviour with peer and tutor assistance.",
+          "I created main, pause, win and lose screens using Unreal documentation and menu tutorials as learning resources."
         ],
         "media": [
           {
@@ -304,24 +300,16 @@
         ]
       },
       {
-        "title": "Interface and build fixes",
+        "title": "Testing and scope decisions",
         "paragraphs": [
-          "I created the main, pause, win and lose screens, using Unreal documentation and menu tutorials as learning resources. I also fixed floor collision in the packaged build and cursor visibility in menus."
+          "I playtested with three people and refined the interface and scope. I cut a second sound-sensitive enemy and custom animations to focus on the patrol-and-pursuit experience.",
+          "Packaged testing exposed floor-collision and menu-cursor issues, which I corrected. A rare jumpscare camera-orientation issue remained documented."
         ]
       },
       {
-        "title": "Playtesting and iteration",
+        "title": "Outcome and learning",
         "paragraphs": [
-          "I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable.",
-          "I reduced scope by cutting a second sound-sensitive enemy and custom animations, keeping the assignment focused on the patrol-and-pursuit maze experience."
-        ]
-      },
-      {
-        "title": "From editor prototype to packaged play",
-        "paragraphs": [
-          "The maze combined patrol and sight-based pursuit with a constrained escape route. I worked on the maze and behaviour trees, and integrated the jumpscare with peer and tutor assistance.",
-          "Testing with three people informed changes to scope and interface flow. Packaged testing exposed floor-collision and menu-cursor issues that I corrected; a rare jumpscare camera-orientation issue remained documented. A sound-sensitive second enemy and custom animations were removed from scope.",
-          "This project reinforced the need to test both navigation and game-state transitions in the packaged build, rather than relying only on editor play."
+          "The result was a completed coursework prototype. Testing the packaged game, including menus and state transitions, revealed problems that editor play alone had not resolved."
         ]
       }
     ],
@@ -345,7 +333,8 @@
     "contributionSummary": "Maze layout, behaviour-tree patrol and pursuit, sprinting controls, menus and packaged-build fixes; jumpscare integration with peer and tutor assistance.",
     "previewImage": "maze-escape-gameplay-preview.webp",
     "previewWidth": 1280,
-    "previewHeight": 720
+    "previewHeight": 720,
+    "engine": "unrealengine"
   },
   {
     "slug": "qubed",
@@ -433,7 +422,8 @@
     "contributionSummary": "Development and demonstration of the tangible VR experiment, including design decisions, integration and evaluation, with AI-assisted implementation and review.",
     "previewImage": "qubed-laboratory-preview.webp",
     "previewWidth": 1280,
-    "previewHeight": 720
+    "previewHeight": 720,
+    "engine": "unrealengine"
   },
   {
     "slug": "forest-retreat",
@@ -468,13 +458,12 @@
       {
         "title": "My contribution",
         "paragraphs": [
-          "My main responsibility was level design. I also helped develop the player controls and provided supporting programming and bug fixes. A teammate held the primary programming role."
+          "I designed Day 2 and contributed supporting programming. A teammate was the primary programmer."
         ],
         "points": [
-          "Designed the Day 2 level and revised its layout during development.",
-          "Helped develop player controls and adjusted the layout as those controls changed.",
-          "Playtested all three levels and exchanged feedback with the team.",
-          "Provided occasional programming and bug-fix assistance."
+          "Designed and revised the second gameplay level.",
+          "Helped develop player controls and adapted the layout as those controls changed.",
+          "Playtested all three levels, shared feedback and assisted with occasional bug fixes."
         ]
       },
       {
@@ -496,13 +485,14 @@
         ]
       },
       {
-        "title": "Testing across the team prototype",
+        "title": "Testing and outcome",
         "paragraphs": [
-          "Although my level-design responsibility centred on Day 2, I playtested all three levels and shared feedback with the team. This work combined a defined level responsibility with testing and occasional fixes across the wider prototype."
+          "I tested across all three levels, although my level-design responsibility was Day 2. The completed assessment prototype gave me experience adapting a defined part of a shared game as its controls developed."
         ]
       }
     ],
-    "resources": []
+    "resources": [],
+    "engine": "unity"
   },
   {
     "slug": "office-game",
@@ -570,7 +560,8 @@
     "homeSection": "development",
     "previewImage": "office-game-dialogue-preview.webp",
     "previewWidth": 950,
-    "previewHeight": 470
+    "previewHeight": 470,
+    "engine": "unity"
   },
   {
     "slug": "enemy-ai",
@@ -613,7 +604,20 @@
         "note": "Inspect the Unity project and scripts on GitHub. A source link is not a packaged game download."
       }
     ],
-    "homeSection": "skills"
+    "homeSection": "skills",
+    "sourceGuide": {
+      "title": "Open the source project",
+      "paragraphs": [
+        "Use Unity 6000.0.25f1. The recorded packages include AI Navigation 2.0.6, Cinemachine 2.10.1, Input System 1.11.2 and URP 17.0.3. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.",
+        "Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/SampleScene.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test."
+      ],
+      "code": {
+        "text": "git clone https://github.com/ghost20053/AI_Enemy_Testing_Unity.git",
+        "label": "Source repository and project files",
+        "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity"
+      }
+    },
+    "engine": "unity"
   },
   {
     "slug": "ai-physics",
@@ -700,7 +704,20 @@
       }
     ],
     "contributionSummary": "Individual coursework in enemy navigation, projectile physics, player ragdoll responses, gameplay UI and destructible environments.",
-    "homeSection": "skills"
+    "homeSection": "skills",
+    "sourceGuide": {
+      "title": "Open the source project",
+      "paragraphs": [
+        "Use Unity 6000.0.38f1. The recorded packages include AI Navigation 2.0.8, Input System 1.14.1, ProBuilder 6.0.7 and URP 17.0.4. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.",
+        "Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/Menu.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test."
+      ],
+      "code": {
+        "text": "git clone https://github.com/ghost20053/AI_-_Physics.git",
+        "label": "Source repository and project files",
+        "url": "https://github.com/ghost20053/AI_-_Physics"
+      }
+    },
+    "engine": "unity"
   },
   {
     "slug": "honours-research",
@@ -795,7 +812,8 @@
     "contributionSummary": "Independent practice-led research, interaction design and prototype development, supported by reflective documentation and a practitioner toolkit.",
     "previewImage": "honours-demonstration-preview.webp",
     "previewWidth": 1260,
-    "previewHeight": 540
+    "previewHeight": 540,
+    "engine": "unrealengine"
   },
   {
     "slug": "project-butterfly",
@@ -861,6 +879,7 @@
         ]
       }
     ],
-    "resources": []
+    "resources": [],
+    "engine": "unity"
   }
 ]

@@ -9,7 +9,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="AI &amp; Physics Prototype | Holden Phillips">
     <meta property="og:description" content="A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.">
-    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
+    <link rel="stylesheet" href="../css/style.css?v=0a19e88feb">
     <script src="../js/navigation.js?v=81cebf506c" defer></script>
   </head>
   <body>
@@ -49,10 +49,18 @@
         <h1>AI &amp; Physics Prototype</h1>
         <p class="lead">A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.</p>
         <span class="tag">Technical prototype</span>
+        <span class="engine-badge"><img src="../assets/icons/unity.svg" width="22" height="22" alt="">Unity</span>
         <p class="project-contribution"><strong>My contribution:</strong> Individual coursework in enemy navigation, projectile physics, player ragdoll responses, gameplay UI and destructible environments.</p>
         <div class="actions project-actions">
           <a class="btn" href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
         </div>
+        <figure class="case-image">
+          <a href="../assets/images/ai-physics-maze.png" target="_blank" rel="noopener">
+            <img src="../assets/images/ai-physics-maze-preview.webp" width="1024" height="576"
+              alt="First-person view of a greybox maze with a red capsule enemy, survival timer and three weapon ammunition counters.">
+          </a>
+          <figcaption>Gameplay from the rebuilt Unity coursework prototype, showing the greybox maze, enemy and survival interface. Select the image to view it full size.</figcaption>
+        </figure>
         <dl class="project-facts">
           <div>
             <dt>Engine</dt>
@@ -83,13 +91,6 @@
             <dd>Individual Developer</dd>
           </div>
         </dl>
-        <figure class="case-image">
-          <a href="../assets/images/ai-physics-maze.png" target="_blank" rel="noopener">
-            <img src="../assets/images/ai-physics-maze-preview.webp" width="1024" height="576"
-              alt="First-person view of a greybox maze with a red capsule enemy, survival timer and three weapon ammunition counters.">
-          </a>
-          <figcaption>Gameplay from the rebuilt Unity coursework prototype, showing the greybox maze, enemy and survival interface. Select the image to view it full size.</figcaption>
-        </figure>
       </section>
 
       <section class="case-section">
@@ -153,6 +154,19 @@ if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, Na
           </li>
         </ul>
       </section>
+      <details class="source-guide">
+        <summary>Source setup and dependencies</summary>
+      <section class="case-section">
+        <h2>Open the source project</h2>
+        <p>Use Unity 6000.0.38f1. The recorded packages include AI Navigation 2.0.8, Input System 1.14.1, ProBuilder 6.0.7 and URP 17.0.4. Keep Packages/manifest.json and the lock file so Unity restores the recorded dependencies.</p>
+        <p>Clone the repository, add its project folder in Unity Hub and open Assets/Scenes/Menu.unity after import finishes. These instructions are based on source inspection, not a fresh-clone build test.</p>
+        <figure class="code-evidence">
+          <pre tabindex="0" aria-label="Source repository and project files"><code>git clone https://github.com/ghost20053/AI_-_Physics.git</code></pre>
+          <figcaption><a href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">Source repository and project files ↗</a></figcaption>
+        </figure>
+
+      </section>
+      </details>
       <section class="case-section related-projects">
         <h2>More projects</h2>
         <div class="grid">
@@ -163,6 +177,7 @@ if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, Na
             </a>
             <span class="tag">Public demo available</span>
             <h3>Eye for an Eye</h3>
+            <span class="engine-badge"><img src="../assets/icons/unrealengine.svg" width="22" height="22" alt="">Unreal Engine</span>
             <a href="eye-for-eye.html">Explore the project →</a>
           </article>
           <article class="card">
@@ -172,6 +187,7 @@ if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, Na
             </a>
             <span class="tag">Released game</span>
             <h3>Pigeon City</h3>
+            <span class="engine-badge"><img src="../assets/icons/unity.svg" width="22" height="22" alt="">Unity</span>
             <a href="pigeon-city.html">Explore the project →</a>
           </article>
           <article class="card">
@@ -181,6 +197,7 @@ if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, Na
             </a>
             <span class="tag">Game jam prototype</span>
             <h3>Peddle Radio</h3>
+            <span class="engine-badge"><img src="../assets/icons/unrealengine.svg" width="22" height="22" alt="">Unreal Engine</span>
             <a href="peddle-radio.html">Explore the project →</a>
           </article>
         </div>
