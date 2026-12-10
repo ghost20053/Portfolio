@@ -9,7 +9,7 @@ at `27bd8e5`. No merge or publication is part of this pass.
 - Up to two prominent links to existing publications, videos, research or source.
 - Published Peddle Radio playthrough linked; original publication title and AI declaration retained.
 - Correct return links for Office Game and technical experiments.
-- Early email-based resume request, verified procedural-generation skill wording and a short relocation statement following the latest brief.
+- Early email-based resume request and verified procedural-generation skill wording. The relocation sentence was subsequently removed at Holden’s request; public pages contain no location or relocation statement.
 - Additional approved Eye for an Eye placement detail and Maze Escape scope decisions.
 - Smaller WebP previews of authentic existing images; original full-size images preserved.
 
