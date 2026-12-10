@@ -12,6 +12,9 @@ Project page: [Eye for an Eye](../projects/eye-for-eye.html)
 - [x] Add verified 2025 capstone context and stage-specific programming and level-design contributions.
 - [ ] Add a concise, approved reflection on a specific design iteration.
 
+Retain the existing team itch.io publication. The final source link is unavailable;
+do not restart the Azure/Discord search or substitute an unverified source repository.
+
 ## Pigeon City
 
 Project page: [Pigeon City](../projects/pigeon-city.html)
@@ -79,3 +82,17 @@ Projects without verified images now omit the image area instead of displaying a
 Expanded Eye for an Eye, Pigeon City, Maze Escape and AI & Physics using approved public project summaries. Preserved team and tutorial attribution, distinguished development stages, and kept current project availability and Honours/QUBED statuses. Other coursework has not been added as featured projects.
 
 Keep raw academic records, feedback, private source links, student identifiers and local archive paths outside this repository. Only approved portfolio prose belongs in public project data.
+
+## Latest evidence pass — 10 December 2026
+
+- Eye for an Eye: separated progression/interface work from forest layout and tutorial contributions; added the verified second-rune encounter trigger. Moved the existing forest image beside the forest discussion, keeping its team-publication caption.
+- Pigeon City: made level, programming and setup responsibilities easier to scan; retained starter and teammate attribution.
+- Honours: clarified the research/development role, tracked hands versus untracked props, passthrough-supported onboarding and researcher-led evaluation scope.
+- QUBED: recorded the extracurricular research-informed classification and 2026 context without changing its demo/prototype status.
+- AI & Physics: made the verified individual developer role explicit.
+
+Meat Factory is a possible future concise design/documentation case study: a
+two-person physical card-game project with Holden as documentation lead and rules
+co-designer. The teammate led design/art and made the physical prototype. It has
+not been added as a featured project or public download. Any future entry should
+use approved excerpts or new clean media, not raw assessment records.

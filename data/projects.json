@@ -17,6 +17,27 @@
         "title": "Project overview",
         "paragraphs": [
           "Players explore a hostile forest, gather runes and uncover memories while avoiding a pursuing threat. The project brings together environmental storytelling and survival-focused play."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I worked as a Level Designer and Programmer across both stages of this team capstone. My early work focused on enemy behaviour, progression and interface integration; later work focused on forest generation, level design and the tutorial.",
+          "I also supported repository setup and maintenance with GitHub and Azure Repos, integrated team-created art and contributed bug fixes."
+        ]
+      },
+      {
+        "title": "Gameplay progression and feedback",
+        "paragraphs": [
+          "I worked on patrol and chase behaviour, hiding interactions and collectables with a count display. Collection progress controlled the exit, and an enemy encounter was triggered after the second rune.",
+          "My interface work covered menus, credits, controls and HUD integration, including animated and audio button feedback. I also integrated toggleable VHS post-processing and the opening cinematic."
+        ]
+      },
+      {
+        "title": "Forest layout and player onboarding",
+        "paragraphs": [
+          "My early terrain and layout work used a teammate’s map. In the later Unreal stage, I generated ordinary trees procedurally and placed the distinctive eye trees manually, combining PCG forest generation with individual scene placement.",
+          "I refined the forest in-engine, replaced greybox assets with team-created art and built a sequenced tutorial to introduce the controls."
         ],
         "media": [
           {
@@ -32,18 +53,10 @@
         ]
       },
       {
-        "title": "My contribution",
-        "paragraphs": [
-          "I contributed level design and programming across two stages of this team capstone. My work connected enemy behaviour, progression, interface feedback and the forest environment.",
-          "During the first stage, I worked on patrol and chase behaviour, hiding interactions, collectables and a collection-gated exit. I also integrated menus and HUD feedback, toggleable VHS post-processing and the opening cinematic.",
-          "In the later stage, I worked on procedural forest generation and refinement, in-engine level design and a sequenced tutorial introducing the controls. Ordinary trees were generated procedurally, while distinctive eye trees were placed manually. I replaced greybox assets with team-created art and supported repository setup, maintenance and bug fixing."
-        ]
-      },
-      {
         "title": "Development history",
         "paragraphs": [
           "Originally developed as Darkpine, the project became Eye for an Eye during production. Development moved from Unity to Unreal Engine, and the team created a new repository when the name changed.",
-          "The environment was a collaborative effort: my early terrain and layout work used a teammate’s map, while later level work integrated the team’s art. My programming work drew on technical documentation and tutorials alongside project-specific implementation."
+          "The project combined contributions across design, programming, art, narrative and sound. My programming work drew on technical documentation and tutorials alongside project-specific implementation."
         ]
       },
       {
@@ -80,8 +93,7 @@
     "status": "Released game",
     "facts": {
       "Engine": "Unity",
-      "Project type": "Group project",
-      "My contributions": "Programming and level design",
+      "Project type": "Collaborative assessment",
       "Context": "Games Level Design · Bachelor of Games Design",
       "My role": "Level Designer and Programmer",
       "Year": "2024",
@@ -97,8 +109,13 @@
       {
         "title": "My contribution",
         "paragraphs": [
-          "I designed and refined the middle rooftop and balcony section, configured bounce pads and adjusted jump distances. I also set up the Unity project and GitHub version control.",
-          "My programming work included fixes to spike damage, scene exits and respawns, alongside the main menu, credits and pause interface. The project built on a supplied Unity example; teammates contributed art, animation, cutscenes and sound."
+          "I was the Level Designer and Programmer responsible for the middle rooftop and balcony section, alongside project setup, interface work and gameplay fixes.",
+          "The project built on a supplied Unity example. Teammates contributed art, animation, cutscenes and sound."
+        ],
+        "points": [
+          "Level design: the middle rooftop/balcony route, bounce-pad configuration and jump-distance refinement.",
+          "Programming: spike-damage, scene-exit and respawn fixes, plus the main menu, credits and pause interface.",
+          "Team setup: Unity project configuration and GitHub version control."
         ]
       },
       {
@@ -290,14 +307,16 @@
       "Technology": "Unreal Engine · Meta Quest 3 · Hand tracking",
       "Context": "Experimental Games Conference 2026 demonstration",
       "Focus": "Tangible interaction and physical–virtual correspondence",
-      "Availability": "Conference demonstration · No public download"
+      "Availability": "Conference demonstration · No public download",
+      "Project type": "Extracurricular research-informed prototype",
+      "Year": "2026"
     },
     "sections": [
       {
         "title": "From research to a playable experience",
         "paragraphs": [
           "QUBED develops the physical–virtual correspondence ideas explored in my Honours research into a laboratory demonstration. QR-labelled physical cubes provide tangible inputs for virtual experiments.",
-          "This is a separate project from the submitted Honours artefact, with its own interaction sequence and presentation."
+          "Developed as an extracurricular university project, QUBED extends the research through a separate interaction sequence and conference presentation. It is distinct from the original Honours artefact."
         ]
       },
       {
@@ -440,7 +459,8 @@
       "Availability": "Source repository",
       "Project type": "Individual coursework",
       "Context": "Games Programming: A.I. and Physics",
-      "Year": "2025"
+      "Year": "2025",
+      "My role": "Individual Developer"
     },
     "sections": [
       {
@@ -487,7 +507,9 @@
       "Focus": "Interaction design, calibration and reflective development",
       "Outcome": "Research artefact, development journal and developer toolkit",
       "Research title": "Designing Physical–Virtual Correspondence: Tangible Objects in Virtual Reality",
-      "Qualification": "Bachelor of Cinematic Arts (Honours) · First Class Honours"
+      "Qualification": "Bachelor of Cinematic Arts (Honours) · First Class Honours",
+      "My role": "Researcher, Interaction Designer and Developer",
+      "Year": "2026"
     },
     "sections": [
       {
@@ -495,6 +517,13 @@
         "paragraphs": [
           "What design considerations emerge when aligning physical objects with virtual representations for interaction in VR?",
           "The prototype pairs a virtual tabletop scene with physical objects, including a table, cubes and a chest. The original research uses untracked physical props and a controlled starting arrangement."
+        ]
+      },
+      {
+        "title": "My role and prototype scope",
+        "paragraphs": [
+          "I conducted the practice-led research and developed the Unreal Engine prototype for Meta Quest 3. The work connected interaction design, implementation, iterative testing and reflective documentation across three Action Research cycles.",
+          "The headset tracked the hands while the physical props remained untracked. Tabletop calibration and passthrough-supported onboarding established the starting alignment between the tangible objects and their virtual counterparts."
         ]
       },
       {
@@ -507,8 +536,8 @@
       {
         "title": "Evidence and reflection",
         "paragraphs": [
-          "Three Action Research cycles documented experiments, technical constraints and design revisions. The supporting toolkit translates those observations into reflective questions about intended action, physical counterparts, correspondence, system knowledge, starting arrangements and onboarding.",
-          "These are practice-derived findings from documented development, not independently validated claims about usability or tracking accuracy. Later QR-tracking experiments are a separate extension of this research."
+          "The research drew on my own prototype development, testing and paired headset/external-camera demonstrations. I used the three Action Research cycles to document technical constraints, revise interactions and reflect on the relationship between physical and virtual actions.",
+          "This was researcher-led development and demonstration, rather than an independent participant trial. The findings are practice-derived design considerations; they do not establish a quantified improvement in immersion or tracking accuracy."
         ]
       },
       {
