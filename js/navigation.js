@@ -2,6 +2,20 @@ const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation-links');
 const mobileViewport = window.matchMedia('(max-width: 1000px)');
 
+// Keep existing single-page bookmarks useful after the move to dedicated pages.
+const legacyDestinations = {
+  '#about': 'about/', '#completed': 'projects/',
+  '#development': 'projects/?category=development', '#research': 'research/',
+  '#skills': 'about/#skills'
+};
+function followLegacyBookmark() {
+  if (document.body.dataset.page === 'home' && legacyDestinations[location.hash]) {
+    location.replace(new URL(legacyDestinations[location.hash], location.href));
+  }
+}
+followLegacyBookmark();
+window.addEventListener('hashchange', followLegacyBookmark);
+
 function closeMenu() {
   menuButton.setAttribute('aria-expanded', 'false');
   navigation.classList.remove('is-open');

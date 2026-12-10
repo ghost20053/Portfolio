@@ -135,12 +135,14 @@ nav a {
 }
 
 .links a:hover,
-.links a[aria-current="location"] {
+.links a[aria-current="location"],
+.links a[aria-current="page"] {
   color: var(--accent);
   background: #1b3040;
 }
 
-.links a[aria-current="location"] {
+.links a[aria-current="location"],
+.links a[aria-current="page"] {
   box-shadow: inset 0 -3px var(--accent);
 }
 
@@ -149,6 +151,44 @@ nav a {
 }
 
 /* Page structure and typography */
+[hidden] {
+  display: none !important;
+}
+
+.page-intro h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+}
+
+.catalogue-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 12px;
+}
+
+.catalogue-controls select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
 main {
   max-width: var(--content-width);
   margin: auto;

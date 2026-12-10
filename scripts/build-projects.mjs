@@ -1,8 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
+import { header as siteHeader, escape, engineBadge, asset } from './site-shared.mjs';
+import { buildPages } from './build-pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const projects = JSON.parse(fs.readFileSync(path.join(root, 'data/projects.json'), 'utf8'));
@@ -39,29 +40,10 @@ for (const project of projects) {
     }
   }
 }
-let homepage = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const engineName = (engine) => engine === 'unrealengine' ? 'Unreal Engine' : 'Unity';
-const engineBadge = (project, prefix = '') => `<span class="engine-badge"><img src="${prefix}assets/icons/${project.engine}.svg" width="22" height="22" alt="">${engineName(project.engine)}</span>`;
-homepage = homepage.replace(/<article\b[\s\S]*?<\/article>/g, (article) => {
-  const project = projects.find((entry) => article.includes(`projects/${entry.slug}.html`));
-  if (!project) return article;
-  const clean = article.replace(/\s*<span class="engine-badge">[\s\S]*?<\/span>/g, '');
-  return clean.replace(/(<h3\b[^>]*>[\s\S]*?<\/h3>)/, `$1\n            ${engineBadge(project)}`);
-});
-for (const asset of ['css/style.css', 'js/navigation.js']) {
-  const version = createHash('sha256').update(fs.readFileSync(path.join(root, asset)))
-    .digest('hex').slice(0, 10);
-  const oldReference = new RegExp(asset.replaceAll('.', '\\.') + '(?:\\?v=[^"\\s]+)?');
-  homepage = homepage.replace(oldReference, `${asset}?v=${version}`);
-}
-fs.writeFileSync(path.join(root, 'index.html'), homepage);
-const escape = (text) => String(text).replace(/[&<>"']/g, (character) => ({
-  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-})[character]);
-const header = homepage.match(/    <header[\s\S]*?<\/header>/)[0]
-  .replace(/href="#([^"]+)"/g, 'href="../index.html#$1"');
-const stylesheet = homepage.match(/href="(css\/style.css[^"]*)"/)[1];
-const navigation = homepage.match(/src="(js\/navigation.js[^"]*)"/)[1];
+buildPages(projects);
+const header = siteHeader('projects', '../');
+const stylesheet = asset('css/style.css');
+const navigation = asset('js/navigation.js');
 
 fs.mkdirSync(path.join(root, 'projects'), { recursive: true });
 for (const project of projects) {
@@ -139,7 +121,7 @@ ${project.resources.map((link) => `          <li>
 ${header}
     <main id="main-content" class="case-study" tabindex="-1">
       <section class="hero">
-        <a class="back-link" href="../index.html#${escape(project.homeSection || 'completed')}">← Back to portfolio</a>
+        <a class="back-link" href="index.html">← All projects</a>
         <div class="eyebrow">${escape(project.category)}</div>
         <h1>${escape(project.title)}</h1>
         <p class="lead">${escape(project.summary)}</p>

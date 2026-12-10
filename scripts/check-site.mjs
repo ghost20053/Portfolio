@@ -3,10 +3,10 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { sitePages, navigationItems } from './site-shared.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const pages = ['index.html', ...fs.readdirSync(path.join(root, 'projects'))
-  .filter((name) => name.endsWith('.html')).map((name) => `projects/${name}`)];
+const pages = sitePages();
 const idsByPage = new Map();
 const placeholderPages = [];
 const voidElements = new Set(['meta', 'link', 'br', 'img', 'input', 'hr', 'source']);
@@ -40,7 +40,8 @@ for (const page of pages) {
   for (const [, raw] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(https?:|mailto:)/.test(raw)) continue;
     const url = new URL(raw, `https://portfolio.test/${page}`);
-    const local = decodeURIComponent(url.pathname.slice(1));
+    let local = decodeURIComponent(url.pathname.slice(1));
+    if (local.endsWith('/')) local += 'index.html';
     assert(fs.existsSync(path.join(root, local)), `${page}: missing ${local}`);
     if (/\.(css|js)$/.test(local)) {
       const expectedVersion = createHash('sha256')
@@ -57,11 +58,17 @@ for (const page of pages) {
 }
 
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const sections = [...home.matchAll(/<section\b[^>]*id="([^"]+)"/g)].map((m) => m[1]);
-const navigation = home.match(/<div class="links" id="navigation-links">([\s\S]*?)<\/div>/)[1];
-const navigationIds = [...navigation.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
-assert.deepEqual(navigationIds, sections.slice(1), 'Navigation must follow section order');
-assert(home.includes('Project Butterfly'), 'Keep the approved experiment entry');
+for (const page of pages) {
+  const html = fs.readFileSync(path.join(root, page), 'utf8');
+  const navigation = html.match(/<div class="links" id="navigation-links">([\s\S]*?)<\/div>/)[1];
+  const labels = [...navigation.matchAll(/<a\b[^>]*>([^<]+)<\/a>/g)].map(match => match[1]);
+  assert.deepEqual(labels, navigationItems.map(item => item[1]), `${page}: consistent navigation`);
+  assert.equal((navigation.match(/aria-current="page"/g) || []).length, 1, `${page}: active page`);
+}
+const catalogue = fs.readFileSync(path.join(root, 'projects/index.html'), 'utf8');
+assert(catalogue.includes('Project Butterfly'), 'Keep the approved experiment entry');
+const projects = JSON.parse(fs.readFileSync(path.join(root, 'data/projects.json'), 'utf8'));
+for (const project of projects) assert(catalogue.includes(`${project.slug}.html`), `Missing ${project.slug}`);
 assert(!home.includes('Dark Matter'), 'Dark Matter remains excluded');
 assert(home.includes('Game Designer &amp; Developer'), 'Missing professional identity');
 assert(home.includes('First Class Honours'), 'Preserve confirmed Honours outcome');

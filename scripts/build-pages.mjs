@@ -1,0 +1,155 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { root, page, card } from './site-shared.mjs';
+
+export function buildPages(projects) {
+  const template = name => fs.readFileSync(path.join(root, 'templates', `${name}.html`), 'utf8');
+  const find = slug => projects.find(project => project.slug === slug);
+  const hero = (title, description, eyebrow = 'Holden Phillips') => `      <section class="hero page-intro">
+        <div class="eyebrow">${eyebrow}</div>
+        <h1>${title}</h1>
+        <p class="lead">${description}</p>
+      </section>`;
+  const resumeAvailable = fs.existsSync(path.join(root, 'assets/Holden_Phillips_Resume.pdf'));
+  const resumeAction = (prefix = '') => resumeAvailable
+    ? `<a class="btn secondary" href="${prefix}assets/Holden_Phillips_Resume.pdf" download>Download resume · PDF ↓</a>`
+    : `<a class="btn secondary" href="${prefix}resume/">View professional overview →</a>`;
+  const write = (file, settings) => {
+    fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
+    fs.writeFileSync(path.join(root, file), page(settings));
+  };
+
+  write('index.html', {
+    title: 'Game Designer & Developer', active: 'home',
+    description: 'Holden Phillips — Game Designer & Developer. Technical design, level design, gameplay programming and systems design.',
+    content: `      <section class="hero" id="home">
+        <div class="eyebrow">Technical Design · Level Design · Gameplay Programming · Systems Design</div>
+        <h1>Holden <span>Phillips</span></h1>
+        <p class="professional-title">Game Designer &amp; Developer</p>
+        <p class="lead">I design and prototype interactive systems in Unreal Engine and Unity, connecting gameplay ideas with practical implementation, level design and iterative testing.</p>
+        <div class="actions">
+          <a class="btn" href="projects/">Explore projects →</a>
+          ${resumeAction()}
+          <a class="btn secondary" href="contact/">Get in touch →</a>
+        </div>
+        <div class="hero-summary" aria-label="Areas of practice">
+          <div><span>01 / Systems</span><strong>Unreal Engine &amp; Unity</strong></div>
+          <div><span>02 / Design</span><strong>Gameplay &amp; level design</strong></div>
+          <div><span>03 / Iteration</span><strong>Prototyping &amp; research</strong></div>
+        </div>
+      </section>
+      <section id="featured">
+        <div class="eyebrow">Selected work</div>
+        <h2>Featured projects</h2>
+        <p class="section-intro">University games, a game jam and a research-informed VR demonstration.</p>
+        <div class="grid">
+${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(slug))).join('\n')}
+        </div>
+        <div class="actions"><a class="btn secondary" href="projects/">View all ${projects.length} projects →</a></div>
+      </section>
+      <section>
+        <div class="eyebrow">Professional highlights</div>
+        <h2>Design, development &amp; research</h2>
+        <div class="cols">
+          <div>
+            <h3>First Class Honours</h3>
+            <p>Griffith University Games Design graduate with First Class Honours in Cinematic Arts. My research explored tangible interaction and physical–virtual correspondence in VR.</p>
+            <a href="research/">Explore my research and toolkit →</a>
+          </div>
+          <div>
+            <h3>Experimental Games Conference 2026</h3>
+            <p>I presented my Honours research, demonstrated QUBED and contributed to the creative exhibition and conference organisation.</p>
+            <a href="about/">Read about my experience →</a>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="eyebrow">Capabilities</div>
+        <h2>From design idea to playable prototype</h2>
+        <p class="section-intro">Level design and greyboxing, gameplay systems in Blueprints and C#, enemy behaviour, VR interaction, playtesting and technical documentation.</p>
+        <div class="actions"><a class="btn secondary" href="about/#skills">Skills and development approach →</a></div>
+      </section>
+      <section id="contact">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Contact Holden</h2>
+        <p>For professional enquiries, contact me by email.</p>
+        <a class="btn" href="mailto:holdenjp1@outlook.com">holdenjp1@outlook.com</a>
+      </section>`
+  });
+
+  const categories = [['all', 'All projects'], ['university', 'University projects'], ['capstone', 'University capstone'],
+    ['personal', 'Personal projects'], ['collaborative', 'Collaborative projects'], ['jam', 'Game jams'],
+    ['technical', 'Technical demonstrations'], ['research', 'Research projects'], ['development', 'In development']];
+  write('projects/index.html', {
+    title: 'Projects', active: 'projects', prefix: '../', scripts: ['js/catalogue.js'],
+    description: 'Explore Holden Phillips’s game projects, research prototypes and technical experiments, with individual contributions and gameplay evidence.',
+    content: hero('Projects', 'Games, prototypes and experiments. Explore what I designed, programmed and tested.') + `
+      <section aria-labelledby="catalogue-heading">
+        <h2 id="catalogue-heading">Project catalogue</h2>
+        <div class="catalogue-controls" hidden>
+          <label for="project-filter">Show projects</label>
+          <select id="project-filter">
+${categories.map(([value, label]) => `            <option value="${value}">${label}</option>`).join('\n')}
+          </select>
+        </div>
+        <p class="small" id="project-count" role="status">${projects.length} projects</p>
+        <div class="grid" id="project-catalogue">
+${projects.map(project => card(project, '../', true)).join('\n')}
+        </div>
+      </section>`
+  });
+
+  write('about/index.html', {
+    title: 'About', active: 'about', prefix: '../',
+    description: 'Holden Phillips’s education, design and programming capabilities, collaborative development and professional experience.',
+    content: hero('About me', 'Game design, technical problem-solving and player experience.') + '\n' + template('about') + '\n' + template('skills') + `
+      <section>
+        <h2>Professional employment</h2>
+        <div class="cols">
+          <div><h3>BIG W · Casual Team Member</h3><p class="small">2022–present</p>
+            <p>Rostered and acting checkout supervisor duties, supporting colleagues and customer enquiries, technology counter sales, stock processing and replenishment.</p></div>
+          <div><h3>Dennis Mobile Marine Services · Workshop Assistant</h3><p class="small">2017–2018</p>
+            <p>Assisted senior staff with general workshop duties, cleaning and basic maintenance activities.</p></div>
+        </div>
+        <p><a href="../resume/">View my professional overview and resume →</a></p>
+      </section>`
+  });
+
+  write('research/index.html', {
+    title: 'Research', active: 'research', prefix: '../',
+    description: 'First Class Honours research, the Physical–Virtual Correspondence Design Toolkit and the QUBED conference demonstration.',
+    content: hero('Research &amp; interaction design', 'First Class Honours, tangible VR interaction and practice-led development.') + `
+      <section aria-labelledby="research-projects">
+        <h2 id="research-projects">Research and demonstrations</h2>
+        <div class="grid">
+${['honours-research', 'qubed'].map(slug => card(find(slug), '../')).join('\n')}
+        </div>
+      </section>\n` + template('research')
+  });
+
+  write('resume/index.html', {
+    title: 'Resume', active: 'resume', prefix: '../',
+    description: 'Professional overview for Holden Phillips: Game Designer & Developer, First Class Honours graduate and conference presenter.',
+    content: hero('Resume', 'Game Designer &amp; Developer · Technical Design · Level Design · Gameplay Programming · Systems Design') + `
+      <section>
+        <h2>Professional overview</h2>
+        <p>Games Design graduate with First Class Honours, working across Unreal Engine and Unity. My experience combines collaborative university projects, game jams, independent research and personal prototypes.</p>
+        <ul>
+          <li>Level design and programming for Eye for an Eye and Pigeon City.</li>
+          <li>Lead programming and dialogue-tree implementation for Peddle Radio.</li>
+          <li>Hand-tracked VR research, calibration and technical documentation.</li>
+          <li>Honours research presentation, QUBED demonstration and committee contributions at Experimental Games Conference 2026.</li>
+        </ul>
+        <div class="actions">
+${resumeAvailable ? `          ${resumeAction('../')}
+          <a class="btn secondary" href="../assets/Holden_Phillips_Resume.pdf" target="_blank" rel="noopener">View PDF in browser ↗</a>` : `          <a class="btn" href="mailto:holdenjp1@outlook.com?subject=Resume%20request">Request resume by email →</a>`}
+        </div>
+        <p><a href="../about/">Education, technical skills and employment history →</a></p>
+      </section>`
+  });
+  write('contact/index.html', {
+    title: 'Contact', active: 'contact', prefix: '../',
+    description: 'Contact Holden Phillips about game design, technical design and gameplay programming opportunities.',
+    content: hero('Contact', 'For professional enquiries or to discuss my work.') + '\n' + template('contact')
+  });
+}

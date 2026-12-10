@@ -93,7 +93,12 @@
         "url": "https://github.com/ghost20053/Darkpine"
       }
     },
-    "engine": "unrealengine"
+    "engine": "unrealengine",
+    "classifications": [
+      "university",
+      "capstone",
+      "collaborative"
+    ]
   },
   {
     "slug": "pigeon-city",
@@ -187,7 +192,11 @@
         "url": "https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03"
       }
     },
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "university",
+      "collaborative"
+    ]
   },
   {
     "slug": "peddle-radio",
@@ -256,7 +265,11 @@
     "previewImage": "peddle-radio-gameplay-preview.webp",
     "previewWidth": 1280,
     "previewHeight": 720,
-    "engine": "unrealengine"
+    "engine": "unrealengine",
+    "classifications": [
+      "jam",
+      "collaborative"
+    ]
   },
   {
     "slug": "maze-escape",
@@ -334,7 +347,11 @@
     "previewImage": "maze-escape-gameplay-preview.webp",
     "previewWidth": 1280,
     "previewHeight": 720,
-    "engine": "unrealengine"
+    "engine": "unrealengine",
+    "classifications": [
+      "university",
+      "technical"
+    ]
   },
   {
     "slug": "qubed",
@@ -354,7 +371,8 @@
       "Availability": "Conference demonstration · No public download",
       "Project type": "Extracurricular research-informed prototype",
       "Year": "2026",
-      "Engine": "Unreal Engine 5.8.4 (documented conference revision)"
+      "Engine": "Unreal Engine 5.8.4 (documented conference revision)",
+      "My role": "Designer and Developer"
     },
     "sections": [
       {
@@ -423,7 +441,11 @@
     "previewImage": "qubed-laboratory-preview.webp",
     "previewWidth": 1280,
     "previewHeight": 720,
-    "engine": "unrealengine"
+    "engine": "unrealengine",
+    "classifications": [
+      "research",
+      "technical"
+    ]
   },
   {
     "slug": "forest-retreat",
@@ -492,7 +514,11 @@
       }
     ],
     "resources": [],
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "university",
+      "collaborative"
+    ]
   },
   {
     "slug": "office-game",
@@ -561,7 +587,12 @@
     "previewImage": "office-game-dialogue-preview.webp",
     "previewWidth": 950,
     "previewHeight": 470,
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "personal",
+      "collaborative",
+      "development"
+    ]
   },
   {
     "slug": "enemy-ai",
@@ -617,7 +648,10 @@
         "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity"
       }
     },
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "technical"
+    ]
   },
   {
     "slug": "ai-physics",
@@ -717,7 +751,11 @@
         "url": "https://github.com/ghost20053/AI_-_Physics"
       }
     },
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "university",
+      "technical"
+    ]
   },
   {
     "slug": "honours-research",
@@ -813,7 +851,11 @@
     "previewImage": "honours-demonstration-preview.webp",
     "previewWidth": 1260,
     "previewHeight": 540,
-    "engine": "unrealengine"
+    "engine": "unrealengine",
+    "classifications": [
+      "university",
+      "research"
+    ]
   },
   {
     "slug": "project-butterfly",
@@ -880,6 +922,11 @@
       }
     ],
     "resources": [],
-    "engine": "unity"
+    "engine": "unity",
+    "classifications": [
+      "personal",
+      "technical",
+      "development"
+    ]
   }
 ]
