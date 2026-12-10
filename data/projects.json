@@ -479,6 +479,18 @@
           "Work-themed minigames provide distinct interaction tasks.",
           "Dialogue and job progression connect tasks with character interactions.",
           "Combat, player health and interface systems support encounter feedback."
+        ],
+        "media": [
+          {
+            "image": "office-game-printer-combat.jpg",
+            "width": 1137,
+            "height": 640,
+            "alt": "Early Office Game printer combat minigame with geometric targets, printer health and an attack counter.",
+            "caption": "Early printer combat minigame captured from the October 2026 Unity Play-mode recording. Geometric targets and the interface show the prototype stage of the team’s gameplay systems.",
+            "previewImage": "office-game-printer-combat-preview.webp",
+            "previewWidth": 1137,
+            "previewHeight": 640
+          }
         ]
       },
       {

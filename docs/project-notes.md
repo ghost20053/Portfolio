@@ -54,7 +54,8 @@ Current status confirmed by Holden on 9 December 2026: demo/prototype experiment
 
 Project page: [2D Office Game](../projects/office-game.html)
 
-- [ ] A current gameplay demonstration showing the complete office loop; the project page currently includes an early dialogue capture.
+- [x] Add an early printer combat minigame frame from the October 2026 Play-mode recording, alongside the existing dialogue capture.
+- [ ] A current gameplay demonstration showing the complete office loop; the existing images remain explicitly labelled early prototype captures.
 - [ ] Specific design decisions, iteration examples and lessons learned.
 - [ ] Development dates, credits and playable build availability.
 
@@ -64,6 +65,8 @@ Project page: [Enemy AI Experiment](../projects/enemy-ai.html)
 
 - [ ] Confirm original work versus tutorial or starter code.
 - [ ] Gameplay capture, development context and a short reflection.
+
+Capture work paused at Holden's request on 10 December 2026 because the player controller appeared not to work. Do not resume this capture or repair the project without a new request.
 
 ## AI & Physics Prototype
 
@@ -102,7 +105,16 @@ Project page: [Forest Retreat](../projects/forest-retreat.html)
 - [ ] Add a short Day 2 traversal clip from the verified project.
 - [ ] Add an approved public publication URL only after the separate build review and publication approval.
 
-## Cross-chat review — 10 December 2026
+## Gameplay imagery audit — 10 December 2026
+
+- Eye for an Eye, Pigeon City, Maze Escape, Forest Retreat and AI & Physics have gameplay imagery; no replacement needed in this pass.
+- Honours has a paired physical/headset demonstration image and a linked narrated demonstration.
+- Peddle Radio has a published gameplay image and linked playthrough. The local Build 10 capture attempt returned to its ending before a caller conversation could be captured; retain the published media. This observation is not a diagnosis of the existing public download.
+- Office Game now has dialogue and printer combat images from October 2026. A current environment/gameplay walkthrough is still needed; the newly inspected recordings are early prototype footage, not evidence of current visual polish.
+- QUBED retains correctly labelled presentation images. A new interaction capture needs the VR hardware and physical cubes, or a verified existing headset recording.
+- Enemy AI remains deferred at Holden's request. No unrelated screenshots or generated gameplay have been substituted.
+
+## Verified project and build notes — 10 December 2026
 
 - Forest Retreat: Holden confirms he has tested the game. The recovered build also passed basic play checks; this does not establish a full release-validation pass. Its title screen credits six contributors. Day 2 media must show the verified second-level scene and distinguish editor Play-mode captures from packaged-game captures.
 - AI & Physics: the earlier AI and physics programming repository is a development stage, not an additional finished game. Keep the current single coursework entry.
