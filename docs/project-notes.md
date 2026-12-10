@@ -128,3 +128,13 @@ chats. Recovery and testing do not establish a public release. No raw academic
 records, local build paths or new executable downloads belong in this entry.
 Portfolio selection follows the user-approved list; archival projects are not
 automatically added as entries.
+
+## Project Butterfly imagery — 10 December 2026
+
+Added two genuine Unity Play-mode captures to the existing homepage experiment
+entry: the NPC witnessed-theft dialogue and a test-area overview. The dialogue
+capture distinguishes direct observation from a received report and shows
+session-only memory. Captions retain the early prototype and placeholder-art
+context. Images are cropped only to remove Unity editor chrome, with WebP
+previews linked to full-size JPEGs. These captures do not establish a complete
+gameplay-validation pass or a public release.

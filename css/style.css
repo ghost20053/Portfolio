@@ -700,6 +700,14 @@ li {
   margin-bottom: 0;
 }
 
+.experiment-gallery {
+  margin-top: 24px;
+}
+
+.experiment-gallery .case-image:last-child {
+  margin-bottom: 0;
+}
+
 .case-study {
   max-width: 1040px;
 }
