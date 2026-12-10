@@ -6,6 +6,7 @@ Updated 10 December 2026. Missing items are editorial tasks, not completed work.
 | --- | --- | --- |
 | Eye for an Eye | 2025 capstone; verified stage-specific AI, forest/level, interface and tutorial contributions | Capture an authored level walkthrough and a readable forest-generation or tutorial breakdown. Annotate personal work and team art separately. |
 | Pigeon City | 2024 collaborative level-design assessment, team of three; middle rooftop/balcony section, menus and gameplay fixes | Capture traversal of the middle section, a layout overview and a jump/bounce-pad comparison. Title-screen image remains correctly labelled. |
+| Forest Retreat | 2024 collaborative Serious Games assessment; Day 2 level design, controls/layout iteration, testing all three levels and supporting programming | Capture Day 2 traversal and a level overview; retain teammate primary-programmer credit. No public build link approved. |
 | Peddle Radio | Lead Programmer; Unreal dialogue-tree system; user | Published screenshot and playthrough linked. Capture a readable dialogue-tree example and the booklet alongside the resulting choices. |
 | Office Game | Personal group project; programming/level design; commits support switching, camera, email and completion flow | Early dialogue still added from local recording. Still need current gameplay loop, group credits, authored/assisted breakdown. |
 | QUBED | Research extension and conference booth; user | Physical cubes + headset video, approved booth photo, feedback and feature-level authorship |
@@ -54,4 +55,5 @@ link. No newly generated resume should be published without Holden's approval.
 5. Add approved video URLs as resources with descriptive labels. Existing videos open on their host; no third-party player is loaded automatically.
 6. Rebuild, run release checks, inspect desktop/mobile screenshots and obtain review before merging or publishing. Test downloads and gameplay in the build workflow; an HTTP 200 alone does not verify playability.
 
-Forest Retreat and other newly verified coursework remain candidates. No extra featured pages or new public distributions have been approved in this refinement pass.
+Forest Retreat now has a user-approved entry. Other archival coursework is not
+automatically featured, and no new public game distributions have been approved.

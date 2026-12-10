@@ -364,6 +364,54 @@
     "previewHeight": 720
   },
   {
+    "slug": "forest-retreat",
+    "title": "Forest Retreat",
+    "category": "Collaborative coursework · Serious games",
+    "summary": "A three-level Unity serious-game prototype, developed as a second-year team project with my work focused on the Day 2 level.",
+    "status": "Coursework prototype",
+    "facts": {
+      "Engine": "Unity",
+      "My role": "Level Designer (Day 2) and Supporting Programmer",
+      "Project type": "Collaborative assessment",
+      "Context": "Serious Games · Bachelor of Games Design",
+      "Year": "2024"
+    },
+    "contributionSummary": "Day 2 level design, layout revisions alongside changes to player controls, playtesting across all three levels and occasional programming and bug-fix support.",
+    "sections": [
+      {
+        "title": "Project overview",
+        "paragraphs": [
+          "Forest Retreat was developed for a second-year Serious Games assessment. The team built a prototype structured across three gameplay levels; I designed Day 2, the second level."
+        ]
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "My main responsibility was level design. I also helped develop the player controls and provided supporting programming and bug fixes. A teammate held the primary programming role."
+        ],
+        "points": [
+          "Designed the Day 2 level and revised its layout during development.",
+          "Helped develop player controls and adjusted the layout as those controls changed.",
+          "Playtested all three levels and exchanged feedback with the team.",
+          "Provided occasional programming and bug-fix assistance."
+        ]
+      },
+      {
+        "title": "Adapting the level to the controls",
+        "paragraphs": [
+          "The level layout changed alongside the player controls. I repeatedly revised Day 2 as the controls developed, keeping the level-design work connected to how the player moved and interacted."
+        ]
+      },
+      {
+        "title": "Testing across the team prototype",
+        "paragraphs": [
+          "Although my level-design responsibility centred on Day 2, I playtested all three levels and shared feedback with the team. This work combined a defined level responsibility with testing and occasional fixes across the wider prototype."
+        ]
+      }
+    ],
+    "resources": []
+  },
+  {
     "slug": "office-game",
     "title": "2D Office Game",
     "category": "Personal project · Unity",

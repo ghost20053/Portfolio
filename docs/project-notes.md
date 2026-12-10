@@ -91,8 +91,16 @@ Keep raw academic records, feedback, private source links, student identifiers a
 - QUBED: recorded the extracurricular research-informed classification and 2026 context without changing its demo/prototype status.
 - AI & Physics: made the verified individual developer role explicit.
 
-Meat Factory is a possible future concise design/documentation case study: a
-two-person physical card-game project with Holden as documentation lead and rules
-co-designer. The teammate led design/art and made the physical prototype. It has
-not been added as a featured project or public download. Any future entry should
-use approved excerpts or new clean media, not raw assessment records.
+## Forest Retreat
+
+Project page: [Forest Retreat](../projects/forest-retreat.html)
+
+- [x] Add the user-approved case study and selected-project card using verified Day 2 level design, control/layout iteration, three-level playtesting and supporting programming responsibilities.
+- [ ] Add a genuine Day 2 screenshot and a short traversal clip from the verified project.
+- [ ] Add an approved public publication URL only after the separate build review and publication approval.
+
+Reviewed the latest messages in the academic-evidence and build-recovery project
+chats. Recovery and testing do not establish a public release. No raw academic
+records, local build paths or new executable downloads belong in this entry.
+Portfolio selection follows the user-approved list; archival projects are not
+automatically added as entries.

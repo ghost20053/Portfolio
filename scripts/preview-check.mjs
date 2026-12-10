@@ -74,7 +74,7 @@ try {
         await call('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
         state.escapeCloses = await evaluate(`document.querySelector('.menu-toggle').getAttribute('aria-expanded') === 'false' && document.activeElement === document.querySelector('.menu-toggle')`);
       }
-      if (page === 'index.html' || ['maze-escape.html', 'pigeon-city.html', 'eye-for-eye.html', 'qubed.html', 'office-game.html', 'peddle-radio.html'].some((name) => page.endsWith(name))) {
+      if (page === 'index.html' || ['maze-escape.html', 'pigeon-city.html', 'eye-for-eye.html', 'qubed.html', 'office-game.html', 'peddle-radio.html', 'forest-retreat.html'].some((name) => page.endsWith(name))) {
         const shot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true });
         fs.writeFileSync(path.join(output, `${page.replaceAll('/', '-').replace('.html', '')}-${size}.png`), Buffer.from(shot.data, 'base64'));
       }
