@@ -19,7 +19,8 @@ do not restart the Azure/Discord search or substitute an unverified source repos
 
 Project page: [Pigeon City](../projects/pigeon-city.html)
 
-- [ ] Gameplay screenshots showing platforming and a short demonstration.
+- [x] Gameplay screenshots showing rooftop traversal and jumping, captured from the recovered original Windows submission build with Holden controlling gameplay.
+- [ ] A short gameplay demonstration.
 - [x] Add specific programming responsibilities and the middle rooftop/balcony section.
 - [x] Add 2024 context, team size and playtest-driven layout changes.
 - [ ] Add approved full team credits.

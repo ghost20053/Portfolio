@@ -104,6 +104,18 @@
         "title": "Project overview",
         "paragraphs": [
           "Pigeon City follows a pigeon that cannot fly back to its nest. Players navigate the city by jumping and climbing, avoiding predators on the way home."
+        ],
+        "media": [
+          {
+            "image": "pigeon-city-platforming.png",
+            "width": 1024,
+            "height": 576,
+            "alt": "The pigeon jumps beside stacked crates and city buildings, with the bug counter and remaining lives visible.",
+            "caption": "Platforming gameplay captured from the team’s recovered original Windows submission build.",
+            "previewImage": "pigeon-city-platforming-preview.webp",
+            "previewWidth": 1024,
+            "previewHeight": 576
+          }
         ]
       },
       {
@@ -134,15 +146,15 @@
         "note": "Download and installation instructions are provided on the publisher’s existing game page."
       }
     ],
-    "image": "pigeon-city-title-screen.png",
-    "imageWidth": 2758,
-    "imageHeight": 1546,
-    "imageAlt": "Pigeon City title screen featuring a pigeon, a city skyline and Play, Credits and Quit options.",
-    "imageCaption": "Title-screen image from the published Pigeon City itch.io page.",
+    "image": "pigeon-city-rooftops.png",
+    "imageWidth": 1024,
+    "imageHeight": 576,
+    "imageAlt": "Pigeon City gameplay showing the pigeon on a rooftop between buildings, with platforms and a city skyline.",
+    "imageCaption": "Rooftop gameplay captured from the team’s recovered original Windows submission build.",
     "contributionSummary": "Middle rooftop and balcony section, jump and bounce-pad refinement, menus, gameplay fixes and Unity/GitHub setup in a three-person team.",
-    "previewImage": "pigeon-city-title-screen-preview.webp",
-    "previewWidth": 1280,
-    "previewHeight": 718
+    "previewImage": "pigeon-city-rooftops-preview.webp",
+    "previewWidth": 1024,
+    "previewHeight": 576
   },
   {
     "slug": "peddle-radio",
