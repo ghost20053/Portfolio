@@ -40,6 +40,8 @@ Old homepage `#about`, `#completed`, `#development`, `#research` and `#skills` b
 7. Optional `sourceGuide` contains a title, paragraphs and attributed `code` block. Source inspection is not a fresh-clone test.
 8. Regenerate and test. The catalogue updates automatically; the homepage featured list is explicit in `build-pages.mjs`.
 
+Set `listed: false` to omit a project from the catalogue and related cards while preserving its existing case-study URL. Enemy AI Experiment is currently unlisted at Holden's request; the catalogue contains 10 projects.
+
 ## Resume and privacy
 
 Stable download: `assets/Holden_Phillips_Resume.pdf`. Only add the approved public PDF. The generator shows download/browser-view actions when it exists; otherwise Resume offers an email request.

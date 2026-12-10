@@ -3,6 +3,7 @@ import path from 'node:path';
 import { root, page, card } from './site-shared.mjs';
 
 export function buildPages(projects) {
+  projects = projects.filter(project => project.listed !== false);
   const template = name => fs.readFileSync(path.join(root, 'templates', `${name}.html`), 'utf8');
   const find = slug => projects.find(project => project.slug === slug);
   const hero = (title, description, eyebrow = 'Holden Phillips') => `      <section class="hero page-intro">

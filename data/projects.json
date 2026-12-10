@@ -596,6 +596,7 @@
   },
   {
     "slug": "enemy-ai",
+    "listed": false,
     "title": "Enemy AI Experiment",
     "category": "Technical experiment · Unity",
     "summary": "A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.",

@@ -91,7 +91,7 @@ ${project.resources.map((link) => `          <li>
           </a>
           <figcaption>${escape(project.imageCaption)} Select the image to view it full size.</figcaption>
         </figure>\n` : '';
-  const related = projects.filter((entry) => entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
+  const related = projects.filter((entry) => entry.listed !== false && entry.slug !== project.slug && entry.image).slice(0, 3).map((entry) =>
     `          <article class="card">
             <a class="project-media" href="${entry.slug}.html">
               <img src="../assets/images/${escape(entry.previewImage || entry.image)}" width="${entry.previewWidth || entry.imageWidth}" height="${entry.previewHeight || entry.imageHeight}"

@@ -68,7 +68,10 @@ for (const page of pages) {
 const catalogue = fs.readFileSync(path.join(root, 'projects/index.html'), 'utf8');
 assert(catalogue.includes('Project Butterfly'), 'Keep the approved experiment entry');
 const projects = JSON.parse(fs.readFileSync(path.join(root, 'data/projects.json'), 'utf8'));
-for (const project of projects) assert(catalogue.includes(`${project.slug}.html`), `Missing ${project.slug}`);
+for (const project of projects) {
+  assert.equal(catalogue.includes(`${project.slug}.html`), project.listed !== false,
+    `${project.slug}: catalogue visibility must match listed status`);
+}
 assert(!home.includes('Dark Matter'), 'Dark Matter remains excluded');
 assert(home.includes('Game Designer &amp; Developer'), 'Missing professional identity');
 assert(home.includes('First Class Honours'), 'Preserve confirmed Honours outcome');

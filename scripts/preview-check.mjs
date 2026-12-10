@@ -55,6 +55,8 @@ try {
   await call('Page.enable');
   await call('Runtime.enable');
   const pages = sitePages();
+  const listedProjectCount = JSON.parse(fs.readFileSync(path.join(root, 'data/projects.json'), 'utf8'))
+    .filter(project => project.listed !== false).length;
   for (const [size, width, height] of [['desktop', 1440, 1000], ['tablet', 768, 1024], ['mobile', 390, 844], ['small-mobile', 320, 740]]) {
     await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
     for (const page of pages) {
@@ -116,7 +118,7 @@ try {
   routes.push({ route: 'Filter forward navigation', passed: await waitFor(`document.querySelector('#project-filter').value === 'collaborative'`) });
   await call('Emulation.setScriptExecutionDisabled', { value: true });
   await call('Page.navigate', { url: `${origin}/projects/` });
-  routes.push({ route: 'Catalogue without JavaScript', passed: await waitFor(`location.pathname === '/Portfolio/projects/' && document.readyState === 'complete' && document.querySelectorAll('#project-catalogue .card:not([hidden])').length === 11`) });
+  routes.push({ route: 'Catalogue without JavaScript', passed: await waitFor(`location.pathname === '/Portfolio/projects/' && document.readyState === 'complete' && document.querySelectorAll('#project-catalogue .card:not([hidden])').length === ${listedProjectCount}`) });
   await call('Emulation.setScriptExecutionDisabled', { value: false });
   for (const [hash, target] of [['about', 'about/'], ['completed', 'projects/'], ['development', 'projects/?category=development'], ['research', 'research/'], ['skills', 'about/#skills']]) {
     await call('Page.navigate', { url: `${origin}/index.html#${hash}` });
