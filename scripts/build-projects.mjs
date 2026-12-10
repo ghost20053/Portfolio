@@ -28,6 +28,10 @@ for (const project of projects) {
     }
   }
   for (const section of project.sections) {
+    if (section.code) {
+      assert(section.code.text && section.code.label && new URL(section.code.url).protocol === 'https:',
+        `${project.slug}: code evidence needs text, a label and an HTTPS source`);
+    }
     for (const media of section.media || []) {
       assert(media.image && media.alt && media.caption && media.width > 0 && media.height > 0,
         `${project.slug}: section images need dimensions, alternative text and captions`);
@@ -64,6 +68,10 @@ ${actions.map((link, index) => `          <a class="btn${index ? ' secondary' : 
   const sections = project.sections.map((section) => `      <section class="case-section">
         <h2>${escape(section.title)}</h2>
 ${section.paragraphs.map((text) => `        <p>${escape(text)}</p>`).join('\n')}
+${section.code ? `        <figure class="code-evidence">
+          <pre tabindex="0" aria-label="${escape(section.code.label)}"><code>${escape(section.code.text)}</code></pre>
+          <figcaption><a href="${escape(section.code.url)}" target="_blank" rel="noopener noreferrer">${escape(section.code.label)} ↗</a></figcaption>
+        </figure>` : ''}
 ${(section.media || []).map((media) => `        <figure class="case-image">
           <a href="../assets/images/${escape(media.image)}" target="_blank" rel="noopener">
             <img src="../assets/images/${escape(media.previewImage || media.image)}" width="${media.previewWidth || media.width}" height="${media.previewHeight || media.height}"

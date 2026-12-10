@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1120">
+    <title>Project Butterfly | Holden Phillips</title>
+    <meta name="description" content="A Unity prototype exploring how NPCs perceive actions, remember encounters and respond to information received from other characters.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Project Butterfly | Holden Phillips">
+    <meta property="og:description" content="A Unity prototype exploring how NPCs perceive actions, remember encounters and respond to information received from other characters.">
+    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
+    <script src="../js/navigation.js?v=81cebf506c" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="../index.html#home" aria-label="Holden Phillips, home">
+          <span class="brand-mark" aria-hidden="true">HP</span>
+          <span class="brand-copy">
+            <span>Holden Phillips</span>
+            <small>Game Designer &amp; Developer</small>
+          </span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navigation-links"
+          hidden
+        >
+          Menu <span aria-hidden="true">+</span>
+        </button>
+        <div class="links" id="navigation-links">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#completed">Projects</a>
+          <a href="../index.html#development">In development</a>
+          <a href="../index.html#research">Research</a>
+          <a href="../index.html#skills">Skills</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content" class="case-study" tabindex="-1">
+      <section class="hero">
+        <a class="back-link" href="../index.html#development">← Back to portfolio</a>
+        <div class="eyebrow">Personal experiment · Gameplay AI</div>
+        <h1>Project Butterfly</h1>
+        <p class="lead">A Unity prototype exploring how NPCs perceive actions, remember encounters and respond to information received from other characters.</p>
+        <span class="tag">Experiment in progress</span>
+        <p class="project-contribution"><strong>My contribution:</strong> Creative direction, interaction goals and gameplay testing, with implementation generated through Codex and reviewed through an iterative development workflow. Unity Starter Assets provide the player-controller foundation.</p>
+        <dl class="project-facts">
+          <div>
+            <dt>Engine</dt>
+            <dd>Unity 6000.6.4f1 · C#</dd>
+          </div>
+          <div>
+            <dt>My role</dt>
+            <dd>Design direction and gameplay testing</dd>
+          </div>
+          <div>
+            <dt>Development workflow</dt>
+            <dd>Codex-assisted implementation and review</dd>
+          </div>
+          <div>
+            <dt>Scope</dt>
+            <dd>Single-player prototype · session-only memory</dd>
+          </div>
+        </dl>
+        <figure class="case-image">
+          <a href="../assets/images/butterfly-witness-dialogue.jpg" target="_blank" rel="noopener">
+            <img src="../assets/images/butterfly-witness-dialogue-preview.webp" width="1280" height="557"
+              alt="Blue capsule NPC recalling a witnessed theft in the Unity Butterfly prototype, with memory and trust information in the HUD.">
+          </a>
+          <figcaption>December 2026 Unity Play-mode capture. Placeholder art exposes the NPC interaction state; this is an early prototype. Select the image to view it full size.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section">
+        <h2>Design problem: knowledge should have a source</h2>
+        <p>A character should respond to what it has seen or heard, rather than automatically knowing every player action. The experiment explores the sequence from a player event to perception, remembered evidence and an NPC response.</p>
+        <p>My role is to define that behaviour, direct the experiment and test the gameplay. Codex generates implementation code and assists with technical investigation and checks. This distinction separates gameplay AI—the NPC rules—from generative AI used during development.</p>
+
+
+      </section>
+
+      <section class="case-section">
+        <h2>Witnessed events and received reports</h2>
+        <p>The prototype distinguishes a blue witness’s direct observation from a report received by the green neighbour. Event records preserve the source of information so dialogue can distinguish “I saw” from “I heard”.</p>
+        <p>In the captured session, blue recalls the player taking the front keepsake; the status panel records a report received by green. Keeping the evidence visible in the HUD makes differences in NPC knowledge inspectable during testing.</p>
+        <p>The memory model is session-only. This prototype does not demonstrate persistent world simulation, machine learning or networked multiplayer.</p>
+
+
+      </section>
+
+      <section class="case-section">
+        <h2>Iteration and validation</h2>
+        <p>The experiment has progressed from recognising a repeated greeting to witnessed theft, reports and returning a keepsake. Development separates code-level checks from gameplay acceptance: a successful code check does not establish that movement, camera behaviour or combat feels correct.</p>
+        <p>The screenshots document a running interaction, not a comprehensive test pass. Later combat and autonomy work remains subject to its own gameplay validation.</p>
+
+        <figure class="case-image">
+          <a href="../assets/images/butterfly-prototype-overview.jpg" target="_blank" rel="noopener">
+            <img src="../assets/images/butterfly-prototype-overview-preview.webp" width="1280" height="557"
+              loading="lazy" alt="Third-person player, blue and green capsule NPCs, gold objects and a sight-blocking wall in the Butterfly test area.">
+          </a>
+          <figcaption>A deliberately small blockout makes the player, NPCs, items and sight barriers easy to inspect while testing interaction rules.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section">
+        <h2>What this experiment makes visible</h2>
+        <p>The prototype provides a concrete way to inspect whether characters have different knowledge about the same event. The practical design lesson is to make the source of a reaction visible during development, so a surprising response can be traced to evidence rather than assumed to be believable.</p>
+
+
+      </section>
+
+      <section class="case-section related-projects">
+        <h2>More projects</h2>
+        <div class="grid">
+          <article class="card">
+            <a class="project-media" href="eye-for-eye.html">
+              <img src="../assets/images/eye-for-eye-gameplay-preview.webp" width="1280" height="720"
+                loading="lazy" alt="Eye for an Eye gameplay showing a creature outside a lantern-lit cabin in the forest.">
+            </a>
+            <span class="tag">Public demo available</span>
+            <h3>Eye for an Eye</h3>
+            <a href="eye-for-eye.html">Explore the project →</a>
+          </article>
+          <article class="card">
+            <a class="project-media" href="pigeon-city.html">
+              <img src="../assets/images/pigeon-city-rooftops-preview.webp" width="1024" height="576"
+                loading="lazy" alt="Pigeon City gameplay showing the pigeon on a rooftop between buildings, with platforms and a city skyline.">
+            </a>
+            <span class="tag">Released game</span>
+            <h3>Pigeon City</h3>
+            <a href="pigeon-city.html">Explore the project →</a>
+          </article>
+          <article class="card">
+            <a class="project-media" href="peddle-radio.html">
+              <img src="../assets/images/peddle-radio-gameplay-preview.webp" width="1280" height="720"
+                loading="lazy" alt="Peddle Radio gameplay showing the radio desk, microphone and an incoming caller dialogue.">
+            </a>
+            <span class="tag">Game jam prototype</span>
+            <h3>Peddle Radio</h3>
+            <a href="peddle-radio.html">Explore the project →</a>
+          </article>
+        </div>
+      </section>
+      <footer class="footer">
+        <span>© 2026 Holden Phillips · Game Designer &amp; Developer</span>
+        <a href="mailto:holdenjp1@outlook.com">Contact Holden ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

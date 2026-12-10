@@ -765,6 +765,26 @@ li {
   margin: 0 0 32px;
 }
 
+.code-evidence {
+  margin: 24px 0;
+}
+
+.code-evidence pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.code-evidence figcaption {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
 .case-image figcaption {
   padding: 12px 0;
   color: var(--muted);

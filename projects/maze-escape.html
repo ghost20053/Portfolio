@@ -9,7 +9,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Maze Escape | Holden Phillips">
     <meta property="og:description" content="A third-person maze escape prototype exploring enemy pursuit, line-of-sight and the player&#39;s ability to evade AI guards.">
-    <link rel="stylesheet" href="../css/style.css?v=279a326e40">
+    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
     <script src="../js/navigation.js?v=81cebf506c" defer></script>
   </head>
   <body>
@@ -92,11 +92,13 @@
         <h2>Design objective</h2>
         <p>Build an escape experience around navigating a maze while avoiding AI guards. The core interaction connects spatial navigation with the pressure of being detected and pursued.</p>
 
+
       </section>
 
       <section class="case-section">
         <h2>Gameplay systems</h2>
         <p>I built behaviour-tree patrol and line-of-sight pursuit around a greyboxed maze layout, with sprinting controls for evasion. I integrated jumpscare camera and audio behaviour with peer and tutor assistance.</p>
+
         <figure class="case-image">
           <a href="../assets/images/maze-escape-guards.jpg" target="_blank" rel="noopener">
             <img src="../assets/images/maze-escape-guards-preview.webp" width="1280" height="720"
@@ -115,12 +117,23 @@
         <h2>Interface and build fixes</h2>
         <p>I created the main, pause, win and lose screens, using Unreal documentation and menu tutorials as learning resources. I also fixed floor collision in the packaged build and cursor visibility in menus.</p>
 
+
       </section>
 
       <section class="case-section">
         <h2>Playtesting and iteration</h2>
         <p>I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable.</p>
         <p>I reduced scope by cutting a second sound-sensitive enemy and custom animations, keeping the assignment focused on the patrol-and-pursuit maze experience.</p>
+
+
+      </section>
+
+      <section class="case-section">
+        <h2>From editor prototype to packaged play</h2>
+        <p>The maze combined patrol and sight-based pursuit with a constrained escape route. I worked on the maze and behaviour trees, and integrated the jumpscare with peer and tutor assistance.</p>
+        <p>Testing with three people informed changes to scope and interface flow. Packaged testing exposed floor-collision and menu-cursor issues that I corrected; a rare jumpscare camera-orientation issue remained documented. A sound-sensitive second enemy and custom animations were removed from scope.</p>
+        <p>This project reinforced the need to test both navigation and game-state transitions in the packaged build, rather than relying only on editor play.</p>
+
 
       </section>
 

@@ -53,6 +53,14 @@
         ]
       },
       {
+        "title": "Combining procedural and deliberate placement",
+        "paragraphs": [
+          "The forest needed repeated vegetation alongside distinctive landmarks. My later-stage work used procedural placement for ordinary trees and manual placement for the eye trees, allowing the general forest and specific visual moments to be worked on separately.",
+          "I refined the result in-engine and replaced greybox assets with team-created art. Tutorial sequencing introduced the controls before the wider forest experience. These contributions sit alongside the team’s other systems; the final stamina and moon-cycle implementation were another programmer’s work.",
+          "The linked Darkpine repository documents an earlier Unity stage, not the final Unreal forest implementation. The team’s published screenshots show the later game."
+        ]
+      },
+      {
         "title": "Development history",
         "paragraphs": [
           "Originally developed as Darkpine, the project became Eye for an Eye during production. Development moved from Unity to Unreal Engine, and the team created a new repository when the name changed.",
@@ -73,6 +81,11 @@
         "prominent": true,
         "actionLabel": "View Windows demo",
         "note": "Windows demo on the team’s itch.io page, with full credits and download options."
+      },
+      {
+        "label": "View Repository — early Darkpine prototype",
+        "url": "https://github.com/ghost20053/Darkpine",
+        "note": "Earlier Unity development stage. The published Eye for an Eye demo is the later Unreal project; this is not its final source."
       }
     ],
     "image": "eye-for-eye-gameplay.png",
@@ -92,7 +105,7 @@
     "summary": "A platforming game about a pigeon finding its way home by jumping and climbing through the city while avoiding predators.",
     "status": "Released game",
     "facts": {
-      "Engine": "Unity",
+      "Engine": "Unity 2023.2.19f1 · C# (public source)",
       "Project type": "Collaborative assessment",
       "Context": "Games Level Design · Bachelor of Games Design",
       "My role": "Level Designer and Programmer",
@@ -135,6 +148,13 @@
         "paragraphs": [
           "I observed playtests and used them to refine the platforming route. Changes included shortening the level and adjusting jump distances and bounce-pad behaviour, connecting the layout work with the movement systems players used to navigate it."
         ]
+      },
+      {
+        "title": "Connecting movement fixes with level design",
+        "paragraphs": [
+          "The rooftop route had to work with the supplied movement system and the team’s surrounding level sections. My responsibility combined the middle route with bounce-pad, spike, exit and respawn fixes, rather than ownership of every system in the project.",
+          "Playtesting led me to shorten the level and adjust jump distances. That process connected the visible route with the underlying movement rules: the layout needed to be revised when the behaviour of a jump or bounce changed. The published game and recovered gameplay captures show the resulting team prototype; they do not establish measured improvements in completion time."
+        ]
       }
     ],
     "resources": [
@@ -144,6 +164,13 @@
         "prominent": true,
         "actionLabel": "View game on itch.io",
         "note": "Download and installation instructions are provided on the publisher’s existing game page."
+      },
+      {
+        "label": "View Source Code",
+        "url": "https://github.com/ghost20053/Group_8_Games_Level_Design_Assignment_03",
+        "prominent": true,
+        "actionLabel": "View Source Code",
+        "note": "Historical Unity coursework repository. Includes supplied examples and team work; it is not a source-equivalent release package."
       }
     ],
     "image": "pigeon-city-rooftops.png",
@@ -188,6 +215,14 @@
         "points": [
           "Lead programming for the team prototype.",
           "Implementation of the Unreal Engine dialogue-tree system."
+        ]
+      },
+      {
+        "title": "Branching dialogue within a 48-hour jam",
+        "paragraphs": [
+          "The dispatcher experience depended on callers presenting situations that players could navigate using dialogue and the companion booklet. As lead programmer, I created the Unreal dialogue-tree system supporting those branching conversations.",
+          "The system was developed alongside the team’s scenarios and interface within the jam’s 48-hour limit. The public playthrough shows the integrated result. The booklet, narrative, artwork and other team contributions remain credited to their creators.",
+          "The published playthrough provides an example of the conversations in context, while the game page includes the build, guide booklet and full team credits."
         ]
       },
       {
@@ -280,6 +315,14 @@
           "I playtested the prototype with three people and used those sessions to refine the interface and project scope. The assignment connected enemy behaviour and maze design with the practical work of making a packaged prototype playable.",
           "I reduced scope by cutting a second sound-sensitive enemy and custom animations, keeping the assignment focused on the patrol-and-pursuit maze experience."
         ]
+      },
+      {
+        "title": "From editor prototype to packaged play",
+        "paragraphs": [
+          "The maze combined patrol and sight-based pursuit with a constrained escape route. I worked on the maze and behaviour trees, and integrated the jumpscare with peer and tutor assistance.",
+          "Testing with three people informed changes to scope and interface flow. Packaged testing exposed floor-collision and menu-cursor issues that I corrected; a rare jumpscare camera-orientation issue remained documented. A sound-sensitive second enemy and custom animations were removed from scope.",
+          "This project reinforced the need to test both navigation and game-state transitions in the packaged build, rather than relying only on editor play."
+        ]
       }
     ],
     "resources": [
@@ -321,7 +364,8 @@
       "Focus": "Tangible interaction and physical–virtual correspondence",
       "Availability": "Conference demonstration · No public download",
       "Project type": "Extracurricular research-informed prototype",
-      "Year": "2026"
+      "Year": "2026",
+      "Engine": "Unreal Engine 5.8.4 (documented conference revision)"
     },
     "sections": [
       {
@@ -367,9 +411,25 @@
           "The project has involved iterative technical development, including AI-assisted implementation and review. The design decisions, integration and evaluation remain part of my development responsibilities.",
           "The prototype brings together headset interaction, physical setup and performance as connected design and testing considerations."
         ]
+      },
+      {
+        "title": "A repeatable physical starting arrangement",
+        "paragraphs": [
+          "The published C04 extension documents the tabletop, QR-coded cubes, hand calibration and reset workflow behind the conference demonstration. The setup connects physical placement with the virtual interaction rather than treating calibration as an isolated step.",
+          "The documentation distinguishes virtual offsets measured from the Unreal project from physical dimensions that still require confirmation. Its adaptable printable layout is not an exact reproduction of the conference cloth.",
+          "The documented conference workflow uses a manual application restart between participants. Restoring the physical arrangement and repeating calibration are part of that procedure; this is not evidence of automatic reset or measured tracking accuracy."
+        ]
       }
     ],
-    "resources": [],
+    "resources": [
+      {
+        "label": "View Documentation — QUBED extension",
+        "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/qubed.html",
+        "prominent": true,
+        "actionLabel": "View Documentation",
+        "note": "Post-Honours C04 guide and physical setup resources. Adaptable layouts are distinct from the conference installation."
+      }
+    ],
     "contributionSummary": "Development and demonstration of the tangible VR experiment, including design decisions, integration and evaluation, with AI-assisted implementation and review.",
     "previewImage": "qubed-laboratory-preview.webp",
     "previewWidth": 1280,
@@ -390,7 +450,7 @@
     "summary": "A three-level Unity serious-game prototype, developed as a second-year team project with my work focused on the Day 2 level.",
     "status": "Coursework prototype",
     "facts": {
-      "Engine": "Unity",
+      "Engine": "Unity 2022.3.19f1 · C#",
       "My role": "Level Designer (Day 2) and Supporting Programmer",
       "Project type": "Collaborative assessment",
       "Context": "Serious Games · Bachelor of Games Design",
@@ -451,7 +511,7 @@
     "summary": "A top-down office prototype connecting dialogue, work-themed minigames, character interactions and combat.",
     "status": "Vertical slice in development",
     "facts": {
-      "Engine": "Unity 2022 · C#",
+      "Engine": "Unity 2022.3.62f3 · C#",
       "My contributions": "Programming and level design",
       "Format": "2D gameplay prototype",
       "Project type": "Personal group project"
@@ -519,7 +579,7 @@
     "summary": "A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.",
     "status": "Technical prototype",
     "facts": {
-      "Engine": "Unity · C#",
+      "Engine": "Unity 6000.0.25f1 · C#",
       "Focus": "Navigation and enemy behaviour",
       "Availability": "Source repository"
     },
@@ -529,13 +589,28 @@
         "paragraphs": [
           "The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places."
         ]
+      },
+      {
+        "title": "Implementation detail: perception and pursuit",
+        "paragraphs": [
+          "EnemyAi.cs casts from an offset position towards the player and checks whether the first collider hit is tagged Player. On detection it changes from walking to chasing and starts the timed chase routine; the NavMesh agent then receives the player position as its destination.",
+          "This is a source-level example of linking perception, navigation and animation state. Tutorial and third-party attribution has not been fully resolved, so it is presented as an experiment rather than a claim of an entirely original AI architecture."
+        ]
+      },
+      {
+        "title": "Current limitations",
+        "paragraphs": [
+          "The recent capture session could not establish working player controls, so gameplay capture and further runtime testing were deferred. The public repository remains useful for inspecting the implementation, but no ready-to-play download is offered here."
+        ]
       }
     ],
     "resources": [
       {
-        "label": "Explore the source repository",
+        "label": "View Source Code",
         "url": "https://github.com/ghost20053/AI_Enemy_Testing_Unity",
-        "prominent": true
+        "prominent": true,
+        "actionLabel": "View Source Code",
+        "note": "Inspect the Unity project and scripts on GitHub. A source link is not a packaged game download."
       }
     ],
     "homeSection": "skills"
@@ -555,7 +630,7 @@
     "summary": "A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.",
     "status": "Technical prototype",
     "facts": {
-      "Engine": "Unity · C#",
+      "Engine": "Unity 6000.0.38f1 · C#",
       "Focus": "AI behaviour and physics interactions",
       "Availability": "Source repository",
       "Project type": "Individual coursework",
@@ -576,6 +651,23 @@
         "paragraphs": [
           "I implemented NavMesh patrol and a radius-based approximation of sound detection, with projectile attacks and a firing cooldown. Detection uses distance rather than simulated sound propagation.",
           "My work also included a player ragdoll response, a lose-and-reset condition and a survival timer."
+        ]
+      },
+      {
+        "title": "Implementation detail: choosing a patrol destination",
+        "paragraphs": [
+          "The enemy needs candidate destinations on traversable ground. In the coursework source, a random offset is sampled against the NavMesh before being passed to the agent. This uses Unity’s navigation data instead of assuming every randomly selected world position is walkable.",
+          "The excerpt below is from the project’s public C# source. My coursework combined implementation, tutorial-supported learning and integration; the snippet is evidence of the project’s approach, not a claim that the underlying navigation algorithm is original."
+        ],
+        "code": {
+          "text": "Vector3 randomDirection = Random.insideUnitSphere * patrolRadius;\nrandomDirection += transform.position;\n\nif (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, NavMesh.AllAreas))\n{\n    agent.SetDestination(hit.position);\n}",
+          "label": "Prospector_AI.cs · ChooseNewPatrolPoint excerpt",
+          "url": "https://github.com/ghost20053/AI_-_Physics/blob/main/Assets/Scripts/Enemies/Prospector_AI.cs"
+        },
+        "points": [
+          "The agent only receives a destination when sampling succeeds.",
+          "The hearing response elsewhere in the script is triggered by distance; it does not model sound travelling around obstacles.",
+          "Gameplay captures demonstrate the prototype presentation. The separate build review still identified navigation work to investigate; this is not presented as a validated production AI system."
         ]
       },
       {
@@ -600,9 +692,11 @@
     ],
     "resources": [
       {
-        "label": "Explore the source repository",
+        "label": "View Source Code",
         "url": "https://github.com/ghost20053/AI_-_Physics",
-        "prominent": true
+        "prominent": true,
+        "actionLabel": "View Source Code",
+        "note": "Inspect the Unity project and scripts on GitHub. A source link is not a packaged game download."
       }
     ],
     "contributionSummary": "Individual coursework in enemy navigation, projectile physics, player ragdoll responses, gameplay UI and destructible environments.",
@@ -683,6 +777,16 @@
       {
         "label": "Browse the research evidence",
         "url": "https://ghost20053.github.io/PV-Correspondence-Toolkit/evidence.html#archive"
+      },
+      {
+        "label": "View Source Code — research prototype",
+        "url": "https://github.com/ghost20053/VR_HandTracking",
+        "note": "Public Unreal research source. The current source branch and the archived Windows artefact can differ; consult the toolkit setup guide."
+      },
+      {
+        "label": "View Repository — design toolkit website",
+        "url": "https://github.com/ghost20053/PV-Correspondence-Toolkit",
+        "note": "HTML, CSS, JavaScript and published practitioner resources, separate from the Unreal prototype."
       }
     ],
     "imageWidth": 1260,
@@ -692,5 +796,71 @@
     "previewImage": "honours-demonstration-preview.webp",
     "previewWidth": 1260,
     "previewHeight": 540
+  },
+  {
+    "slug": "project-butterfly",
+    "title": "Project Butterfly",
+    "category": "Personal experiment · Gameplay AI",
+    "summary": "A Unity prototype exploring how NPCs perceive actions, remember encounters and respond to information received from other characters.",
+    "status": "Experiment in progress",
+    "homeSection": "development",
+    "facts": {
+      "Engine": "Unity 6000.6.4f1 · C#",
+      "My role": "Design direction and gameplay testing",
+      "Development workflow": "Codex-assisted implementation and review",
+      "Scope": "Single-player prototype · session-only memory"
+    },
+    "contributionSummary": "Creative direction, interaction goals and gameplay testing, with implementation generated through Codex and reviewed through an iterative development workflow. Unity Starter Assets provide the player-controller foundation.",
+    "image": "butterfly-witness-dialogue.jpg",
+    "imageWidth": 1536,
+    "imageHeight": 668,
+    "previewImage": "butterfly-witness-dialogue-preview.webp",
+    "previewWidth": 1280,
+    "previewHeight": 557,
+    "imageAlt": "Blue capsule NPC recalling a witnessed theft in the Unity Butterfly prototype, with memory and trust information in the HUD.",
+    "imageCaption": "December 2026 Unity Play-mode capture. Placeholder art exposes the NPC interaction state; this is an early prototype.",
+    "sections": [
+      {
+        "title": "Design problem: knowledge should have a source",
+        "paragraphs": [
+          "A character should respond to what it has seen or heard, rather than automatically knowing every player action. The experiment explores the sequence from a player event to perception, remembered evidence and an NPC response.",
+          "My role is to define that behaviour, direct the experiment and test the gameplay. Codex generates implementation code and assists with technical investigation and checks. This distinction separates gameplay AI—the NPC rules—from generative AI used during development."
+        ]
+      },
+      {
+        "title": "Witnessed events and received reports",
+        "paragraphs": [
+          "The prototype distinguishes a blue witness’s direct observation from a report received by the green neighbour. Event records preserve the source of information so dialogue can distinguish “I saw” from “I heard”.",
+          "In the captured session, blue recalls the player taking the front keepsake; the status panel records a report received by green. Keeping the evidence visible in the HUD makes differences in NPC knowledge inspectable during testing.",
+          "The memory model is session-only. This prototype does not demonstrate persistent world simulation, machine learning or networked multiplayer."
+        ]
+      },
+      {
+        "title": "Iteration and validation",
+        "paragraphs": [
+          "The experiment has progressed from recognising a repeated greeting to witnessed theft, reports and returning a keepsake. Development separates code-level checks from gameplay acceptance: a successful code check does not establish that movement, camera behaviour or combat feels correct.",
+          "The screenshots document a running interaction, not a comprehensive test pass. Later combat and autonomy work remains subject to its own gameplay validation."
+        ],
+        "media": [
+          {
+            "image": "butterfly-prototype-overview.jpg",
+            "width": 1536,
+            "height": 668,
+            "previewImage": "butterfly-prototype-overview-preview.webp",
+            "previewWidth": 1280,
+            "previewHeight": 557,
+            "alt": "Third-person player, blue and green capsule NPCs, gold objects and a sight-blocking wall in the Butterfly test area.",
+            "caption": "A deliberately small blockout makes the player, NPCs, items and sight barriers easy to inspect while testing interaction rules."
+          }
+        ]
+      },
+      {
+        "title": "What this experiment makes visible",
+        "paragraphs": [
+          "The prototype provides a concrete way to inspect whether characters have different knowledge about the same event. The practical design lesson is to make the source of a reaction visible during development, so a surprising response can be traced to evidence rather than assumed to be believable."
+        ]
+      }
+    ],
+    "resources": []
   }
 ]

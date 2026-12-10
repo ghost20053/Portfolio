@@ -9,7 +9,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="AI &amp; Physics Prototype | Holden Phillips">
     <meta property="og:description" content="A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.">
-    <link rel="stylesheet" href="../css/style.css?v=279a326e40">
+    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
     <script src="../js/navigation.js?v=81cebf506c" defer></script>
   </head>
   <body>
@@ -51,12 +51,12 @@
         <span class="tag">Technical prototype</span>
         <p class="project-contribution"><strong>My contribution:</strong> Individual coursework in enemy navigation, projectile physics, player ragdoll responses, gameplay UI and destructible environments.</p>
         <div class="actions project-actions">
-          <a class="btn" href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">Explore the source repository ↗</a>
+          <a class="btn" href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
         </div>
         <dl class="project-facts">
           <div>
             <dt>Engine</dt>
-            <dd>Unity · C#</dd>
+            <dd>Unity 6000.0.38f1 · C#</dd>
           </div>
           <div>
             <dt>Focus</dt>
@@ -97,6 +97,7 @@
         <p>Developed across two individual coursework assignments, this prototype connects enemy behaviour with physics-driven responses and gameplay feedback in Unity.</p>
         <p>An earlier AI and physics programming prototype formed a development stage of this work, rather than a separate finished game.</p>
 
+
       </section>
 
       <section class="case-section">
@@ -104,12 +105,36 @@
         <p>I implemented NavMesh patrol and a radius-based approximation of sound detection, with projectile attacks and a firing cooldown. Detection uses distance rather than simulated sound propagation.</p>
         <p>My work also included a player ragdoll response, a lose-and-reset condition and a survival timer.</p>
 
+
+      </section>
+
+      <section class="case-section">
+        <h2>Implementation detail: choosing a patrol destination</h2>
+        <p>The enemy needs candidate destinations on traversable ground. In the coursework source, a random offset is sampled against the NavMesh before being passed to the agent. This uses Unity’s navigation data instead of assuming every randomly selected world position is walkable.</p>
+        <p>The excerpt below is from the project’s public C# source. My coursework combined implementation, tutorial-supported learning and integration; the snippet is evidence of the project’s approach, not a claim that the underlying navigation algorithm is original.</p>
+        <figure class="code-evidence">
+          <pre tabindex="0" aria-label="Prospector_AI.cs · ChooseNewPatrolPoint excerpt"><code>Vector3 randomDirection = Random.insideUnitSphere * patrolRadius;
+randomDirection += transform.position;
+
+if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, NavMesh.AllAreas))
+{
+    agent.SetDestination(hit.position);
+}</code></pre>
+          <figcaption><a href="https://github.com/ghost20053/AI_-_Physics/blob/main/Assets/Scripts/Enemies/Prospector_AI.cs" target="_blank" rel="noopener noreferrer">Prospector_AI.cs · ChooseNewPatrolPoint excerpt ↗</a></figcaption>
+        </figure>
+
+        <ul>
+          <li>The agent only receives a destination when sampling succeeds.</li>
+          <li>The hearing response elsewhere in the script is triggered by distance; it does not model sound travelling around obstacles.</li>
+          <li>Gameplay captures demonstrate the prototype presentation. The separate build review still identified navigation work to investigate; this is not presented as a validated production AI system.</li>
+        </ul>
       </section>
 
       <section class="case-section">
         <h2>Physics and feedback</h2>
         <p>I experimented with projectile physics variations and enemy knockback, added weapon and ammunition UI, and implemented health-based destructible walls with ProBuilder-generated debris.</p>
         <p>The coursework combined tutorial-supported projectile implementation with my own integration and experimentation across the prototype’s systems.</p>
+
         <figure class="case-image">
           <a href="../assets/images/ai-physics-projectile.png" target="_blank" rel="noopener">
             <img src="../assets/images/ai-physics-projectile-preview.webp" width="1024" height="576"
@@ -123,7 +148,8 @@
         <h2>Explore the project</h2>
         <ul class="resource-links">
           <li>
-            <a href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">Explore the source repository ↗</a>
+            <a href="https://github.com/ghost20053/AI_-_Physics" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+            <p class="small">Inspect the Unity project and scripts on GitHub. A source link is not a packaged game download.</p>
           </li>
         </ul>
       </section>

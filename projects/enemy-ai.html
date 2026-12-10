@@ -9,7 +9,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Enemy AI Experiment | Holden Phillips">
     <meta property="og:description" content="A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.">
-    <link rel="stylesheet" href="../css/style.css?v=279a326e40">
+    <link rel="stylesheet" href="../css/style.css?v=08fca19d31">
     <script src="../js/navigation.js?v=81cebf506c" defer></script>
   </head>
   <body>
@@ -50,12 +50,12 @@
         <p class="lead">A Unity prototype exploring enemy patrol, line-of-sight detection, pursuit and hiding interactions.</p>
         <span class="tag">Technical prototype</span>
         <div class="actions project-actions">
-          <a class="btn" href="https://github.com/ghost20053/AI_Enemy_Testing_Unity" target="_blank" rel="noopener noreferrer">Explore the source repository ↗</a>
+          <a class="btn" href="https://github.com/ghost20053/AI_Enemy_Testing_Unity" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
         </div>
         <dl class="project-facts">
           <div>
             <dt>Engine</dt>
-            <dd>Unity · C#</dd>
+            <dd>Unity 6000.0.25f1 · C#</dd>
           </div>
           <div>
             <dt>Focus</dt>
@@ -72,13 +72,30 @@
         <h2>Behaviour in the prototype</h2>
         <p>The source uses NavMesh navigation for patrol and pursuit, a raycast to detect the player, timed transitions and a catch sequence. A companion hiding script supports interactions with hiding places.</p>
 
+
+      </section>
+
+      <section class="case-section">
+        <h2>Implementation detail: perception and pursuit</h2>
+        <p>EnemyAi.cs casts from an offset position towards the player and checks whether the first collider hit is tagged Player. On detection it changes from walking to chasing and starts the timed chase routine; the NavMesh agent then receives the player position as its destination.</p>
+        <p>This is a source-level example of linking perception, navigation and animation state. Tutorial and third-party attribution has not been fully resolved, so it is presented as an experiment rather than a claim of an entirely original AI architecture.</p>
+
+
+      </section>
+
+      <section class="case-section">
+        <h2>Current limitations</h2>
+        <p>The recent capture session could not establish working player controls, so gameplay capture and further runtime testing were deferred. The public repository remains useful for inspecting the implementation, but no ready-to-play download is offered here.</p>
+
+
       </section>
 
       <section class="case-section">
         <h2>Explore the project</h2>
         <ul class="resource-links">
           <li>
-            <a href="https://github.com/ghost20053/AI_Enemy_Testing_Unity" target="_blank" rel="noopener noreferrer">Explore the source repository ↗</a>
+            <a href="https://github.com/ghost20053/AI_Enemy_Testing_Unity" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+            <p class="small">Inspect the Unity project and scripts on GitHub. A source link is not a packaged game download.</p>
           </li>
         </ul>
       </section>
