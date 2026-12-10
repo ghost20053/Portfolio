@@ -366,6 +366,14 @@
   {
     "slug": "forest-retreat",
     "title": "Forest Retreat",
+    "image": "forest-retreat-day-two.png",
+    "imageWidth": 1214,
+    "imageHeight": 678,
+    "imageAlt": "A badger at the start of Forest Retreat’s Day 2 level, with sloping ground and a red forest backdrop.",
+    "imageCaption": "Day 2 opening view captured in Unity Play mode. I designed this level within the team’s three-level prototype.",
+    "previewImage": "forest-retreat-day-two-preview.webp",
+    "previewWidth": 1214,
+    "previewHeight": 678,
     "category": "Collaborative coursework · Serious games",
     "summary": "A three-level Unity serious-game prototype, developed as a second-year team project with my work focused on the Day 2 level.",
     "status": "Coursework prototype",
@@ -374,7 +382,8 @@
       "My role": "Level Designer (Day 2) and Supporting Programmer",
       "Project type": "Collaborative assessment",
       "Context": "Serious Games · Bachelor of Games Design",
-      "Year": "2024"
+      "Year": "2024",
+      "Team size": "Six credited contributors"
     },
     "contributionSummary": "Day 2 level design, layout revisions alongside changes to player controls, playtesting across all three levels and occasional programming and bug-fix support.",
     "sections": [
@@ -400,6 +409,18 @@
         "title": "Adapting the level to the controls",
         "paragraphs": [
           "The level layout changed alongside the player controls. I repeatedly revised Day 2 as the controls developed, keeping the level-design work connected to how the player moved and interacted."
+        ],
+        "media": [
+          {
+            "image": "forest-retreat-day-two-layout.png",
+            "width": 1045,
+            "height": 289,
+            "alt": "Unity Scene view of part of Day 2, showing sloping terrain followed by raised platforms against the forest backdrop.",
+            "caption": "Editor overview of part of my Day 2 layout, showing ground slopes and raised platforms. Scene guides remain visible; this is a layout view, not a gameplay frame.",
+            "previewImage": "forest-retreat-day-two-layout-preview.webp",
+            "previewWidth": 1045,
+            "previewHeight": 289
+          }
         ]
       },
       {
@@ -514,7 +535,8 @@
       {
         "title": "Project overview",
         "paragraphs": [
-          "Developed across two individual coursework assignments, this prototype connects enemy behaviour with physics-driven responses and gameplay feedback in Unity."
+          "Developed across two individual coursework assignments, this prototype connects enemy behaviour with physics-driven responses and gameplay feedback in Unity.",
+          "An earlier AI and physics programming prototype formed a development stage of this work, rather than a separate finished game."
         ]
       },
       {

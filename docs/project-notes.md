@@ -96,8 +96,18 @@ Keep raw academic records, feedback, private source links, student identifiers a
 Project page: [Forest Retreat](../projects/forest-retreat.html)
 
 - [x] Add the user-approved case study and selected-project card using verified Day 2 level design, control/layout iteration, three-level playtesting and supporting programming responsibilities.
-- [ ] Add a genuine Day 2 screenshot and a short traversal clip from the verified project.
+- [x] Add genuine Day 2 imagery: a Unity Play-mode opening view and a clearly labelled Scene-view layout excerpt.
+- [ ] Add a short Day 2 traversal clip from the verified project.
 - [ ] Add an approved public publication URL only after the separate build review and publication approval.
+
+## Cross-chat review — 10 December 2026
+
+- Forest Retreat: Holden confirms he has tested the game. The recovered build also passed basic play checks; this does not establish a full release-validation pass. Its title screen credits six contributors. Day 2 media must show the verified second-level scene and distinguish editor Play-mode captures from packaged-game captures.
+- AI & Physics: the earlier AI and physics programming repository is a development stage, not an additional finished game. Keep the current single coursework entry.
+- Pigeon City: both recovered variants reached gameplay and responded to menus. The separate automated review did not verify sustained movement; retain the existing team publication without claiming newly completed gameplay validation.
+- Office Game: the recovered build review identified scene/display issues. Keep it an in-development project, with the existing early image clearly dated and no new public download.
+- Maze Escape: the development journal records a rare jumpscare camera-orientation issue. Do not imply that archival recovery proves it fixed.
+- Retain the exclusions for Meat Factory, CGI/animation coursework, The Ducks and the unfinished zombie game-jam project. Other recovered exercises are not automatically new featured projects.
 
 Reviewed the latest messages in the academic-evidence and build-recovery project
 chats. Recovery and testing do not establish a public release. No raw academic
