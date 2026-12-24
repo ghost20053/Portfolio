@@ -27,7 +27,7 @@ Open `http://127.0.0.1:4173/Portfolio/`. The preview binds only to localhost. Se
 
 Routes: `/Portfolio/`, `/Portfolio/projects/`, `/Portfolio/research/`, `/Portfolio/about/`, `/Portfolio/resume/`, `/Portfolio/contact/`. Existing `/Portfolio/projects/*.html` URLs remain unchanged. Relative links also support a future custom-domain root.
 
-Old homepage `#about`, `#completed`, `#development`, `#research` and `#skills` bookmarks forward to the corresponding page with JavaScript. `#home` and `#contact` remain on the homepage. Without JavaScript, navigation and the full catalogue remain available.
+Old homepage `#about`, `#completed`, `#development`, `#research`, `#skills` and `#contact` bookmarks forward to the corresponding page with JavaScript. `#home` remains on the homepage. Without JavaScript, navigation and the full catalogue remain available.
 
 ## Adding projects
 

@@ -71,12 +71,6 @@ ${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(
         <h2>From design idea to playable prototype</h2>
         <p class="section-intro">I use Unreal Engine Blueprints and Unity C# to turn level blockouts into playable encounters. I test enemy behaviour, movement and interactions, then document what changed and why.</p>
         <div class="actions"><a class="btn secondary" href="about/#skills">Skills and development approach →</a></div>
-      </section>
-      <section id="contact">
-        <div class="eyebrow">Get in touch</div>
-        <h2>Contact Holden</h2>
-        <p>For professional enquiries, contact me by email.</p>
-        <a class="btn" href="mailto:holdenjp1@outlook.com">holdenjp1@outlook.com</a>
       </section>`
   });
 

@@ -6,7 +6,7 @@ const mobileViewport = window.matchMedia('(max-width: 1000px)');
 const legacyDestinations = {
   '#about': 'about/', '#completed': 'projects/',
   '#development': 'projects/?category=development', '#research': 'research/',
-  '#skills': 'about/#skills'
+  '#skills': 'about/#skills', '#contact': 'contact/'
 };
 function followLegacyBookmark() {
   if (document.body.dataset.page === 'home' && legacyDestinations[location.hash]) {
