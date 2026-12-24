@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { root, page, card } from './site-shared.mjs';
+import { root, page, card, asset } from './site-shared.mjs';
 
 export function buildPages(projects) {
   projects = projects.filter(project => project.listed !== false);
@@ -11,9 +11,11 @@ export function buildPages(projects) {
         <h1>${title}</h1>
         <p class="lead">${description}</p>
       </section>`;
-  const resumeAvailable = fs.existsSync(path.join(root, 'assets/Holden_Phillips_Resume.pdf'));
+  const resumeFile = 'assets/Holden_Phillips_Resume.pdf';
+  const resumeAvailable = fs.existsSync(path.join(root, resumeFile));
+  const resumeUrl = resumeAvailable ? asset(resumeFile) : null;
   const resumeAction = (prefix = '') => resumeAvailable
-    ? `<a class="btn secondary" href="${prefix}assets/Holden_Phillips_Resume.pdf" download>Download resume · PDF ↓</a>`
+    ? `<a class="btn secondary" href="${prefix}${resumeUrl}" download>Download resume · PDF ↓</a>`
     : `<a class="btn secondary" href="${prefix}resume/">View professional overview →</a>`;
   const write = (file, settings) => {
     fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
@@ -143,7 +145,7 @@ ${['honours-research', 'qubed'].map(slug => card(find(slug), '../')).join('\n')}
         </ul>
         <div class="actions">
 ${resumeAvailable ? `          ${resumeAction('../')}
-          <a class="btn secondary" href="../assets/Holden_Phillips_Resume.pdf" target="_blank" rel="noopener">View PDF in browser ↗</a>` : `          <a class="btn" href="mailto:holdenjp1@outlook.com?subject=Resume%20request">Request resume by email →</a>`}
+          <a class="btn secondary" href="../${resumeUrl}" target="_blank" rel="noopener">View PDF in browser ↗</a>` : `          <a class="btn" href="mailto:holdenjp1@outlook.com?subject=Resume%20request">Request resume by email →</a>`}
         </div>
         <p><a href="../about/">Education, technical skills and employment history →</a></p>
       </section>`
