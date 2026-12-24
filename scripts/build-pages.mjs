@@ -29,7 +29,7 @@ export function buildPages(projects) {
         <div class="eyebrow">Technical Design · Level Design · Gameplay Programming · Systems Design</div>
         <h1>Holden <span>Phillips</span></h1>
         <p class="professional-title">Game Designer &amp; Developer</p>
-        <p class="lead">I design and prototype interactive systems in Unreal Engine and Unity, connecting gameplay ideas with practical implementation, level design and iterative testing.</p>
+        <p class="lead">I design levels and program gameplay in Unreal Engine and Unity. I build quick prototypes, watch how people play and use what I learn to refine the mechanics.</p>
         <div class="actions">
           <a class="btn" href="projects/">Explore projects →</a>
           ${resumeAction()}
@@ -44,7 +44,7 @@ export function buildPages(projects) {
       <section id="featured">
         <div class="eyebrow">Selected work</div>
         <h2>Featured projects</h2>
-        <p class="section-intro">University games, a game jam and a research-informed VR demonstration.</p>
+        <p class="section-intro">From forest landmarks and rooftop jumps to branching conversations and hands-on VR experiments.</p>
         <div class="grid">
 ${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(slug))).join('\n')}
         </div>
@@ -56,12 +56,12 @@ ${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(
         <div class="cols">
           <div>
             <h3>First Class Honours</h3>
-            <p>Griffith University Games Design graduate with First Class Honours in Cinematic Arts. My research explored tangible interaction and physical–virtual correspondence in VR.</p>
+            <p>I earned First Class Honours in Cinematic Arts at Griffith University in 2026. My research explored how to align physical props with virtual objects in hand-tracked VR.</p>
             <a href="research/">Explore my research and toolkit →</a>
           </div>
           <div>
             <h3>Experimental Games Conference 2026</h3>
-            <p>I presented my Honours research, demonstrated QUBED and contributed to the creative exhibition and conference organisation.</p>
+            <p>I presented my Honours research and demonstrated QUBED. As a committee member, I helped plan the paper track, supported the creative exhibition and reached out to alumni.</p>
             <a href="about/">Read about my experience →</a>
           </div>
         </div>
@@ -69,7 +69,7 @@ ${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(
       <section>
         <div class="eyebrow">Capabilities</div>
         <h2>From design idea to playable prototype</h2>
-        <p class="section-intro">Level design and greyboxing, gameplay systems in Blueprints and C#, enemy behaviour, VR interaction, playtesting and technical documentation.</p>
+        <p class="section-intro">I use Unreal Engine Blueprints and Unity C# to turn level blockouts into playable encounters. I test enemy behaviour, movement and interactions, then document what changed and why.</p>
         <div class="actions"><a class="btn secondary" href="about/#skills">Skills and development approach →</a></div>
       </section>
       <section id="contact">
@@ -86,7 +86,7 @@ ${['eye-for-eye', 'peddle-radio', 'pigeon-city', 'qubed'].map(slug => card(find(
   write('projects/index.html', {
     title: 'Projects', active: 'projects', prefix: '../', scripts: ['js/catalogue.js'],
     description: 'Explore Holden Phillips’s game projects, research prototypes and technical experiments, with individual contributions and gameplay evidence.',
-    content: hero('Projects', 'Games, prototypes and experiments. Explore what I designed, programmed and tested.') + `
+    content: hero('Projects', 'Explore my work in level design, gameplay programming, systems design and VR across university, game jam and personal projects.') + `
       <section aria-labelledby="catalogue-heading">
         <h2 id="catalogue-heading">Project catalogue</h2>
         <div class="catalogue-controls" hidden>
@@ -170,6 +170,6 @@ ${resumeAvailable ? `          ${resumeAction('../')}
   write('contact/index.html', {
     title: 'Contact', active: 'contact', prefix: '../',
     description: 'Contact Holden Phillips about game design, technical design and gameplay programming opportunities.',
-    content: hero('Contact', 'For professional enquiries or to discuss my work.') + '\n' + template('contact')
+    content: hero('Contact', 'I’m open to relocation for game design, gameplay programming and generalist development roles.') + '\n' + template('contact')
   });
 }

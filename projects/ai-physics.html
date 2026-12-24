@@ -36,7 +36,7 @@
     <main id="main-content" class="case-study" tabindex="-1">
       <section class="hero">
         <a class="back-link" href="index.html">← All projects</a>
-        <div class="eyebrow">Individual coursework · Unity</div>
+        <div class="eyebrow">Individual university coursework · 2025</div>
         <h1>AI &amp; Physics Prototype</h1>
         <p class="lead">A Unity coursework prototype exploring enemy navigation, projectile behaviour, ragdoll responses and destructible environments.</p>
         <span class="tag">Technical prototype</span>
@@ -103,7 +103,7 @@
       <section class="case-section">
         <h2>Implementation detail: choosing a patrol destination</h2>
         <p>The enemy needs candidate destinations on traversable ground. In the coursework source, a random offset is sampled against the NavMesh before being passed to the agent. This uses Unity’s navigation data instead of assuming every randomly selected world position is walkable.</p>
-        <p>The excerpt below is from the project’s public C# source. My coursework combined implementation, tutorial-supported learning and integration; the snippet is evidence of the project’s approach, not a claim that the underlying navigation algorithm is original.</p>
+        <p>I used Unity’s built-in navigation tools for patrol behaviour. This excerpt shows how the script checks a proposed destination before moving the agent.</p>
         <figure class="code-evidence">
           <pre tabindex="0" aria-label="Prospector_AI.cs · ChooseNewPatrolPoint excerpt"><code>Vector3 randomDirection = Random.insideUnitSphere * patrolRadius;
 randomDirection += transform.position;
@@ -118,7 +118,7 @@ if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, Na
         <ul>
           <li>The agent only receives a destination when sampling succeeds.</li>
           <li>The hearing response elsewhere in the script is triggered by distance; it does not model sound travelling around obstacles.</li>
-          <li>Gameplay captures demonstrate the prototype presentation. The separate build review still identified navigation work to investigate; this is not presented as a validated production AI system.</li>
+          <li>In the tested maze build, enemy navigation was unreliable. A successful sample alone does not guarantee a complete path.</li>
         </ul>
       </section>
 
