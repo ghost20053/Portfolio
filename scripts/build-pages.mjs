@@ -105,15 +105,14 @@ ${projects.map(project => card(project, '../', true)).join('\n')}
   write('about/index.html', {
     title: 'About', active: 'about', prefix: '../',
     description: 'Holden Phillips’s education, design and programming capabilities, collaborative development and professional experience.',
-    content: hero('About me', 'Game design, technical problem-solving and player experience.') + '\n' + template('about') + '\n' + template('skills') + `
+    content: hero('About me', 'I design levels and gameplay systems, then test how they feel in play.') + '\n' + template('about') + '\n' + template('skills') + `
       <section>
         <h2>Professional employment</h2>
-        <div class="cols">
-          <div><h3>BIG W · Casual Team Member</h3><p class="small">2022–present</p>
-            <p>Rostered and acting checkout supervisor duties, supporting colleagues and customer enquiries, technology counter sales, stock processing and replenishment.</p></div>
-          <div><h3>Dennis Mobile Marine Services · Workshop Assistant</h3><p class="small">2017–2018</p>
-            <p>Assisted senior staff with general workshop duties, cleaning and basic maintenance activities.</p></div>
-        </div>
+        <h3>BIG W · Casual Team Member</h3>
+        <p class="small">2022–present</p>
+        <p>I supervise checkouts on rostered shifts and provide acting supervisor cover at short notice.
+          I support colleagues, handle customer enquiries and assist with technology counter sales,
+          stock processing and replenishment.</p>
         <p><a href="../resume/">View my professional overview and resume →</a></p>
       </section>`
   });
@@ -136,17 +135,35 @@ ${['honours-research', 'qubed'].map(slug => card(find(slug), '../')).join('\n')}
     content: hero('Resume', 'Game Designer &amp; Developer · Technical Design · Level Design · Gameplay Programming · Systems Design') + `
       <section>
         <h2>Professional overview</h2>
-        <p>Games Design graduate with First Class Honours, working across Unreal Engine and Unity. My experience combines collaborative university projects, game jams, independent research and personal prototypes.</p>
-        <ul>
-          <li>Level design and programming for Eye for an Eye and Pigeon City.</li>
-          <li>Lead programming and dialogue-tree implementation for Peddle Radio.</li>
-          <li>Hand-tracked VR research, calibration and technical documentation.</li>
-          <li>Honours research presentation, QUBED demonstration and committee contributions at Experimental Games Conference 2026.</li>
-        </ul>
+        <p>I’m a Griffith University Games Design graduate with First Class Honours in Cinematic Arts.
+          I build gameplay prototypes in Unreal Engine and Unity using Blueprints and C#, with a focus
+          on level design, gameplay AI and systems design. I use rapid prototyping and playtesting
+          to refine mechanics and document what changes.</p>
         <div class="actions">
 ${resumeAvailable ? `          ${resumeAction('../')}
           <a class="btn secondary" href="../${resumeUrl}" target="_blank" rel="noopener">View PDF in browser ↗</a>` : `          <a class="btn" href="mailto:holdenjp1@outlook.com?subject=Resume%20request">Request resume by email →</a>`}
         </div>
+        <h3>Selected projects</h3>
+        <ul>
+          <li><a href="../projects/eye-for-eye.html">Eye for an Eye</a> · Level Designer &amp; Programmer.
+            I combined procedural forest generation with hand-placed landmarks and built a sequenced tutorial.</li>
+          <li><a href="../projects/peddle-radio.html">Peddle Radio</a> · Lead Programmer.
+            I built the branching dialogue system in Unreal Engine for a 48-hour game jam in 2026.</li>
+          <li><a href="../projects/pigeon-city.html">Pigeon City</a> · Level Designer &amp; Programmer.
+            I designed the rooftop route, refined jumps through playtesting and fixed respawn issues.</li>
+          <li><a href="../projects/maze-escape.html">Maze Escape</a> · Individual coursework.
+            I used behaviour trees to make guards patrol the maze and pursue players on sight.</li>
+          <li><a href="../projects/forest-retreat.html">Forest Retreat</a> · Level Designer &amp; Supporting Programmer.
+            I adapted Day 2 as controls changed and playtested all three levels.</li>
+        </ul>
+        <h3>VR research &amp; conference experience</h3>
+        <p>After building a VR archery prototype with a teammate, I explored hand tracking and tabletop
+          calibration in my <a href="../projects/honours-research.html">Honours research</a>.
+          I produced the Physical–Virtual Correspondence Design Toolkit and presented my findings
+          at Experimental Games Conference 2026.</p>
+        <p>I also served on the conference committee and demonstrated
+          <a href="../projects/qubed.html">QUBED</a>, a separate Meta Quest 3 prototype that pairs
+          physical cubes with virtual experiments in gravity, energy and magnetism.</p>
         <p><a href="../about/">Education, technical skills and employment history →</a></p>
       </section>`
   });
